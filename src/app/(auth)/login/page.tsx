@@ -4,6 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { createClient } from "@/lib/supabase/client";
+import { OtaLogo } from "@/components/ota-logo";
 
 export default function LoginPage() {
   const router = useRouter();
@@ -23,17 +24,11 @@ export default function LoginPage() {
     router.refresh();
   }
 
-  async function handleGoogle() {
-    const supabase = createClient();
-    await supabase.auth.signInWithOAuth({
-      provider: "google",
-      options: { redirectTo: `${location.origin}/auth/callback` },
-    });
-  }
-
   return (
     <div className="card p-8 w-full max-w-sm">
-      <div className="text-3xl font-extrabold mb-1" style={{ color: "var(--ink)" }}>ota</div>
+      <div className="mb-5">
+        <OtaLogo width={110} />
+      </div>
       <div className="text-sm font-semibold mb-6" style={{ color: "var(--muted)" }}>
         Sign in to continue
       </div>
@@ -74,20 +69,6 @@ export default function LoginPage() {
           {loading ? "Signing in…" : "Sign in"}
         </button>
       </form>
-
-      <div className="flex items-center gap-3 my-4">
-        <div className="flex-1 h-px" style={{ background: "var(--soft)" }} />
-        <span className="text-xs font-bold" style={{ color: "var(--muted)" }}>or</span>
-        <div className="flex-1 h-px" style={{ background: "var(--soft)" }} />
-      </div>
-
-      <button
-        onClick={handleGoogle}
-        className="w-full py-3 rounded-2xl border-[2.5px] text-sm font-bold"
-        style={{ borderColor: "var(--ink)", background: "var(--card)", boxShadow: "var(--shadow)" }}
-      >
-        Continue with Google
-      </button>
 
       <p className="text-center text-xs font-semibold mt-5" style={{ color: "var(--muted)" }}>
         No account?{" "}

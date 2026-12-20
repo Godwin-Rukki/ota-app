@@ -3,6 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import { createClient } from "@/lib/supabase/client";
+import { OtaLogo } from "@/components/ota-logo";
 
 export default function SignupPage() {
   const [email, setEmail] = useState("");
@@ -39,7 +40,9 @@ export default function SignupPage() {
 
   return (
     <div className="card p-8 w-full max-w-sm">
-      <div className="text-3xl font-extrabold mb-1" style={{ color: "var(--ink)" }}>ota</div>
+      <div className="mb-5">
+        <OtaLogo width={110} />
+      </div>
       <div className="text-sm font-semibold mb-6" style={{ color: "var(--muted)" }}>
         Create your account
       </div>

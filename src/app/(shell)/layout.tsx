@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { OtaLogo } from "@/components/ota-logo";
 
 const NAV = [
   { href: "/",       label: "Home",  icon: HomeIcon },
@@ -23,12 +24,7 @@ export default function ShellLayout({ children }: { children: React.ReactNode })
       >
         {/* wordmark */}
         <div className="p-6 pb-4">
-          <span
-            className="text-2xl font-extrabold tracking-tight select-none"
-            style={{ color: "var(--ink)" }}
-          >
-            ota
-          </span>
+          <OtaLogo width={100} />
         </div>
 
         <nav className="flex-1 px-3 space-y-1">
