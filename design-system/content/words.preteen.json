@@ -3,17 +3,20 @@
     "lemma": "perceive",
     "part_of_speech": "verb",
     "level": 4,
-    "definition": "To notice or understand something using your senses or mind.",
-    "example": "I didn't perceive the danger until the dog barked loudly.",
+    "definition": "To notice or become aware of something using your senses or mind.",
+    "example": "I could perceive a slight change in her mood before she even spoke.",
     "age_bands": [
       "tween"
     ],
     "reviewed": false,
     "clues": [
       {
-        "clue_text": "A synonym for notice or detect, often used with senses.",
+        "clue_text": "Another way to say notice, see, or sense something.",
         "accepted_answers": [
-          "perceive"
+          "perceive",
+          "notice",
+          "sense",
+          "detect"
         ]
       }
     ]
@@ -22,17 +25,19 @@
     "lemma": "contradict",
     "part_of_speech": "verb",
     "level": 4,
-    "definition": "To say something that is the opposite of what someone else said.",
-    "example": "Don't contradict your teacher when she is explaining the rules.",
+    "definition": "To say something that is the opposite of what someone else just said.",
+    "example": "The science textbook seems to contradict what the teacher explained yesterday.",
     "age_bands": [
       "tween"
     ],
     "reviewed": false,
     "clues": [
       {
-        "clue_text": "To oppose or disagree with a statement by saying the opposite.",
+        "clue_text": "When your statement clashes with or opposes another person's claim.",
         "accepted_answers": [
-          "contradict"
+          "contradict",
+          "oppose",
+          "conflict"
         ]
       }
     ]
@@ -40,18 +45,21 @@
   {
     "lemma": "determine",
     "part_of_speech": "verb",
-    "level": 3,
+    "level": 4,
     "definition": "To find out exactly what something is or to make a firm decision.",
-    "example": "We need to determine which route is the fastest to school.",
+    "example": "We need to determine which path leads to the main entrance of the museum.",
     "age_bands": [
       "tween"
     ],
     "reviewed": false,
     "clues": [
       {
-        "clue_text": "To decide or figure out a fact or outcome definitively.",
+        "clue_text": "The act of figuring out or deciding something for sure.",
         "accepted_answers": [
-          "determine"
+          "determine",
+          "decide",
+          "ascertain",
+          "establish"
         ]
       }
     ]
@@ -60,17 +68,20 @@
     "lemma": "evident",
     "part_of_speech": "adjective",
     "level": 5,
-    "definition": "Something that is easy to see, understand, or prove clearly.",
-    "example": "It was evident that she had studied hard for the exam.",
+    "definition": "Clearly seen or understood; obvious to the eye or mind.",
+    "example": "It was evident that the puppy had been playing in the mud all day.",
     "age_bands": [
       "tween"
     ],
     "reviewed": false,
     "clues": [
       {
-        "clue_text": "A word meaning obvious, clear, or plainly visible to all.",
+        "clue_text": "A synonym for obvious or clear, often used in formal writing.",
         "accepted_answers": [
-          "evident"
+          "evident",
+          "obvious",
+          "clear",
+          "apparent"
         ]
       }
     ]
@@ -78,18 +89,21 @@
   {
     "lemma": "significant",
     "part_of_speech": "adjective",
-    "level": 3,
-    "definition": "Important, large enough to matter, or having a special meaning.",
-    "example": "There was a significant improvement in her grades this term.",
+    "level": 4,
+    "definition": "Important, large, or having a real effect on something.",
+    "example": "There was a significant drop in the temperature after the storm arrived.",
     "age_bands": [
       "tween"
     ],
     "reviewed": false,
     "clues": [
       {
-        "clue_text": "Describes something important, notable, or having a meaningful effect.",
+        "clue_text": "Describes something that matters a lot or is quite large in size.",
         "accepted_answers": [
-          "significant"
+          "significant",
+          "important",
+          "major",
+          "substantial"
         ]
       }
     ]
@@ -98,17 +112,41 @@
     "lemma": "adequate",
     "part_of_speech": "adjective",
     "level": 5,
-    "definition": "Enough or good enough for the purpose, but not excellent.",
-    "example": "We have adequate supplies for the trip, so we are fine.",
+    "definition": "Good enough or enough in quantity to satisfy a need, but not perfect.",
+    "example": "The shelter provided adequate food and water for the lost hikers.",
     "age_bands": [
       "tween"
     ],
     "reviewed": false,
     "clues": [
       {
-        "clue_text": "Means sufficient or acceptable; enough to meet a basic need.",
+        "clue_text": "Means sufficient or enough, but implies it is just barely good enough.",
         "accepted_answers": [
-          "adequate"
+          "adequate",
+          "sufficient",
+          "enough",
+          "acceptable"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "assume",
+    "part_of_speech": "verb",
+    "level": 3,
+    "definition": "To believe something is true without having proof.",
+    "example": "I didn't ask if you were ready, I just assumed you were.",
+    "age_bands": [
+      "tween"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Guessing without checking first.",
+        "accepted_answers": [
+          "assume",
+          "assumed",
+          "assuming"
         ]
       }
     ]
@@ -117,74 +155,121 @@
     "lemma": "obvious",
     "part_of_speech": "adjective",
     "level": 3,
-    "definition": "Very easy to see or understand; clearly true.",
-    "example": "It was obvious that the team had lost the match.",
+    "definition": "Very easy to see or understand.",
+    "example": "It was obvious that the cat had knocked over the vase.",
     "age_bands": [
       "tween"
     ],
     "reviewed": false,
     "clues": [
       {
-        "clue_text": "This word means something is clear and easy to spot.",
+        "clue_text": "Clearly seen; not hidden.",
         "accepted_answers": [
-          "obvious"
+          "obvious",
+          "evident"
         ]
       }
     ]
   },
   {
-    "lemma": "imply",
+    "lemma": "argue",
     "part_of_speech": "verb",
-    "level": 4,
-    "definition": "To suggest something without saying it directly or clearly.",
-    "example": "Her smile implied that she was happy with the result.",
+    "level": 3,
+    "definition": "To give reasons for or against an idea.",
+    "example": "She argued that we should play outside instead of inside.",
     "age_bands": [
       "tween"
     ],
     "reviewed": false,
     "clues": [
       {
-        "clue_text": "To hint at something without saying it out loud.",
+        "clue_text": "Debate with reasons; disagree.",
         "accepted_answers": [
-          "imply"
+          "argue",
+          "argued",
+          "arguing"
         ]
       }
     ]
   },
   {
-    "lemma": "ensure",
+    "lemma": "improve",
     "part_of_speech": "verb",
-    "level": 4,
-    "definition": "To make certain that something will happen or be true.",
-    "example": "We need to ensure everyone brings their own water bottle.",
+    "level": 3,
+    "definition": "To make something better than it was before.",
+    "example": "I studied hard to improve my spelling score on the test.",
     "age_bands": [
       "tween"
     ],
     "reviewed": false,
     "clues": [
       {
-        "clue_text": "To make sure something definitely happens or is correct.",
+        "clue_text": "Make better; enhance quality.",
         "accepted_answers": [
-          "ensure"
+          "improve",
+          "improved",
+          "improving"
         ]
       }
     ]
   },
   {
-    "lemma": "essential",
+    "lemma": "unfair",
     "part_of_speech": "adjective",
-    "level": 4,
-    "definition": "Absolutely necessary or extremely important for something to work.",
-    "example": "Sleep is essential for your brain to work well.",
+    "level": 3,
+    "definition": "Not treating people in a just or equal way.",
+    "example": "It was unfair that one player got to choose the team first.",
     "age_bands": [
       "tween"
     ],
     "reviewed": false,
     "clues": [
       {
-        "clue_text": "If it is missing, the thing cannot function properly.",
+        "clue_text": "Not just; biased treatment.",
         "accepted_answers": [
-          "essential"
+          "unfair",
+          "biased"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "decide",
+    "part_of_speech": "verb",
+    "level": 3,
+    "definition": "To make a choice after thinking about options.",
+    "example": "We had to decide which movie to watch after school.",
+    "age_bands": [
+      "tween"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Choose; settle on an option.",
+        "accepted_answers": [
+          "decide",
+          "decided",
+          "deciding"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "accomplish",
+    "part_of_speech": "verb",
+    "level": 4,
+    "definition": "To successfully complete a task or achieve a goal you aimed for.",
+    "example": "We managed to accomplish the project ahead of the deadline.",
+    "age_bands": [
+      "tween"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "It means to carry out or finish a job successfully.",
+        "accepted_answers": [
+          "accomplish",
+          "achieve"
         ]
       }
     ]
@@ -192,18 +277,20 @@
   {
     "lemma": "consequence",
     "part_of_speech": "noun",
-    "level": 5,
-    "definition": "A result or effect of an action or decision.",
-    "example": "The consequence of breaking the rules was a detention.",
+    "level": 3,
+    "definition": "A result or effect that follows from an action or event.",
+    "example": "Breaking the rules had serious consequences for him.",
     "age_bands": [
       "tween"
     ],
     "reviewed": false,
     "clues": [
       {
-        "clue_text": "The result that follows after you do something.",
+        "clue_text": "The result that happens because of something you did.",
         "accepted_answers": [
-          "consequence"
+          "consequence",
+          "result",
+          "outcome"
         ]
       }
     ]
@@ -211,138 +298,19 @@
   {
     "lemma": "persuade",
     "part_of_speech": "verb",
-    "level": 5,
-    "definition": "To convince someone to do something or believe something.",
-    "example": "I tried to persuade my dad to let me stay up late.",
-    "age_bands": [
-      "tween"
-    ],
-    "reviewed": false,
-    "clues": [
-      {
-        "clue_text": "To talk someone into doing what you want them to do.",
-        "accepted_answers": [
-          "persuade"
-        ]
-      }
-    ]
-  },
-  {
-    "lemma": "propose",
-    "part_of_speech": "verb",
     "level": 3,
-    "definition": "To suggest an idea or plan for people to think about.",
-    "example": "I propose we take a break and get some snacks.",
+    "definition": "To convince someone to do something or believe a certain idea.",
+    "example": "I tried to persuade my parents to let me stay up late.",
     "age_bands": [
       "tween"
     ],
     "reviewed": false,
     "clues": [
       {
-        "clue_text": "If you have a new idea, you might offer it here.",
+        "clue_text": "To convince someone by giving good reasons.",
         "accepted_answers": [
-          "propose",
-          "suggest"
-        ]
-      }
-    ]
-  },
-  {
-    "lemma": "rely",
-    "part_of_speech": "verb",
-    "level": 3,
-    "definition": "To trust someone or something to help you.",
-    "example": "You can rely on me to keep your secret.",
-    "age_bands": [
-      "tween"
-    ],
-    "reviewed": false,
-    "clues": [
-      {
-        "clue_text": "If you trust a friend, you depend on their support.",
-        "accepted_answers": [
-          "rely",
-          "depend"
-        ]
-      }
-    ]
-  },
-  {
-    "lemma": "hesitate",
-    "part_of_speech": "verb",
-    "level": 3,
-    "definition": "To pause for a moment because you are unsure.",
-    "example": "She hesitated before answering the difficult question.",
-    "age_bands": [
-      "tween"
-    ],
-    "reviewed": false,
-    "clues": [
-      {
-        "clue_text": "When you are nervous, you might pause before acting.",
-        "accepted_answers": [
-          "hesitate",
-          "waver"
-        ]
-      }
-    ]
-  },
-  {
-    "lemma": "curious",
-    "part_of_speech": "adjective",
-    "level": 3,
-    "definition": "Wanting to know or learn more about something.",
-    "example": "I was curious about how the volcano erupted.",
-    "age_bands": [
-      "tween"
-    ],
-    "reviewed": false,
-    "clues": [
-      {
-        "clue_text": "If you want to know more, you feel this way.",
-        "accepted_answers": [
-          "curious",
-          "inquisitive"
-        ]
-      }
-    ]
-  },
-  {
-    "lemma": "shy",
-    "part_of_speech": "adjective",
-    "level": 4,
-    "definition": "Feeling nervous or uncomfortable around other people.",
-    "example": "He was too shy to introduce himself to the new class.",
-    "age_bands": [
-      "tween"
-    ],
-    "reviewed": false,
-    "clues": [
-      {
-        "clue_text": "Some kids feel this way when meeting new people.",
-        "accepted_answers": [
-          "shy",
-          "timid"
-        ]
-      }
-    ]
-  },
-  {
-    "lemma": "brave",
-    "part_of_speech": "adjective",
-    "level": 4,
-    "definition": "Having the courage to do something difficult or scary.",
-    "example": "It was brave of you to speak up in class.",
-    "age_bands": [
-      "tween"
-    ],
-    "reviewed": false,
-    "clues": [
-      {
-        "clue_text": "You need this quality to face your fears.",
-        "accepted_answers": [
-          "brave",
-          "courageous"
+          "persuade",
+          "convince"
         ]
       }
     ]
@@ -350,20 +318,77 @@
   {
     "lemma": "inevitable",
     "part_of_speech": "adjective",
-    "level": 4,
-    "definition": "Something that will definitely happen and cannot be stopped.",
-    "example": "It was inevitable that the ice cream would melt on the hot sidewalk.",
+    "level": 5,
+    "definition": "Certain to happen; impossible to avoid or prevent.",
+    "example": "It was inevitable that the surprise party would be discovered.",
     "age_bands": [
       "tween"
     ],
     "reviewed": false,
     "clues": [
       {
-        "clue_text": "Unavoidable; certain to occur; cannot be prevented.",
+        "clue_text": "Something that is sure to happen and cannot be stopped.",
         "accepted_answers": [
           "inevitable",
-          "unavoidable",
-          "certain"
+          "unavoidable"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "implement",
+    "part_of_speech": "verb",
+    "level": 5,
+    "definition": "To put a plan or idea into action so it starts working.",
+    "example": "The school decided to implement a new recycling program.",
+    "age_bands": [
+      "tween"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "To put a plan or system into effect.",
+        "accepted_answers": [
+          "implement",
+          "execute"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "resilient",
+    "part_of_speech": "adjective",
+    "level": 5,
+    "definition": "Able to recover quickly from difficulties or failure.",
+    "example": "She was resilient and kept trying after losing the game.",
+    "age_bands": [
+      "tween"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Bounces back quickly from bad situations.",
+        "accepted_answers": [
+          "resilient"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "hypothesis",
+    "part_of_speech": "noun",
+    "level": 5,
+    "definition": "An educated guess that can be tested with evidence.",
+    "example": "My hypothesis is that plants grow faster with more sunlight.",
+    "age_bands": [
+      "tween"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "A testable guess in science experiments.",
+        "accepted_answers": [
+          "hypothesis"
         ]
       }
     ]
@@ -372,61 +397,137 @@
     "lemma": "ambiguous",
     "part_of_speech": "adjective",
     "level": 5,
-    "definition": "Having more than one meaning; unclear which one is correct.",
-    "example": "His answer was ambiguous, so I didn't know if he said yes or no.",
+    "definition": "Having more than one possible meaning; unclear.",
+    "example": "The instructions were ambiguous, so I wasn't sure what to do.",
     "age_bands": [
       "tween"
     ],
     "reviewed": false,
     "clues": [
       {
-        "clue_text": "Unclear; open to different interpretations; confusing in meaning.",
+        "clue_text": "Vague or open to different interpretations.",
         "accepted_answers": [
-          "ambiguous",
-          "unclear",
-          "vague"
+          "ambiguous"
         ]
       }
     ]
   },
   {
-    "lemma": "coincidence",
-    "part_of_speech": "noun",
-    "level": 4,
-    "definition": "Two things happening at the same time by chance, not planned.",
-    "example": "It was a strange coincidence that we both wore the same shirt to school.",
+    "lemma": "mitigate",
+    "part_of_speech": "verb",
+    "level": 6,
+    "definition": "To make something bad less severe or painful.",
+    "example": "Wearing a helmet helps mitigate the risk of head injuries.",
     "age_bands": [
       "tween"
     ],
     "reviewed": false,
     "clues": [
       {
-        "clue_text": "A chance meeting or event; happening by accident.",
+        "clue_text": "Reduce the impact of a problem.",
         "accepted_answers": [
-          "coincidence",
-          "chance",
-          "accident"
+          "mitigate"
         ]
       }
     ]
   },
   {
-    "lemma": "diligent",
+    "lemma": "compelling",
     "part_of_speech": "adjective",
-    "level": 5,
-    "definition": "Working hard and carefully to do something well.",
-    "example": "She is a diligent student who always finishes her homework on time.",
+    "level": 4,
+    "definition": "Very interesting or convincing; hard to ignore.",
+    "example": "The documentary presented a compelling argument for saving whales.",
     "age_bands": [
       "tween"
     ],
     "reviewed": false,
     "clues": [
       {
-        "clue_text": "Hardworking; careful; showing steady effort and attention.",
+        "clue_text": "Strongly attractive or persuasive.",
         "accepted_answers": [
-          "diligent",
-          "hardworking",
-          "careful"
+          "compelling"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "infer",
+    "part_of_speech": "verb",
+    "level": 4,
+    "definition": "To guess a fact based on clues you have.",
+    "example": "I can infer from her face that she didn't like the surprise.",
+    "age_bands": [
+      "tween"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Guessing based on hints or evidence rather than direct proof.",
+        "accepted_answers": [
+          "infer",
+          "deduce"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "hinder",
+    "part_of_speech": "verb",
+    "level": 4,
+    "definition": "To slow down or make it difficult for something to happen.",
+    "example": "The heavy rain hindered our progress on the hike.",
+    "age_bands": [
+      "tween"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "To block, delay, or get in the way of action.",
+        "accepted_answers": [
+          "hinder",
+          "impede"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "verify",
+    "part_of_speech": "verb",
+    "level": 4,
+    "definition": "To check if something is true or correct.",
+    "example": "Please verify your answers before handing in the test.",
+    "age_bands": [
+      "tween"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "You do this to make sure facts are right.",
+        "accepted_answers": [
+          "verify",
+          "confirm",
+          "check"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "incentive",
+    "part_of_speech": "noun",
+    "level": 5,
+    "definition": "A reward or reason that encourages you to do something.",
+    "example": "The extra allowance was a good incentive to clean my room.",
+    "age_bands": [
+      "tween"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "A prize or reason that makes you want to act.",
+        "accepted_answers": [
+          "incentive",
+          "motivation",
+          "reward"
         ]
       }
     ]
@@ -435,15 +536,15 @@
     "lemma": "reluctant",
     "part_of_speech": "adjective",
     "level": 4,
-    "definition": "Unwilling to do something; feeling hesitant or slow to act.",
-    "example": "He was reluctant to try the new food because it looked weird.",
+    "definition": "Showing hesitation or unwillingness to do something.",
+    "example": "He was reluctant to leave the party early.",
     "age_bands": [
       "tween"
     ],
     "reviewed": false,
     "clues": [
       {
-        "clue_text": "Unwilling; hesitant; slow to agree or act.",
+        "clue_text": "Not wanting to do something; feeling hesitant.",
         "accepted_answers": [
           "reluctant",
           "unwilling",
@@ -453,101 +554,127 @@
     ]
   },
   {
-    "lemma": "hypothesis",
-    "part_of_speech": "noun",
-    "level": 6,
-    "definition": "A guess or idea that you test to see if it is true.",
-    "example": "Our hypothesis was that the plant grows faster with more sunlight.",
+    "lemma": "allocate",
+    "part_of_speech": "verb",
+    "level": 5,
+    "definition": "To give or set apart a specific amount of money or time.",
+    "example": "We need to allocate more time for the science project.",
     "age_bands": [
       "tween"
     ],
     "reviewed": false,
     "clues": [
       {
-        "clue_text": "An unproven idea; a scientific guess to be tested.",
+        "clue_text": "To assign or distribute a specific share of resources.",
         "accepted_answers": [
-          "hypothesis",
-          "theory",
-          "guess"
+          "allocate",
+          "assign",
+          "distribute"
         ]
       }
     ]
   },
   {
-    "lemma": "assume",
+    "lemma": "coincidence",
+    "part_of_speech": "noun",
+    "level": 3,
+    "definition": "When two things happen at the same time by chance.",
+    "example": "It was a coincidence that we both bought the same book.",
+    "age_bands": [
+      "tween"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "A lucky or funny chance meeting or event match.",
+        "accepted_answers": [
+          "coincidence",
+          "chance",
+          "accident"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "feasible",
+    "part_of_speech": "adjective",
+    "level": 6,
+    "definition": "Possible and practical to do with available resources.",
+    "example": "Building a rocket in the garage is not feasible.",
+    "age_bands": [
+      "tween"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Something you can actually do; workable and practical.",
+        "accepted_answers": [
+          "feasible",
+          "workable",
+          "practical"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "beneficial",
+    "part_of_speech": "adjective",
+    "level": 3,
+    "definition": "Good for someone or something; helpful in a positive way.",
+    "example": "Getting enough sleep is beneficial for your brain and body.",
+    "age_bands": [
+      "tween"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Synonym of helpful or good for you.",
+        "accepted_answers": [
+          "beneficial",
+          "helpful",
+          "good"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "hesitate",
     "part_of_speech": "verb",
     "level": 3,
-    "definition": "To accept something is true without proof or asking questions.",
-    "example": "Don't assume I know the answer just because you're older.",
+    "definition": "To pause or delay in acting because you are not sure.",
+    "example": "She hesitated before raising her hand to answer the question.",
     "age_bands": [
       "tween"
     ],
     "reviewed": false,
     "clues": [
       {
-        "clue_text": "Guessing that a fact is true without checking the evidence.",
+        "clue_text": "To wait a moment because you are unsure.",
         "accepted_answers": [
-          "assume",
-          "presume"
+          "hesitate",
+          "linger",
+          "pause"
         ]
       }
     ]
   },
   {
-    "lemma": "impact",
-    "part_of_speech": "noun",
-    "level": 3,
-    "definition": "A strong effect or influence that something has on a person or place.",
-    "example": "The new rules had a big impact on how we play soccer.",
-    "age_bands": [
-      "tween"
-    ],
-    "reviewed": false,
-    "clues": [
-      {
-        "clue_text": "The effect a storm or a decision has on your life.",
-        "accepted_answers": [
-          "impact",
-          "effect"
-        ]
-      }
-    ]
-  },
-  {
-    "lemma": "stamina",
-    "part_of_speech": "noun",
-    "level": 4,
-    "definition": "The physical or mental strength to keep doing something for a long time.",
-    "example": "Running the three-mile race requires a lot of stamina.",
-    "age_bands": [
-      "tween"
-    ],
-    "reviewed": false,
-    "clues": [
-      {
-        "clue_text": "Energy you need to run a marathon without stopping.",
-        "accepted_answers": [
-          "stamina",
-          "endurance"
-        ]
-      }
-    ]
-  },
-  {
-    "lemma": "ambitious",
+    "lemma": "curious",
     "part_of_speech": "adjective",
-    "level": 4,
-    "definition": "Having a strong desire to achieve great things or reach high goals.",
-    "example": "She is very ambitious and wants to be the team captain next year.",
+    "level": 3,
+    "definition": "Wanting to know or learn something; interested in a topic.",
+    "example": "I am curious about how dinosaurs lived so long ago.",
     "age_bands": [
       "tween"
     ],
     "reviewed": false,
     "clues": [
       {
-        "clue_text": "Describes someone with big dreams and strong goals.",
+        "clue_text": "Feeling eager to learn or discover more.",
         "accepted_answers": [
-          "ambitious"
+          "curious",
+          "interested",
+          "eager"
         ]
       }
     ]
@@ -555,219 +682,322 @@
   {
     "lemma": "reliable",
     "part_of_speech": "adjective",
-    "level": 3,
-    "definition": "Can be trusted to do what is expected consistently and correctly.",
-    "example": "My brother is reliable because he always finishes his chores on time.",
+    "level": 4,
+    "definition": "Consistently good in quality or performance; able to be trusted.",
+    "example": "My older brother is a reliable friend who always keeps his promises.",
     "age_bands": [
       "tween"
     ],
     "reviewed": false,
     "clues": [
       {
-        "clue_text": "You can trust this person to keep their promise.",
+        "clue_text": "Someone or something you can count on.",
         "accepted_answers": [
           "reliable",
-          "trustworthy"
+          "trustworthy",
+          "dependable"
         ]
       }
     ]
   },
   {
-    "lemma": "curiosity",
-    "part_of_speech": "noun",
-    "level": 4,
-    "definition": "A strong desire to learn or know more about something.",
-    "example": "Her curiosity about space led her to read three books about planets.",
-    "age_bands": [
-      "tween"
-    ],
-    "reviewed": false,
-    "clues": [
-      {
-        "clue_text": "The feeling that makes you want to know more.",
-        "accepted_answers": [
-          "curiosity",
-          "inquisitiveness"
-        ]
-      }
-    ]
-  },
-  {
-    "lemma": "foster",
-    "part_of_speech": "verb",
-    "level": 5,
-    "definition": "To encourage the development or growth of something positive.",
-    "example": "The teacher tries to foster a sense of teamwork in the classroom.",
-    "age_bands": [
-      "tween"
-    ],
-    "reviewed": false,
-    "clues": [
-      {
-        "clue_text": "To help something grow or develop well.",
-        "accepted_answers": [
-          "foster"
-        ]
-      }
-    ]
-  },
-  {
-    "lemma": "compromise",
-    "part_of_speech": "noun",
-    "level": 4,
-    "definition": "An agreement reached by each side giving up some of its demands.",
-    "example": "We reached a compromise on the rules for our new game.",
-    "age_bands": [
-      "tween"
-    ],
-    "reviewed": false,
-    "clues": [
-      {
-        "clue_text": "A deal where everyone gives up a little to agree.",
-        "accepted_answers": [
-          "compromise",
-          "settlement"
-        ]
-      }
-    ]
-  },
-  {
-    "lemma": "magnify",
-    "part_of_speech": "verb",
-    "level": 4,
-    "definition": "To make something look or seem larger than it actually is.",
-    "example": "The microscope can magnify tiny insects so we can see their eyes.",
-    "age_bands": [
-      "tween"
-    ],
-    "reviewed": false,
-    "clues": [
-      {
-        "clue_text": "A telescope or lens does this to faraway stars.",
-        "accepted_answers": [
-          "magnify"
-        ]
-      }
-    ]
-  },
-  {
-    "lemma": "diminish",
-    "part_of_speech": "verb",
-    "level": 4,
-    "definition": "To become smaller, weaker, or less important over time.",
-    "example": "My fear of the dark seemed to diminish as I got older.",
-    "age_bands": [
-      "tween"
-    ],
-    "reviewed": false,
-    "clues": [
-      {
-        "clue_text": "Opposite of grow or increase; shrink in importance.",
-        "accepted_answers": [
-          "diminish",
-          "decrease",
-          "reduce"
-        ]
-      }
-    ]
-  },
-  {
-    "lemma": "vivid",
+    "lemma": "annoying",
     "part_of_speech": "adjective",
     "level": 3,
-    "definition": "Full of bright colors, or very clear and easy to imagine.",
-    "example": "The movie had a vivid description of the ancient castle.",
+    "definition": "Making you feel slightly angry or impatient; irritating.",
+    "example": "The loud music from the next room was really annoying.",
     "age_bands": [
       "tween"
     ],
     "reviewed": false,
     "clues": [
       {
-        "clue_text": "Describes bright colors or a clear mental picture.",
+        "clue_text": "Something that makes you feel irritated or mad.",
         "accepted_answers": [
-          "vivid",
-          "bright",
-          "clear"
+          "annoying",
+          "irritating",
+          "bothersome"
         ]
       }
     ]
   },
   {
-    "lemma": "resilient",
+    "lemma": "satisfying",
+    "part_of_speech": "adjective",
+    "level": 4,
+    "definition": "Giving you a feeling of pleasure or fulfillment.",
+    "example": "It was satisfying to finally solve the difficult math problem.",
+    "age_bands": [
+      "tween"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Feeling of pleasure or contentment after doing something.",
+        "accepted_answers": [
+          "satisfying",
+          "pleasing",
+          "fulfilling"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "essential",
+    "part_of_speech": "adjective",
+    "level": 3,
+    "definition": "Something that is absolutely needed and cannot be missing or removed.",
+    "example": "Water and oxygen are essential for all living things to survive.",
+    "age_bands": [
+      "tween"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "If you lack this, you simply cannot function or continue.",
+        "accepted_answers": [
+          "essential",
+          "vital",
+          "crucial",
+          "critical"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "suggest",
+    "part_of_speech": "verb",
+    "level": 3,
+    "definition": "To offer an idea or plan for someone else to consider.",
+    "example": "I suggest we take a break before starting the next round.",
+    "age_bands": [
+      "tween"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "It is a gentle way to propose an idea without demanding it.",
+        "accepted_answers": [
+          "suggest",
+          "propose",
+          "recommend"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "accurate",
+    "part_of_speech": "adjective",
+    "level": 4,
+    "definition": "Correct and free from mistakes; precise in detail.",
+    "example": "Make sure your math answers are accurate before turning in the test.",
+    "age_bands": [
+      "tween"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "This word means right and exact, not wrong.",
+        "accepted_answers": [
+          "accurate"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "rely",
+    "part_of_speech": "verb",
+    "level": 3,
+    "definition": "To depend on someone or something for support or help.",
+    "example": "I can always rely on my sister to help me with homework.",
+    "age_bands": [
+      "tween"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "You do this when you trust someone to help you.",
+        "accepted_answers": [
+          "rely",
+          "depend"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "survive",
+    "part_of_speech": "verb",
+    "level": 3,
+    "definition": "To continue to live or exist despite danger or difficulty.",
+    "example": "The cat managed to survive the fall from the tree.",
+    "age_bands": [
+      "tween"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "This means staying alive even when things are hard.",
+        "accepted_answers": [
+          "survive",
+          "live"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "assist",
+    "part_of_speech": "verb",
+    "level": 5,
+    "definition": "To help someone with a task or problem.",
+    "example": "The librarian will assist you in finding the right book.",
+    "age_bands": [
+      "tween"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "A formal way to say help someone out.",
+        "accepted_answers": [
+          "assist",
+          "help"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "avoid",
+    "part_of_speech": "verb",
+    "level": 3,
+    "definition": "To stay away from something or not do it.",
+    "example": "Try to avoid walking on the wet grass after it rains.",
+    "age_bands": [
+      "tween"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "This means to keep away from a bad thing.",
+        "accepted_answers": [
+          "avoid",
+          "stay away from"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "secure",
     "part_of_speech": "adjective",
     "level": 5,
-    "definition": "Able to recover quickly from difficult situations or problems.",
-    "example": "She is very resilient because she always bounces back from losing games.",
+    "definition": "Safe, protected, or firmly in place.",
+    "example": "Please make sure the door is locked and secure.",
     "age_bands": [
       "tween"
     ],
     "reviewed": false,
     "clues": [
       {
-        "clue_text": "Bouncy ball quality; able to recover from bad luck.",
+        "clue_text": "This word means safe and tight, like a lock.",
         "accepted_answers": [
-          "resilient",
-          "tough",
-          "strong"
+          "secure",
+          "safe"
         ]
       }
     ]
   },
   {
-    "lemma": "anticipate",
+    "lemma": "accumulate",
+    "part_of_speech": "verb",
+    "level": 4,
+    "definition": "To gather or collect things over a period of time.",
+    "example": "Dust tends to accumulate on top of the bookshelf if you don't clean it.",
+    "age_bands": [
+      "tween"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Things pile up or collect over time.",
+        "accepted_answers": [
+          "accumulate"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "demonstrate",
+    "part_of_speech": "verb",
+    "level": 4,
+    "definition": "To show clearly that something is true or to show how something works.",
+    "example": "The teacher will demonstrate how to solve the math problem on the board.",
+    "age_bands": [
+      "tween"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "To show or prove something clearly to others.",
+        "accepted_answers": [
+          "demonstrate",
+          "show"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "justify",
     "part_of_speech": "verb",
     "level": 5,
-    "definition": "To expect something to happen in the future and prepare for it.",
-    "example": "We anticipated heavy rain, so we brought umbrellas to the park.",
+    "definition": "To give a good reason for something you did or said.",
+    "example": "He tried to justify why he was late to school.",
     "age_bands": [
       "tween"
     ],
     "reviewed": false,
     "clues": [
       {
-        "clue_text": "Look ahead and expect what is coming next.",
+        "clue_text": "To explain why something is right or reasonable.",
         "accepted_answers": [
-          "anticipate",
-          "expect",
-          "predict"
+          "justify"
         ]
       }
     ]
   },
   {
-    "lemma": "validate",
+    "lemma": "prioritize",
     "part_of_speech": "verb",
     "level": 4,
-    "definition": "To confirm that something is correct or true.",
-    "example": "The teacher validated my answer by showing the proof on the board.",
+    "definition": "To decide which tasks are most important and do them first.",
+    "example": "I had to prioritize my math homework before playing video games.",
     "age_bands": [
       "tween"
     ],
     "reviewed": false,
     "clues": [
       {
-        "clue_text": "Confirming accuracy or truthfulness of a claim.",
+        "clue_text": "You must rank your errands by importance to manage your time well.",
         "accepted_answers": [
-          "validate"
+          "prioritize",
+          "prioritise"
         ]
       }
     ]
   },
   {
-    "lemma": "allocate",
-    "part_of_speech": "verb",
+    "lemma": "narrative",
+    "part_of_speech": "noun",
     "level": 4,
-    "definition": "To decide how much time or money to use for something.",
-    "example": "I need to allocate more time to finish my science project.",
+    "definition": "A story or account of events, often told in a particular way.",
+    "example": "The movie changed the whole narrative about the villain's motivation.",
     "age_bands": [
       "tween"
     ],
     "reviewed": false,
     "clues": [
       {
-        "clue_text": "Distributing resources or time for a specific purpose.",
+        "clue_text": "A sequence of events told as a story.",
         "accepted_answers": [
-          "allocate"
+          "narrative",
+          "story"
         ]
       }
     ]
@@ -776,297 +1006,38 @@
     "lemma": "obstacle",
     "part_of_speech": "noun",
     "level": 3,
-    "definition": "A problem or barrier that stops you from reaching your goal.",
-    "example": "The broken bridge was a huge obstacle for our hiking trip.",
+    "definition": "A barrier or difficulty that blocks progress toward a goal.",
+    "example": "The steep hill was a major obstacle for the hikers.",
     "age_bands": [
       "tween"
     ],
     "reviewed": false,
     "clues": [
       {
-        "clue_text": "A block or barrier in your path that you must overcome.",
+        "clue_text": "A blockage or difficulty that prevents forward movement.",
         "accepted_answers": [
           "obstacle",
-          "hurdle",
-          "barrier"
+          "blockade"
         ]
       }
     ]
   },
   {
-    "lemma": "assure",
-    "part_of_speech": "verb",
-    "level": 4,
-    "definition": "to tell someone that something is true or will happen to make them feel safe.",
-    "example": "The teacher assured us that the test would be fair.",
-    "age_bands": [
-      "tween"
-    ],
-    "reviewed": false,
-    "clues": [
-      {
-        "clue_text": "To make someone feel certain about a fact.",
-        "accepted_answers": [
-          "assure"
-        ]
-      }
-    ]
-  },
-  {
-    "lemma": "unanimous",
-    "part_of_speech": "adjective",
-    "level": 4,
-    "definition": "Everyone in a group agrees on the same decision or opinion.",
-    "example": "The class voted unanimously to choose the blue banner for the spring fair.",
-    "age_bands": [
-      "tween"
-    ],
-    "reviewed": false,
-    "clues": [
-      {
-        "clue_text": "This describes a vote where every single person agrees.",
-        "accepted_answers": [
-          "unanimous"
-        ]
-      }
-    ]
-  },
-  {
-    "lemma": "comprehensive",
-    "part_of_speech": "adjective",
-    "level": 5,
-    "definition": "Covering all parts or aspects of something in a complete way.",
-    "example": "Our science project included a comprehensive list of all the materials used.",
-    "age_bands": [
-      "tween"
-    ],
-    "reviewed": false,
-    "clues": [
-      {
-        "clue_text": "A guide that includes every detail leaves nothing out and is this.",
-        "accepted_answers": [
-          "comprehensive"
-        ]
-      }
-    ]
-  },
-  {
-    "lemma": "perspective",
+    "lemma": "curiosity",
     "part_of_speech": "noun",
-    "level": 4,
-    "definition": "A particular way of thinking about or understanding a situation.",
-    "example": "Reading the history book gave me a new perspective on ancient Rome.",
-    "age_bands": [
-      "tween"
-    ],
-    "reviewed": false,
-    "clues": [
-      {
-        "clue_text": "Your point of view or way of seeing things is your this.",
-        "accepted_answers": [
-          "perspective",
-          "point of view",
-          "viewpoint"
-        ]
-      }
-    ]
-  },
-  {
-    "lemma": "facilitate",
-    "part_of_speech": "verb",
-    "level": 5,
-    "definition": "To make an action or process easier or help it happen smoothly.",
-    "example": "The teacher used diagrams to facilitate understanding of the complex math problem.",
-    "age_bands": [
-      "tween"
-    ],
-    "reviewed": false,
-    "clues": [
-      {
-        "clue_text": "To make something easier to do or understand is to this it.",
-        "accepted_answers": [
-          "facilitate"
-        ]
-      }
-    ]
-  },
-  {
-    "lemma": "logical",
-    "part_of_speech": "adjective",
     "level": 3,
-    "definition": "Based on reason and sense rather than emotion or guessing.",
-    "example": "It was logical to bring an umbrella because the sky looked very dark.",
+    "definition": "A strong desire to know or learn something new.",
+    "example": "Her curiosity led her to read the entire encyclopedia.",
     "age_bands": [
       "tween"
     ],
     "reviewed": false,
     "clues": [
       {
-        "clue_text": "A solution that makes sense and follows good reason is this.",
+        "clue_text": "The eagerness to discover something unknown.",
         "accepted_answers": [
-          "logical"
-        ]
-      }
-    ]
-  },
-  {
-    "lemma": "absurd",
-    "part_of_speech": "adjective",
-    "level": 3,
-    "definition": "So silly or unreasonable that it is not believable.",
-    "example": "Wearing a puffer jacket in the desert is quite absurd.",
-    "age_bands": [
-      "tween"
-    ],
-    "reviewed": false,
-    "clues": [
-      {
-        "clue_text": "A word for something so crazy it defies logic.",
-        "accepted_answers": [
-          "absurd",
-          "ridiculous"
-        ]
-      }
-    ]
-  },
-  {
-    "lemma": "beware",
-    "part_of_speech": "verb",
-    "level": 3,
-    "definition": "To be cautious or watch out for danger.",
-    "example": "Beware of the wet floor in the hallway.",
-    "age_bands": [
-      "tween"
-    ],
-    "reviewed": false,
-    "clues": [
-      {
-        "clue_text": "A warning to watch out for danger.",
-        "accepted_answers": [
-          "beware",
-          "watch out"
-        ]
-      }
-    ]
-  },
-  {
-    "lemma": "stubborn",
-    "part_of_speech": "adjective",
-    "level": 3,
-    "definition": "Refusing to change your mind or agree with others.",
-    "example": "He was too stubborn to accept the new rule.",
-    "age_bands": [
-      "tween"
-    ],
-    "reviewed": false,
-    "clues": [
-      {
-        "clue_text": "Describes someone who refuses to change their mind.",
-        "accepted_answers": [
-          "stubborn",
-          "headstrong"
-        ]
-      }
-    ]
-  },
-  {
-    "lemma": "intrigue",
-    "part_of_speech": "verb",
-    "level": 4,
-    "definition": "To spark someone's curiosity or interest strongly.",
-    "example": "The mystery novel really intrigued me last night.",
-    "age_bands": [
-      "tween"
-    ],
-    "reviewed": false,
-    "clues": [
-      {
-        "clue_text": "A word for sparking deep curiosity.",
-        "accepted_answers": [
-          "intrigue",
-          "curiosity"
-        ]
-      }
-    ]
-  },
-  {
-    "lemma": "resolve",
-    "part_of_speech": "verb",
-    "level": 4,
-    "definition": "To find a solution to a problem or dispute.",
-    "example": "We managed to resolve the argument quickly.",
-    "age_bands": [
-      "tween"
-    ],
-    "reviewed": false,
-    "clues": [
-      {
-        "clue_text": "A word for finding a solution to a conflict.",
-        "accepted_answers": [
-          "resolve",
-          "solve"
-        ]
-      }
-    ]
-  },
-  {
-    "lemma": "grievance",
-    "part_of_speech": "noun",
-    "level": 5,
-    "definition": "A deep, long-lasting feeling of unfair treatment.",
-    "example": "He filed a formal complaint about the unfair decision.",
-    "age_bands": [
-      "tween"
-    ],
-    "reviewed": false,
-    "clues": [
-      {
-        "clue_text": "A formal complaint about being treated unfairly.",
-        "accepted_answers": [
-          "grievance",
-          "complaint"
-        ]
-      }
-    ]
-  },
-  {
-    "lemma": "harmless",
-    "part_of_speech": "adjective",
-    "level": 3,
-    "definition": "Not dangerous, and unable to cause any damage or injury.",
-    "example": "The teacher told us the smoke was just harmless steam from the kettle.",
-    "age_bands": [
-      "tween"
-    ],
-    "reviewed": false,
-    "clues": [
-      {
-        "clue_text": "Safe and without risk of injury or damage.",
-        "accepted_answers": [
-          "harmless",
-          "safe",
-          "innocuous"
-        ]
-      }
-    ]
-  },
-  {
-    "lemma": "skeptical",
-    "part_of_speech": "adjective",
-    "level": 4,
-    "definition": "Having doubts or a questioning attitude about something being true.",
-    "example": "I am skeptical that he actually finished his homework so quickly.",
-    "age_bands": [
-      "tween"
-    ],
-    "reviewed": false,
-    "clues": [
-      {
-        "clue_text": "Doubtful and not easily convinced or persuaded.",
-        "accepted_answers": [
-          "skeptical",
-          "doubtful",
-          "dubious"
+          "curiosity",
+          "inquisitiveness"
         ]
       }
     ]

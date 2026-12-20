@@ -1,0 +1,602 @@
+[
+  {
+    "lemma": "persuade",
+    "part_of_speech": "verb",
+    "level": 3,
+    "definition": "To convince someone to do something by talking to them nicely.",
+    "example": "I tried to persuade my mom to let me stay up late for my birthday.",
+    "age_bands": [
+      "kid"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "You use words to change someone's mind or get them to agree.",
+        "accepted_answers": [
+          "persuade",
+          "convince"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "embarrassed",
+    "part_of_speech": "adjective",
+    "level": 2,
+    "definition": "Feeling shy or uncomfortable because of something you did or said.",
+    "example": "I felt embarrassed when I accidentally called my teacher 'Mom' in front of everyone.",
+    "age_bands": [
+      "kid"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "You feel this way when you do something silly and want to hide.",
+        "accepted_answers": [
+          "embarrassed",
+          "ashamed"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "curious",
+    "part_of_speech": "adjective",
+    "level": 1,
+    "definition": "Wanting to know or learn more about something new or interesting.",
+    "example": "I am very curious about what lives inside the volcano.",
+    "age_bands": [
+      "kid"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "You feel this when you have lots of questions and want answers.",
+        "accepted_answers": [
+          "curious",
+          "inquisitive"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "improve",
+    "part_of_speech": "verb",
+    "level": 2,
+    "definition": "To make something better or to get better at doing something.",
+    "example": "I practice every day to improve my soccer skills.",
+    "age_bands": [
+      "kid"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "You do this when you want to get better at a sport or game.",
+        "accepted_answers": [
+          "improve",
+          "better",
+          "enhance"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "sincere",
+    "part_of_speech": "adjective",
+    "level": 3,
+    "definition": "Meaning what you say because you truly feel it in your heart.",
+    "example": "Her apology was very sincere, so I decided to forgive her.",
+    "age_bands": [
+      "kid"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "This describes a feeling that is real and not just for show.",
+        "accepted_answers": [
+          "sincere",
+          "genuine",
+          "honest"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "hesitate",
+    "part_of_speech": "verb",
+    "level": 3,
+    "definition": "To stop for a moment because you are unsure or nervous.",
+    "example": "I hesitated before jumping into the cold pool.",
+    "age_bands": [
+      "kid"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "You do this when you are not sure if you should jump in.",
+        "accepted_answers": [
+          "hesitate",
+          "waver",
+          "pause"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "reluctant",
+    "part_of_speech": "adjective",
+    "level": 2,
+    "definition": "Unwilling or hesitant to do something because you do not want to.",
+    "example": "I was reluctant to eat the broccoli at dinner.",
+    "age_bands": [
+      "kid"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "You feel this way when you do not want to do a task.",
+        "accepted_answers": [
+          "reluctant"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "enormous",
+    "part_of_speech": "adjective",
+    "level": 2,
+    "definition": "Extremely large in size, amount, or degree.",
+    "example": "We saw an enormous whale swimming in the tank.",
+    "age_bands": [
+      "kid"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "This word means really, really big or huge.",
+        "accepted_answers": [
+          "enormous",
+          "huge",
+          "gigantic"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "whisper",
+    "part_of_speech": "verb",
+    "level": 1,
+    "definition": "To speak in a very quiet voice.",
+    "example": "Please whisper so you do not wake the baby.",
+    "age_bands": [
+      "kid"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "You do this when you want to keep your voice low.",
+        "accepted_answers": [
+          "whisper",
+          "murmur"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "bitter",
+    "part_of_speech": "adjective",
+    "level": 3,
+    "definition": "Having a sharp, unpleasant taste; or feeling angry and unhappy.",
+    "example": "The lemon juice was too bitter to drink.",
+    "age_bands": [
+      "kid"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "This describes a taste that makes your face scrunch up.",
+        "accepted_answers": [
+          "bitter",
+          "sour"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "whistle",
+    "part_of_speech": "verb",
+    "level": 2,
+    "definition": "To make a sound by blowing air through your lips.",
+    "example": "The referee will whistle to stop the game.",
+    "age_bands": [
+      "kid"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "You can do this with your lips to make a high sound.",
+        "accepted_answers": [
+          "whistle",
+          "toot"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "gloomy",
+    "part_of_speech": "adjective",
+    "level": 3,
+    "definition": "Dark, depressing, or looking sad and unhappy.",
+    "example": "The sky looked gloomy and gray before the rain.",
+    "age_bands": [
+      "kid"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "A room that is dark and makes you feel sad is this.",
+        "accepted_answers": [
+          "gloomy",
+          "dark",
+          "moody"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "annoyed",
+    "part_of_speech": "adjective",
+    "level": 2,
+    "definition": "Feeling slightly angry or upset because something is bothering you.",
+    "example": "I was annoyed when my toy car got stuck under the sofa.",
+    "age_bands": [
+      "kid"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "A feeling of mild irritation, not full-blown rage.",
+        "accepted_answers": [
+          "annoyed"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "stubborn",
+    "part_of_speech": "adjective",
+    "level": 2,
+    "definition": "Refusing to change your mind or do what someone else asks.",
+    "example": "My brother was too stubborn to take off his muddy boots.",
+    "age_bands": [
+      "kid"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Describes someone who refuses to listen or give in easily.",
+        "accepted_answers": [
+          "stubborn",
+          "willful",
+          "headstrong"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "tremble",
+    "part_of_speech": "verb",
+    "level": 3,
+    "definition": "To shake or shiver, often because you are cold or scared.",
+    "example": "My hands started to tremble when I saw the big spider.",
+    "age_bands": [
+      "kid"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "A small, involuntary shaking motion of the body.",
+        "accepted_answers": [
+          "tremble",
+          "shiver",
+          "shake"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "apologize",
+    "part_of_speech": "verb",
+    "level": 2,
+    "definition": "To say you are sorry for doing something wrong or rude.",
+    "example": "I need to apologize to Sam for breaking his pencil.",
+    "age_bands": [
+      "kid"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "The action of expressing regret for a mistake.",
+        "accepted_answers": [
+          "apologize",
+          "apologise"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "whimper",
+    "part_of_speech": "verb",
+    "level": 3,
+    "definition": "To make a soft, weak sound when you are sad or hurt.",
+    "example": "The puppy began to whimper when its owner left the room.",
+    "age_bands": [
+      "kid"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "A low, sad cry often made by animals.",
+        "accepted_answers": [
+          "whimper"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "grumble",
+    "part_of_speech": "verb",
+    "level": 2,
+    "definition": "To complain about something in a low, unhappy voice.",
+    "example": "Dad likes to grumble about the traffic on his way to work.",
+    "age_bands": [
+      "kid"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Muttering complaints quietly, often with dissatisfaction.",
+        "accepted_answers": [
+          "grumble",
+          "mutter"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "humble",
+    "part_of_speech": "adjective",
+    "level": 2,
+    "definition": "Not proud; knowing you are not better than others.",
+    "example": "The champion was humble and thanked his coach for the win.",
+    "age_bands": [
+      "kid"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Opposite of arrogant; saying 'I am just one player.'",
+        "accepted_answers": [
+          "humble"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "forgive",
+    "part_of_speech": "verb",
+    "level": 2,
+    "definition": "To stop being angry at someone for a mistake.",
+    "example": "I decided to forgive my sister for breaking my toy.",
+    "age_bands": [
+      "kid"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Letting go of anger; saying 'it is okay.'",
+        "accepted_answers": [
+          "forgive",
+          "pardon"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "polite",
+    "part_of_speech": "adjective",
+    "level": 1,
+    "definition": "Having good manners; being kind and respectful.",
+    "example": "Please be polite when you ask for more food.",
+    "age_bands": [
+      "kid"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Saying 'please' and 'thank you'; good manners.",
+        "accepted_answers": [
+          "polite",
+          "courteous"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "worry",
+    "part_of_speech": "verb",
+    "level": 1,
+    "definition": "To feel anxious or concerned about something bad.",
+    "example": "Do not worry about the test; you studied hard.",
+    "age_bands": [
+      "kid"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Feeling nervous about a future problem.",
+        "accepted_answers": [
+          "worry",
+          "fret"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "respect",
+    "part_of_speech": "verb",
+    "level": 2,
+    "definition": "To admire someone and treat them with care.",
+    "example": "We must respect the rules in the library.",
+    "age_bands": [
+      "kid"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Giving credit; treating people with dignity.",
+        "accepted_answers": [
+          "respect"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "listen",
+    "part_of_speech": "verb",
+    "level": 1,
+    "definition": "To pay attention to what someone is saying.",
+    "example": "Please listen carefully to the instructions before starting.",
+    "age_bands": [
+      "kid"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Using your ears to hear words clearly.",
+        "accepted_answers": [
+          "listen",
+          "hear"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "grateful",
+    "part_of_speech": "adjective",
+    "level": 2,
+    "definition": "Feeling thankful for something nice that someone did for you.",
+    "example": "I am very grateful for the birthday present you gave me.",
+    "age_bands": [
+      "kid"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "This is what you feel when you say thank you.",
+        "accepted_answers": [
+          "grateful",
+          "thankful"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "patient",
+    "part_of_speech": "adjective",
+    "level": 2,
+    "definition": "Waiting calmly without getting angry or upset.",
+    "example": "You have to be patient while the computer starts up.",
+    "age_bands": [
+      "kid"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Opposite of impatient; staying calm while waiting.",
+        "accepted_answers": [
+          "patient"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "concentrate",
+    "part_of_speech": "verb",
+    "level": 3,
+    "definition": "To pay close attention to one thing and ignore distractions.",
+    "example": "It is hard to concentrate on reading with the TV on.",
+    "age_bands": [
+      "kid"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "What you do when you focus your eyes and brain.",
+        "accepted_answers": [
+          "concentrate",
+          "focus"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "generous",
+    "part_of_speech": "adjective",
+    "level": 3,
+    "definition": "Willing to share your things or give to others.",
+    "example": "My sister is generous because she shares her snacks with me.",
+    "age_bands": [
+      "kid"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Opposite of stingy; happy to give or share.",
+        "accepted_answers": [
+          "generous"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "frustrate",
+    "part_of_speech": "verb",
+    "level": 3,
+    "definition": "To make someone feel annoyed because they cannot do something.",
+    "example": "It frustrates me when the puzzle pieces do not fit together.",
+    "age_bands": [
+      "kid"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "What happens when you get mad because you fail.",
+        "accepted_answers": [
+          "frustrate",
+          "annoy",
+          "irritate"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "absurd",
+    "part_of_speech": "adjective",
+    "level": 2,
+    "definition": "So silly or crazy that it makes no sense at all.",
+    "example": "It is absurd to think a cat can drive a car.",
+    "age_bands": [
+      "kid"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "A word for something wildly silly or unreasonable.",
+        "accepted_answers": [
+          "absurd"
+        ]
+      }
+    ]
+  }
+]
