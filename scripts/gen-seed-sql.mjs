@@ -1,4 +1,4 @@
-import { readFileSync } from "fs";
+import { readFileSync, existsSync } from "fs";
 import { resolve, dirname } from "path";
 import { fileURLToPath } from "url";
 
@@ -7,6 +7,11 @@ const root = resolve(__dirname, "..");
 
 function readJson(name) {
   return JSON.parse(readFileSync(resolve(root, "design-system/content", name), "utf8"));
+}
+
+function readJsonIfExists(name) {
+  const p = resolve(root, "design-system/content", name);
+  return existsSync(p) ? JSON.parse(readFileSync(p, "utf8")) : [];
 }
 
 function esc(v) {
@@ -19,14 +24,22 @@ function esc(v) {
 
 const lines = ["-- Ota seed data"];
 
-// words + clues
-const words = readJson("words.sample.json");
+// words + clues — merge sample + per-band generated files
+const wordMap = new Map();
+for (const w of [
+  ...readJson("words.sample.json"),
+  ...readJsonIfExists("words.adult.json"),
+  ...readJsonIfExists("words.teen.json"),
+  ...readJsonIfExists("words.preteen.json"),
+  ...readJsonIfExists("words.child.json"),
+]) wordMap.set(w.lemma, w);
+const words = [...wordMap.values()];
 lines.push("\n-- words");
 for (const w of words) {
   const { clues, ...wd } = w;
   const ageBands = esc(wd.age_bands ?? ["adult"]);
   lines.push(
-    `INSERT INTO words (lemma, part_of_speech, definition, example, level, age_bands, reviewed) VALUES (${esc(wd.lemma)}, ${esc(wd.part_of_speech)}, ${esc(wd.definition)}, ${esc(wd.example)}, ${esc(wd.level)}, ${ageBands}, TRUE) ON CONFLICT (lemma) DO UPDATE SET definition=EXCLUDED.definition, reviewed=TRUE;`
+    `INSERT INTO words (lemma, part_of_speech, definition, example, level, age_bands, reviewed) VALUES (${esc(wd.lemma)}, ${esc(wd.part_of_speech)}, ${esc(wd.definition)}, ${esc(wd.example)}, ${esc(wd.level)}, ${ageBands}, ${esc(wd.reviewed !== false)}) ON CONFLICT (lemma) DO UPDATE SET definition=EXCLUDED.definition, reviewed=EXCLUDED.reviewed;`
   );
 }
 
@@ -35,7 +48,7 @@ for (const w of words) {
   for (const c of w.clues ?? []) {
     const answers = esc(c.accepted_answers);
     lines.push(
-      `INSERT INTO clues (word_id, clue_text, accepted_answers, reviewed) SELECT id, ${esc(c.clue_text)}, ${answers}, TRUE FROM words WHERE lemma=${esc(w.lemma)} ON CONFLICT DO NOTHING;`
+      `INSERT INTO clues (word_id, clue_text, accepted_answers, reviewed) SELECT id, ${esc(c.clue_text)}, ${answers}, ${esc(w.reviewed !== false)} FROM words WHERE lemma=${esc(w.lemma)} ON CONFLICT DO NOTHING;`
     );
   }
 }

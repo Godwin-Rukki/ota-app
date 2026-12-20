@@ -46,7 +46,7 @@ async function callGroq(prompt: string, apiKey: string): Promise<Feedback | null
       method: "POST",
       headers: { "Content-Type": "application/json", Authorization: `Bearer ${apiKey}` },
       body: JSON.stringify({
-        model: "llama-3.3-70b-versatile",
+        model: "qwen/qwen3.8-27b",
         temperature: 0.3,
         response_format: { type: "json_object" },
         messages: [{ role: "user", content: prompt }],
