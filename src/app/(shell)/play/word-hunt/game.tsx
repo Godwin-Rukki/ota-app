@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
+import { MicButton } from "@/components/mic-button";
 
 type ClueItem = {
   clue_id: string;
@@ -102,6 +103,8 @@ export default function WordHuntGame() {
   const [streak, setStreak] = useState(0);
   const [score, setScore] = useState(0);
   const [saving, setSaving] = useState(false);
+  const [inputMode, setInputMode] = useState<"text" | "voice">("text");
+  const [livePreview, setLivePreview] = useState("");
 
   const startTimeRef = useRef<number>(Date.now());
   const submittedRef = useRef(false);
@@ -122,9 +125,10 @@ export default function WordHuntGame() {
     if (phase === "playing") {
       setTimeLeft(TIMER_SEC);
       setAnswer("");
+      setLivePreview("");
       submittedRef.current = false;
       startTimeRef.current = Date.now();
-      setTimeout(() => inputRef.current?.focus(), 50);
+      if (inputMode === "text") setTimeout(() => inputRef.current?.focus(), 50);
     }
   }, [phase, index]);
 
@@ -265,37 +269,77 @@ export default function WordHuntGame() {
             <p className="text-center text-2xl md:text-3xl font-extrabold leading-snug" style={{ color: "var(--ink)" }}>
               {currentClue.clue_text}
             </p>
-            <form
-              onSubmit={e => { e.preventDefault(); doSubmit(answer, false); }}
-              className="w-full flex gap-3"
+
+            {/* Type / Speak toggle */}
+            <div
+              className="flex rounded-2xl border-[2.5px] overflow-hidden"
+              style={{ borderColor: "var(--ink)" }}
             >
-              <input
-                ref={inputRef}
-                type="text"
-                value={answer}
-                onChange={e => setAnswer(e.target.value)}
-                placeholder="Type the word..."
-                autoComplete="off"
-                autoCorrect="off"
-                autoCapitalize="off"
-                spellCheck={false}
-                className="flex-1 px-4 py-3 rounded-2xl border-[2.5px] text-lg font-bold outline-none"
-                style={{
-                  borderColor: "var(--ink)",
-                  background: "var(--card)",
-                  color: "var(--ink)",
-                  boxShadow: "4px 4px 0 var(--ink)",
-                }}
-              />
-              <button
-                type="submit"
-                className="px-5 py-3 rounded-2xl border-[2.5px] font-extrabold text-xl transition-transform active:translate-x-[3px] active:translate-y-[3px]"
-                style={{ background: "var(--lime)", borderColor: "var(--ink)", color: "var(--ink)", boxShadow: "4px 4px 0 var(--ink)" }}
-              >
-                →
-              </button>
-            </form>
-            <p className="text-xs font-semibold" style={{ color: "var(--muted)" }}>Enter to submit</p>
+              {(["text", "voice"] as const).map((mode) => (
+                <button
+                  key={mode}
+                  type="button"
+                  onClick={() => { setInputMode(mode); setLivePreview(""); }}
+                  className="px-5 py-2 text-sm font-extrabold capitalize"
+                  style={{
+                    background: inputMode === mode ? "var(--ink)" : "var(--card)",
+                    color: inputMode === mode ? "var(--on-ink)" : "var(--muted)",
+                  }}
+                >
+                  {mode === "text" ? "Type" : "Speak"}
+                </button>
+              ))}
+            </div>
+
+            {inputMode === "text" ? (
+              <>
+                <form
+                  onSubmit={e => { e.preventDefault(); doSubmit(answer, false); }}
+                  className="w-full flex gap-3"
+                >
+                  <input
+                    ref={inputRef}
+                    type="text"
+                    value={answer}
+                    onChange={e => setAnswer(e.target.value)}
+                    placeholder="Type the word..."
+                    autoComplete="off"
+                    autoCorrect="off"
+                    autoCapitalize="off"
+                    spellCheck={false}
+                    className="flex-1 px-4 py-3 rounded-2xl border-[2.5px] text-lg font-bold outline-none"
+                    style={{
+                      borderColor: "var(--ink)",
+                      background: "var(--card)",
+                      color: "var(--ink)",
+                      boxShadow: "4px 4px 0 var(--ink)",
+                    }}
+                  />
+                  <button
+                    type="submit"
+                    className="px-5 py-3 rounded-2xl border-[2.5px] font-extrabold text-xl transition-transform active:translate-x-[3px] active:translate-y-[3px]"
+                    style={{ background: "var(--lime)", borderColor: "var(--ink)", color: "var(--ink)", boxShadow: "4px 4px 0 var(--ink)" }}
+                  >
+                    →
+                  </button>
+                </form>
+                <p className="text-xs font-semibold" style={{ color: "var(--muted)" }}>Enter to submit</p>
+              </>
+            ) : (
+              <div className="flex flex-col items-center gap-3">
+                <MicButton
+                  onResult={(text) => doSubmit(text, false)}
+                  onLivePreview={setLivePreview}
+                />
+                {livePreview ? (
+                  <p className="text-sm font-semibold italic text-center" style={{ color: "var(--ink)" }}>
+                    &ldquo;{livePreview}&rdquo;
+                  </p>
+                ) : (
+                  <p className="text-xs font-semibold" style={{ color: "var(--muted)" }}>Hold to speak</p>
+                )}
+              </div>
+            )}
           </div>
         )}
 
