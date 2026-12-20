@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+:root {
+  /* ota "Pop Sticker" design tokens */
+  --bg:        #F3F5FA;
+  --card:      #FFFFFF;
+  --soft:      #DCE1EE;
+  --ink:       #15172B;
+  --muted:     #545A72;
+  --on-ink:    #F3F5FA;
+  --on-ink-muted: #A9B0C7;
+
+  --lime:   #C8F55A;
+  --pink:   #FF8FCB;
+  --aqua:   #5CE1E6;
+  --lilac:  #B7A4FF;
+  --mint:   #7CF0B0;
+  --coral:  #FF6B5B;
+  --butter: #FFF3C4;
+
+  --mint-tint:  #E2FBEE; --mint-ink:  #0E6B3E;
+  --coral-tint: #FFE1DD; --coral-ink: #A3271A;
+  --aqua-tint:  #D6F7F8; --aqua-ink:  #0E5F66;
+  --lilac-tint: #ECE6FF;
+  --lime-tint:  #EEFCD0;
+
+  /* shape */
+  --radius-btn: 16px;
+  --radius-card: 24px;
+  --shadow: 4px 4px 0 var(--ink);
+  --shadow-hero: 5px 5px 0 var(--ink);
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-card: var(--card);
+  --color-soft: var(--soft);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-lime: var(--lime);
+  --color-pink: var(--pink);
+  --color-aqua: var(--aqua);
+  --color-lilac: var(--lilac);
+  --color-mint: var(--mint);
+  --color-coral: var(--coral);
+  --color-butter: var(--butter);
+  --font-sans: var(--font-lexend);
+}
+
+html {
+  font-family: var(--font-lexend), system-ui, sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* pop-sticker card */
+.card {
+  background: var(--card);
+  border: 2.5px solid var(--ink);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow);
+}
+
+/* primary button */
+.btn-primary {
+  background: var(--lime);
+  color: var(--ink);
+  border: 2.5px solid var(--ink);
+  border-radius: var(--radius-btn);
+  box-shadow: var(--shadow);
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 80ms ease, box-shadow 80ms ease;
+}
+.btn-primary:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0 var(--ink);
+}
+.btn-primary:active {
+  transform: translate(3px, 3px);
+  box-shadow: 1px 1px 0 var(--ink);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn-primary { transition: none; }
+}

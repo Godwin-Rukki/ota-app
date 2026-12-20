@@ -1,0 +1,10 @@
+[
+  { "kind": "quick_fire", "topic": "everyday", "level": 2, "text": "What did you have for breakfast, and was it any good?", "bridge_phrase": "Honestly, I'd say…" },
+  { "kind": "quick_fire", "topic": "tech", "level": 3, "text": "Describe your phone to someone from 1950.", "bridge_phrase": "The best way to put it is…" },
+  { "kind": "quick_fire", "topic": "relationships", "level": 2, "text": "Name three things that make a good friend.", "bridge_phrase": "The first thing that comes to mind is…" },
+  { "kind": "quick_fire", "topic": "opinion", "level": 3, "text": "What's something everyone loves that you think is overrated?", "bridge_phrase": "Good question. Let me think…" },
+  { "kind": "quick_fire", "topic": "work", "level": 4, "text": "Sell me the chair you're sitting on.", "bridge_phrase": "Here's why this matters…" },
+  { "kind": "quick_fire", "topic": "nigeria", "region": "nigeria", "level": 3, "text": "Jollof: Nigerian or Ghanaian? Defend your answer.", "bridge_phrase": "Let me be clear about this…" },
+  { "kind": "quick_fire", "topic": "space", "level": 3, "text": "If you could visit one planet, which one and why?", "bridge_phrase": "If I'm being honest…" },
+  { "kind": "quick_fire", "topic": "psychology", "level": 4, "text": "What's a small habit that makes your day better?", "bridge_phrase": "One thing I've noticed is…" }
+]

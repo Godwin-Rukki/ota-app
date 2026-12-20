@@ -1,0 +1,23 @@
+[
+  { "topic": "animals", "level": 3, "title": "Three hearts", "new_words": ["circulate","oxygen"],
+    "body": "An octopus has three hearts. Two pump blood through the gills to pick up oxygen, and one pumps it around the rest of the body. Its blood is blue because it uses copper, not iron, to carry oxygen.",
+    "source_url": "[add source before publishing]" },
+  { "topic": "health", "level": 4, "title": "Your hungry brain", "new_words": ["consume","proportion"],
+    "body": "Your brain is only about 2% of your body weight, but it uses roughly 20% of your body's energy. Thinking hard, remembering and even daydreaming all take fuel, which is one reason you feel drained after a long day of decisions.",
+    "source_url": "[add source before publishing]" },
+  { "topic": "health", "level": 3, "title": "Why we get goosebumps", "new_words": ["reflex","ancestor"],
+    "body": "Goosebumps happen when tiny muscles at the base of each hair tighten. In furrier ancestors this made hair stand up to trap warmth or look bigger to a threat. We kept the reflex, even though it doesn't do much for us now.",
+    "source_url": "[add source before publishing]" },
+  { "topic": "psychology", "level": 6, "title": "Seeing it everywhere", "new_words": ["phenomenon","selective"],
+    "body": "Learn a new word and suddenly you hear it everywhere. This is called the frequency illusion. The word was always around; your attention is just more selective now, so your brain flags it every time it appears.",
+    "source_url": "[add source before publishing]" },
+  { "topic": "astrology", "level": 5, "title": "The shifting sky", "new_words": ["constellation","gradual"],
+    "body": "Astrology is a belief system, not a science, but it's a big part of culture. Fun fact: because of a slow wobble in Earth's spin, the sun today often sits in a different constellation on your birthday than the sign you were given.",
+    "source_url": "[add source before publishing]" },
+  { "topic": "food", "level": 4, "title": "Honey that lasts", "new_words": ["preserve","acidic"],
+    "body": "Honey can last a remarkably long time. It has very little water and is slightly acidic, so most bacteria can't grow in it. Archaeologists have reported finding honey in ancient Egyptian tombs that was still edible.",
+    "source_url": "[add source before publishing]" },
+  { "topic": "nigeria", "level": 4, "title": "Nollywood's numbers", "new_words": ["prolific","industry"],
+    "body": "Nollywood is one of the most prolific film industries in the world, releasing a huge number of films every year. Many early hits were shot quickly on small budgets and sold on tapes and discs before streaming took over.",
+    "source_url": "[add source before publishing]" }
+]

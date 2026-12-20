@@ -1,0 +1,18 @@
+[
+  { "lemma": "pilot", "part_of_speech": "noun", "level": 2, "definition": "A person who flies an aircraft.", "example": "The pilot thanked everyone for flying with them.", "age_bands": ["little","kid","tween","teen","adult"],
+    "clues": [ { "clue_text": "A person who flies a plane.", "accepted_answers": ["pilot"] } ] },
+  { "lemma": "clarify", "part_of_speech": "verb", "level": 4, "definition": "To make something clearer or easier to understand.", "example": "Could you clarify what you mean by soon?", "age_bands": ["tween","teen","adult"],
+    "clues": [ { "clue_text": "To make something clearer.", "accepted_answers": ["clarify"] } ] },
+  { "lemma": "candid", "part_of_speech": "adjective", "level": 5, "definition": "Honest and direct, even when it's uncomfortable.", "example": "Thanks for the candid feedback.", "age_bands": ["teen","adult"],
+    "clues": [ { "clue_text": "Honest and direct, even when it's awkward.", "accepted_answers": ["candid"] } ] },
+  { "lemma": "concise", "part_of_speech": "adjective", "level": 5, "definition": "Saying a lot in few words.", "example": "Keep your update concise.", "age_bands": ["tween","teen","adult"],
+    "clues": [ { "clue_text": "Short and clear, with no extra words.", "accepted_answers": ["concise"] } ] },
+  { "lemma": "eloquent", "part_of_speech": "adjective", "level": 6, "definition": "Speaking clearly, fluently and persuasively.", "example": "She gave an eloquent toast at the wedding.", "age_bands": ["teen","adult"],
+    "clues": [ { "clue_text": "Speaking clearly, fluently and persuasively.", "accepted_answers": ["eloquent"] } ] },
+  { "lemma": "articulate", "part_of_speech": "adjective", "level": 6, "definition": "Able to express ideas clearly in words.", "example": "He's articulate even under pressure.", "age_bands": ["teen","adult"],
+    "clues": [ { "clue_text": "Able to put your ideas into clear words.", "accepted_answers": ["articulate"] } ] },
+  { "lemma": "meticulous", "part_of_speech": "adjective", "level": 7, "definition": "Very careful about every small detail.", "example": "He keeps meticulous records of his hours.", "age_bands": ["teen","adult"],
+    "clues": [ { "clue_text": "Very careful about every small detail.", "accepted_answers": ["meticulous"] } ] },
+  { "lemma": "pragmatic", "part_of_speech": "adjective", "level": 7, "definition": "Dealing with things in a practical, realistic way.", "example": "We took a pragmatic approach to the budget.", "age_bands": ["adult"],
+    "clues": [ { "clue_text": "Practical and realistic, not idealistic.", "accepted_answers": ["pragmatic"] } ] }
+]

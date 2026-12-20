@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ota · Talk Around It</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F3F5FA;font-variant-numeric:tabular-nums}
+.pulse{animation:pl 1s ease-in-out infinite}
+@keyframes pl{50%{transform:scale(1.07)}}
+@media (prefers-reduced-motion: reduce){.pulse{animation:none}}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; background: #F3F5FA; font-family: 'Lexend', sans-serif; color: #15172B; display: flex; flex-direction: column; overflow: hidden">
+  <div style="padding: 16px 18px 0; display: flex; align-items: center; gap: 12px">
+    <a href="Games.dc.html" aria-label="Quit" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; color: #545A72"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></a>
+    <span style="flex: 1; font-family: 'Lexend', sans-serif; font-size: 13px; font-weight: 700; letter-spacing: 0.1em; color: #545A72">TALK AROUND IT</span>
+    <span style="font-family: 'Lexend', sans-serif; font-weight: 700; font-size: 18px">0:{{left}}</span>
+  </div>
+
+  <div style="padding: 14px 20px 0; display: flex; flex-direction: column; gap: 12px">
+    <section style="background: #B7A4FF; color: #15172B; border-radius: 24px; padding: 16px 18px; box-shadow: 4px 4px 0 #15172B; border: 2.5px solid #15172B">
+      <span style="font-size: 13px; font-weight: 700">Make Ota guess this word</span>
+      <div style="font-family: 'Lexend', sans-serif; font-weight: 800; font-size: 38px; letter-spacing: -0.02em; line-height: 1.05">articulate</div>
+      <div style="display: flex; gap: 6px; flex-wrap: wrap; margin-top: 8px; align-items: center"><span style="font-size: 13px">Don't say:</span>
+        <span style="font-size: 13px; font-weight: 700; padding: 3px 8px; border-radius: 8px; background: rgba(255,255,255,.18); text-decoration: line-through">articulate</span>
+        <span style="font-size: 13px; font-weight: 700; padding: 3px 8px; border-radius: 8px; background: rgba(255,255,255,.18); text-decoration: line-through">speak</span>
+        <span style="font-size: 13px; font-weight: 700; padding: 3px 8px; border-radius: 8px; background: rgba(255,255,255,.18); text-decoration: line-through">words</span></div>
+    </section>
+
+    <div style="display: flex; flex-direction: column; gap: 8px; min-height: 230px">
+      <sc-for list="{{lines}}" as="l" hint-placeholder-count="2">
+        <div style="display: flex; flex-direction: column; gap: 6px">
+          <span style="align-self: flex-end; max-width: 86%; background: #FFFFFF; border: 2px solid #15172B; border-radius: 18px 18px 4px 18px; padding: 10px 12px; font-size: 15px; line-height: 1.4">{{l.said}}</span>
+          <span style="display: flex; gap: 6px; flex-wrap: wrap; align-items: center"><span style="font-size: 13px; color: #545A72; font-weight: 700">Ota guesses:</span>
+            <sc-for list="{{l.g}}" as="g" hint-placeholder-count="3"><span style="font-size: 14px; font-weight: 700; padding: 4px 10px; border-radius: 10px; background: {{g.bg}}; color: {{g.fg}}">{{g.w}}</span></sc-for></span>
+        </div>
+      </sc-for>
+    </div>
+  </div>
+
+  <div style="flex: 1"></div>
+
+  <sc-if value="{{won}}" hint-placeholder-val="{{ false }}">
+    <section role="status" style="background: #E2FBEE; border-radius: 28px 28px 0 0; padding: 20px 20px 26px; display: flex; flex-direction: column; gap: 10px">
+      <span style="font-family: 'Lexend', sans-serif; font-weight: 800; font-size: 24px; color: #0E6B3E">Got it in 9 seconds! +25 XP</span>
+      <span style="font-size: 14px; font-weight: 700">Rescue moves you used</span>
+      <div style="display: flex; gap: 6px; flex-wrap: wrap">
+        <span style="font-size: 13px; font-weight: 700; padding: 5px 10px; border-radius: 10px; background: #7CF0B0; color: #15172B">✓ Who it describes</span>
+        <span style="font-size: 13px; font-weight: 700; padding: 5px 10px; border-radius: 10px; background: #7CF0B0; color: #15172B">✓ Like X, but…</span>
+        <span style="font-size: 13px; font-weight: 700; padding: 5px 10px; border-radius: 10px; background: #7CF0B0; color: #15172B">✓ Example</span>
+        <span style="font-size: 13px; font-weight: 700; padding: 5px 10px; border-radius: 10px; background: #7CF0B0; color: #15172B">✓ First letter</span>
+        <span style="font-size: 13px; font-weight: 700; padding: 5px 10px; border-radius: 10px; background: #FFFFFF; color: #545A72; border: 2px dashed #A9B0C7">Try: the opposite</span>
+      </div>
+      <span style="font-size: 14px; line-height: 1.45">Next time your brain goes blank in a conversation, use the same moves. People will often hand you the word.</span>
+      <a href="Games.dc.html" style="height: 54px; border-radius: 16px; background: #7CF0B0; color: #15172B; font-weight: 700; font-size: 16px; text-decoration: none; display: flex; align-items: center; justify-content: center; box-shadow: 3px 3px 0 #15172B; border: 2.5px solid #15172B">Next word</a>
+    </section>
+  </sc-if>
+  <sc-if value="{{notWon}}" hint-placeholder-val="{{ true }}">
+    <div style="padding: 0 20px 28px; display: flex; flex-direction: column; align-items: center; gap: 8px">
+      <button type="button" onClick="{{start}}" aria-label="{{micLabel}}" class="{{micClass}}" style="width: 88px; height: 88px; border-radius: 50%; border: 2.5px solid #15172B; background: {{micBg}}; box-shadow: 4px 4px 0 #15172B; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#15172B" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" x2="12" y1="19" y2="22"/></svg></button>
+      <span style="font-size: 13px; color: #545A72">{{hint}}</span>
+    </div>
+  </sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  constructor(p){ super(p); this.state = { step: 0, on: false, sec: 30 }; }
+  componentWillUnmount(){ clearInterval(this.iv); }
+  renderVals() {
+    const S = [
+      { said: 'It’s what you call someone who explains things really clearly.', g: ['clear','smart','expressive'] },
+      { said: 'Like a good speaker, but more about putting your thoughts into exact sentences.', g: ['eloquent','fluent','expressive'] },
+      { said: 'It starts with A. You’d say it about a sharp lawyer or a news anchor.', g: ['articulate'] }
+    ];
+    const s = this.state;
+    const lines = S.slice(0, s.step).map((x) => ({ said: x.said, g: x.g.map((w) => w === 'articulate' ? { w: w + ' ✓', bg: '#7CF0B0', fg: '#15172B' } : { w: w + '?', bg: '#DCE1EE', fg: '#15172B' }) }));
+    const won = s.step >= 3;
+    const p = (n) => String(n).padStart(2, '0');
+    return { lines, won, notWon: !won, left: p(s.sec),
+      micBg: s.on ? '#FF6B5B' : '#5CE1E6', micClass: s.on ? 'pulse' : '', micLabel: s.on ? 'Listening' : 'Start describing',
+      hint: s.on ? 'Listening… describe it without the banned words' : 'Tap and describe the word out loud',
+      start: () => { if (s.on) return; this.setState({ on: true, step: 0, sec: 30 });
+        this.iv = setInterval(() => { const st = this.state; if (st.step >= 3) { clearInterval(this.iv); this.setState({ on: false }); return; }
+          this.setState({ sec: Math.max(0, st.sec - 3), step: st.step + 1 }); }, 2400); } };
+  }
+}
+</script>
+</body>
+</html>

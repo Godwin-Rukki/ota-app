@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ota web · Play</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>body{margin:0;background:#F3F5FA;font-variant-numeric:tabular-nums}.gc:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 #15172B}</style>
+</helmet>
+<div style="min-height: 100vh; display: flex; flex-wrap: wrap; background: #F3F5FA; font-family: 'Lexend', sans-serif; color: #15172B">
+  <dc-import name="WebNav" active="play" hint-size="248px,900px"></dc-import>
+  <main style="flex: 999 1 560px; min-width: 0; padding: 36px 40px 48px; box-sizing: border-box">
+    <div style="max-width: 1120px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px">
+      <header style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px">
+        <h1 style="margin: 0; font-weight: 800; font-size: 44px; letter-spacing: -0.03em">Play</h1>
+        <div style="display: flex; gap: 10px; flex-wrap: wrap">
+          <button type="button" style="height: 52px; padding: 0 18px; border-radius: 16px; border: 2.5px solid #15172B; background: #FFFFFF; font-family: 'Lexend', sans-serif; font-weight: 600; font-size: 15px; cursor: pointer">Calm mode: off</button>
+          <a href="PromptPick.dc.html" style="height: 52px; padding: 0 22px; border-radius: 16px; background: #15172B; color: #F3F5FA; text-decoration: none; font-weight: 700; font-size: 16px; display: flex; align-items: center; box-shadow: 4px 4px 0 #C8F55A">Surprise me</a>
+        </div>
+      </header>
+      <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px">
+        <a class="gc" href="WebHunt.dc.html" style="min-height: 190px; box-sizing: border-box; padding: 22px; border-radius: 26px; background: #C8F55A; border: 2.5px solid #15172B; box-shadow: 4px 4px 0 #15172B; color: #15172B; text-decoration: none; display: flex; flex-direction: column; justify-content: space-between; transition: transform .12s, box-shadow .12s"><span style="font-weight: 800; font-size: 52px; line-height: 1">P_</span><span><span style="display: block; font-weight: 700; font-size: 22px">Word Hunt</span><span style="font-size: 15px">Find the word from a clue</span></span></a>
+        <a class="gc" href="TalkAround.dc.html" style="min-height: 190px; box-sizing: border-box; padding: 22px; border-radius: 26px; background: #B7A4FF; border: 2.5px solid #15172B; box-shadow: 4px 4px 0 #15172B; color: #15172B; text-decoration: none; display: flex; flex-direction: column; justify-content: space-between; transition: transform .12s, box-shadow .12s"><span style="font-weight: 800; font-size: 40px; line-height: 1">“…”</span><span><span style="display: block; font-weight: 700; font-size: 22px">Talk Around It</span><span style="font-size: 15px">Rescue a word when your brain goes blank</span></span></a>
+        <a class="gc" href="QuickFire.dc.html" style="min-height: 190px; box-sizing: border-box; padding: 22px; border-radius: 26px; background: #FF8FCB; border: 2.5px solid #15172B; box-shadow: 4px 4px 0 #15172B; color: #15172B; text-decoration: none; display: flex; flex-direction: column; justify-content: space-between; transition: transform .12s, box-shadow .12s"><span style="font-weight: 800; font-size: 44px; line-height: 1">3s</span><span><span style="display: block; font-weight: 700; font-size: 22px">Quick Fire</span><span style="font-size: 15px">Answer anything, on the spot</span></span></a>
+        <a class="gc" href="Roulette.dc.html" style="min-height: 190px; box-sizing: border-box; padding: 22px; border-radius: 26px; background: #5CE1E6; border: 2.5px solid #15172B; box-shadow: 4px 4px 0 #15172B; color: #15172B; text-decoration: none; display: flex; flex-direction: column; justify-content: space-between; transition: transform .12s, box-shadow .12s"><span style="font-weight: 800; font-size: 44px; line-height: 1">◎</span><span><span style="display: block; font-weight: 700; font-size: 22px">Topic Roulette</span><span style="font-size: 15px">Know a little about a lot</span></span></a>
+        <a class="gc" href="WebSpeak.dc.html" style="min-height: 190px; box-sizing: border-box; padding: 22px; border-radius: 26px; background: #15172B; border: 2.5px solid #15172B; box-shadow: 4px 4px 0 #C8F55A; color: #F3F5FA; text-decoration: none; display: flex; flex-direction: column; justify-content: space-between; transition: transform .12s, box-shadow .12s"><span style="font-weight: 800; font-size: 44px; line-height: 1; color: #C8F55A">60s</span><span><span style="display: block; font-weight: 700; font-size: 22px">Speak 60</span><span style="font-size: 15px; color: #A9B0C7">Random prompts, real feedback</span></span></a>
+        <a class="gc" href="UseIt.dc.html" style="min-height: 190px; box-sizing: border-box; padding: 22px; border-radius: 26px; background: #7CF0B0; border: 2.5px solid #15172B; box-shadow: 4px 4px 0 #15172B; color: #15172B; text-decoration: none; display: flex; flex-direction: column; justify-content: space-between; transition: transform .12s, box-shadow .12s"><span style="font-weight: 800; font-size: 40px; line-height: 1">Aa →</span><span><span style="display: block; font-weight: 700; font-size: 22px">Use It</span><span style="font-size: 15px">Put new words in sentences</span></span></a>
+      </div>
+    </div>
+  </main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":900}}'>
+class Component extends DCLogic { renderVals() { return {}; } }
+</script>
+</body>
+</html>

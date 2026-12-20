@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ota · Welcome</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F3F5FA;font-variant-numeric:tabular-nums}
+a{color:#15172B}
+.tile{transform:rotate(var(--r,0deg))}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; background: #F3F5FA; font-family: 'Lexend', sans-serif; color: #15172B; display: flex; flex-direction: column; overflow: hidden">
+  <section style="height: 470px; background: #15172B; border-radius: 0 0 40px 40px; position: relative; overflow: hidden; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px">
+    <svg width="96" height="96" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 5a19 19 0 1 1-10.1 35.1L6 43l2.9-7.6A19 19 0 0 1 24 5Z" fill="#C8F55A" stroke="#15172B" stroke-width="2.5" stroke-linejoin="round"/><circle cx="18.5" cy="21.5" r="2.6" fill="#15172B"/><circle cx="29.5" cy="21.5" r="2.6" fill="#15172B"/><path d="M18.5 28.5q5.5 4.5 11 0" stroke="#15172B" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg>
+    <span style="font-family: 'Lexend', sans-serif; font-weight: 800; font-size: 56px; letter-spacing: -0.04em; color: #F3F5FA; line-height: 1">ota</span>
+    <span class="tile" style="--r: -8deg; position: absolute; top: 48px; left: 24px; background: #FF8FCB; color: #15172B; font-weight: 700; font-size: 15px; padding: 10px 14px; border-radius: 14px; box-shadow: 3px 3px 0 #15172B; border: 2.5px solid #15172B">articulate</span>
+    <span class="tile" style="--r: 6deg; position: absolute; top: 84px; right: 22px; background: #B7A4FF; color: #15172B; font-weight: 700; font-size: 15px; padding: 10px 14px; border-radius: 14px; box-shadow: 3px 3px 0 #15172B; border: 2.5px solid #15172B">eloquent</span>
+    <span class="tile" style="--r: 5deg; position: absolute; bottom: 70px; left: 30px; background: #7CF0B0; color: #15172B; font-weight: 700; font-size: 15px; padding: 10px 14px; border-radius: 14px; box-shadow: 3px 3px 0 #15172B; border: 2.5px solid #15172B">concise</span>
+    <span class="tile" style="--r: -7deg; position: absolute; bottom: 44px; right: 34px; background: #5CE1E6; color: #15172B; font-weight: 700; font-size: 15px; padding: 10px 14px; border-radius: 14px; box-shadow: 3px 3px 0 #15172B; border: 2.5px solid #15172B">vivid</span>
+  </section>
+  <div style="flex: 1; padding: 28px 24px 32px; display: flex; flex-direction: column; gap: 14px">
+    <h1 style="margin: 0; font-family: 'Lexend', sans-serif; font-weight: 800; font-size: 38px; line-height: 1.02; letter-spacing: -0.03em">Find the word.<br><span style="background: #C8F55A; padding: 0 8px; border-radius: 10px; border: 2.5px solid #15172B">Say it well.</span></h1>
+    <p style="margin: 0; font-size: 16px; line-height: 1.5; color: #545A72">Ten minutes a day to speak with more precision and less "um".</p>
+    <div style="flex: 1"></div>
+    <a href="Onboard.dc.html" style="height: 58px; border-radius: 18px; background: #C8F55A; color: #15172B; font-weight: 700; font-size: 17px; text-decoration: none; display: flex; align-items: center; justify-content: center; box-shadow: 4px 4px 0 #15172B; border: 2.5px solid #15172B">Get started</a>
+    <a href="Home.dc.html" style="height: 52px; border-radius: 18px; border: 2px solid #15172B; color: #15172B; font-weight: 700; font-size: 16px; text-decoration: none; display: flex; align-items: center; justify-content: center">I have an account</a>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic { renderVals() { return {}; } }
+</script>
+</body>
+</html>

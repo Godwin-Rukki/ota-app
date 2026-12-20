@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ota · Path</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>body{margin:0;background:#F3F5FA;font-variant-numeric:tabular-nums}</style>
+</helmet>
+<div style="width: 390px; height: 844px; background: #F3F5FA; font-family: 'Lexend', sans-serif; color: #15172B; display: flex; flex-direction: column; overflow: hidden">
+  <div style="flex: 1; padding: 18px 20px 0; display: flex; flex-direction: column; gap: 14px; overflow: hidden">
+    <h1 style="margin: 0; font-family: 'Lexend', sans-serif; font-weight: 800; font-size: 32px; letter-spacing: -0.03em">Your path</h1>
+    <section style="background: #B7A4FF; color: #15172B; border-radius: 22px; padding: 16px; display: flex; justify-content: space-between; align-items: center">
+      <div><span style="font-family: 'Lexend', sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 0.1em">TIER 2 OF 5</span><div style="font-family: 'Lexend', sans-serif; font-weight: 800; font-size: 26px">Talker</div><span style="font-size: 14px">Common precise words, full sentences</span></div>
+      <span style="font-family: 'Lexend', sans-serif; font-weight: 700; font-size: 18px">6–15</span>
+    </section>
+
+    <div style="display: flex; flex-direction: column; gap: 14px; padding: 6px 0">
+      <sc-for list="{{nodes}}" as="n" hint-placeholder-count="6">
+        <div style="display: flex; align-items: center; gap: 14px; padding-left: {{n.indent}}">
+          <span style="width: {{n.size}}; height: {{n.size}}; border-radius: 50%; background: {{n.bg}}; color: {{n.fg}}; box-shadow: 0 5px 0 {{n.shadow}}; display: flex; align-items: center; justify-content: center; font-family: 'Lexend', sans-serif; font-weight: 700; font-size: 18px; flex-shrink: 0">{{n.label}}</span>
+          <span style="display: flex; flex-direction: column"><span style="font-weight: 700; font-size: 15px">{{n.title}}</span><span style="font-size: 13px; color: #545A72">{{n.sub}}</span></span>
+        </div>
+      </sc-for>
+    </div>
+
+    <section style="background: #15172B; color: #F3F5FA; border-radius: 22px; padding: 16px; display: flex; gap: 12px; align-items: center">
+      <span style="width: 44px; height: 44px; border-radius: 14px; background: #FF8FCB; display: flex; align-items: center; justify-content: center; flex-shrink: 0"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#15172B" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span>
+      <span style="font-size: 14px; line-height: 1.4"><b>Speaker tier at level 16</b> unlocks the Upgrade game and 2 minute prompts.</span>
+    </section>
+  </div>
+  <dc-import name="BottomNav" active="path" hint-size="390px,96px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const ind = ['24px','96px','168px','96px','24px','96px'];
+    const done = { bg: '#7CF0B0', fg: '#15172B', shadow: '#15172B', size: '56px' };
+    const cur = { bg: '#C8F55A', fg: '#15172B', shadow: '#15172B', size: '72px' };
+    const lock = { bg: '#DCE1EE', fg: '#545A72', shadow: '#C5CCDD', size: '56px' };
+    const N = [
+      [12, done, 'Level 12', 'Done'], [13, done, 'Level 13', 'Done'],
+      [14, cur, 'Level 14', '340 XP to go · tap to play'],
+      [15, lock, 'Level 15', 'Opinion prompts'], [16, lock, 'Level 16', 'Speaker tier'], [17, lock, 'Level 17', 'Word Ladder']
+    ];
+    const nodes = N.map(([l, st, title, sub], i) => ({ ...st, label: String(l), title, sub, indent: ind[i] }));
+    return { nodes };
+  }
+}
+</script>
+</body>
+</html>

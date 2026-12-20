@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ota · Word Hunt</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F3F5FA;font-variant-numeric:tabular-nums}
+input:focus{outline:3px solid rgba(255,107,44,.45);outline-offset:1px}
+.pulse{animation:pl 1s ease-in-out infinite}
+@keyframes pl{50%{transform:scale(1.08)}}
+@media (prefers-reduced-motion: reduce){.pulse{animation:none}}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; background: #F3F5FA; font-family: 'Lexend', sans-serif; color: #15172B; display: flex; flex-direction: column; position: relative; overflow: hidden">
+  <div style="padding: 16px 18px 0; display: flex; align-items: center; gap: 12px">
+    <a href="Home.dc.html" aria-label="Quit round" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; color: #545A72"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></a>
+    <div style="flex: 1; height: 14px; border-radius: 999px; background: #DCE1EE; overflow: hidden"><span style="display: block; height: 100%; width: {{progress}}; background: #7CF0B0; border-radius: 999px"></span></div>
+    <span style="height: 36px; padding: 0 10px; border-radius: 10px; background: #FF8FCB; font-family: 'Lexend', sans-serif; font-weight: 700; font-size: 14px; display: flex; align-items: center">x{{combo}}</span>
+  </div>
+
+  <div style="padding: 20px 22px 0; display: flex; flex-direction: column; gap: 18px">
+    <div style="display: flex; justify-content: space-between; align-items: center">
+      <span style="font-family: 'Lexend', sans-serif; font-size: 13px; font-weight: 700; letter-spacing: 0.1em; color: #545A72">WORD HUNT · LEVEL {{c.level}}</span>
+      <span style="width: 52px; height: 52px; border-radius: 50%; border: 4px solid {{timerColor}}; display: flex; align-items: center; justify-content: center; font-family: 'Lexend', sans-serif; font-weight: 700; font-size: 17px" aria-label="Seconds left">{{t}}</span>
+    </div>
+
+    <div style="display: flex; align-items: center; gap: 14px">
+      <span style="width: 76px; height: 76px; border-radius: 22px; background: #C8F55A; box-shadow: 4px 4px 0 #15172B; display: flex; align-items: center; justify-content: center; font-family: 'Lexend', sans-serif; font-weight: 800; font-size: 46px; border: 2.5px solid #15172B">{{c.letter}}</span>
+      <div style="display: flex; flex-direction: column; gap: 2px">
+        <span style="font-size: 14px; color: #545A72; font-weight: 500">Starts with {{c.letter}}</span>
+        <span style="font-family: 'Lexend', sans-serif; font-size: 24px; font-weight: 700; letter-spacing: 0.18em">{{blanks}}</span>
+      </div>
+    </div>
+
+    <h1 style="margin: 0; font-family: 'Lexend', sans-serif; font-weight: 800; font-size: 30px; line-height: 1.12; letter-spacing: -0.02em">{{c.clue}}</h1>
+
+    <div style="display: flex; gap: 8px; flex-wrap: wrap">
+      <button type="button" onClick="{{hintLetter}}" style="height: 40px; padding: 0 12px; border-radius: 12px; border: 2px solid #15172B; background: #FFFFFF; font-weight: 700; font-size: 13px; cursor: pointer; color: #15172B">Reveal a letter · 5 XP</button>
+      <button type="button" onClick="{{hintPos}}" style="height: 40px; padding: 0 12px; border-radius: 12px; border: 2px solid #15172B; background: #FFFFFF; font-weight: 700; font-size: 13px; cursor: pointer; color: #15172B">{{posLabel}}</button>
+    </div>
+
+    <div style="display: flex; gap: 10px">
+      <label for="ans" style="position: absolute; left: -9999px">Your answer</label>
+      <input id="ans" value="{{answer}}" onChange="{{onType}}" placeholder="Type or hold the mic" autocomplete="off" style="flex: 1; min-width: 0; height: 58px; border: 2px solid #15172B; border-radius: 18px; background: #FFFFFF; padding: 0 16px; font-size: 18px; font-weight: 700; color: #15172B">
+      <button type="button" onClick="{{mic}}" aria-label="Answer by voice" class="{{micClass}}" style="width: 58px; height: 58px; border-radius: 18px; border: 2.5px solid #15172B; background: {{micBg}}; box-shadow: 3px 3px 0 #15172B; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#15172B" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" x2="12" y1="19" y2="22"/></svg></button>
+    </div>
+    <sc-if value="{{listening}}" hint-placeholder-val="{{ false }}"><span style="font-size: 14px; color: #5CE1E6; font-weight: 700; margin-top: -8px">Listening… say the word</span></sc-if>
+  </div>
+
+  <div style="flex: 1"></div>
+
+  <sc-if value="{{idle}}" hint-placeholder-val="{{ true }}">
+    <div style="padding: 0 22px 28px">
+      <button type="button" onClick="{{check}}" style="width: 100%; height: 58px; border-radius: 18px; border: 0; background: {{checkBg}}; color: {{checkFg}}; box-shadow: 0 5px 0 {{checkShadow}}; font-weight: 700; font-size: 17px; cursor: pointer; font-family: 'Lexend', sans-serif">Check</button>
+    </div>
+  </sc-if>
+
+  <sc-if value="{{done}}" hint-placeholder-val="{{ false }}">
+    <section role="status" style="background: {{r.bg}}; padding: 22px 22px 28px; border-radius: 28px 28px 0 0; display: flex; flex-direction: column; gap: 10px">
+      <span style="font-family: 'Lexend', sans-serif; font-weight: 800; font-size: 26px; color: {{r.ink}}">{{r.title}}</span>
+      <div style="display: flex; align-items: center; gap: 10px">
+        <span style="font-family: 'Lexend', sans-serif; font-weight: 800; font-size: 24px">{{c.word}}</span>
+        <span style="font-size: 13px; color: #545A72">{{c.pos}}</span>
+        <button type="button" aria-label="Hear the word" style="width: 40px; height: 40px; border-radius: 12px; border: 0; background: rgba(26,20,16,.08); display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#15172B" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/></svg></button>
+      </div>
+      <span style="font-size: 15px; line-height: 1.45">"{{c.example}}"</span>
+      <div style="display: flex; gap: 10px; margin-top: 4px">
+        <button type="button" style="height: 54px; padding: 0 16px; border-radius: 16px; border: 2px solid #15172B; background: transparent; font-weight: 700; font-size: 15px; cursor: pointer; color: #15172B">+ My words</button>
+        <button type="button" onClick="{{next}}" style="flex: 1; height: 54px; border-radius: 16px; border: 2.5px solid #15172B; background: {{r.btn}}; color: #15172B; font-weight: 700; font-size: 16px; cursor: pointer; box-shadow: 3px 3px 0 #15172B">Continue</button>
+      </div>
+    </section>
+  </sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  constructor(p){ super(p); this.state = { i: 0, answer: '', revealed: 1, pos: false, result: null, t: 20, combo: 3, listening: false }; }
+  componentDidMount(){ this.tm = setInterval(() => { if (!this.state.result && this.state.t > 0) this.setState({ t: this.state.t - 1 }); }, 1000); }
+  componentWillUnmount(){ clearInterval(this.tm); clearTimeout(this.mt); }
+  renderVals() {
+    const C = [
+      { word: 'pilot', letter: 'P', level: 2, pos: 'noun', clue: 'A person who flies a plane.', example: 'The pilot thanked us for flying with them.' },
+      { word: 'eloquent', letter: 'E', level: 6, pos: 'adjective', clue: 'Speaking clearly, fluently and persuasively.', example: 'She gave an eloquent toast at the wedding.' },
+      { word: 'meticulous', letter: 'M', level: 7, pos: 'adjective', clue: 'Very careful about every small detail.', example: 'He keeps meticulous records of his hours.' }
+    ];
+    const s = this.state, c = C[s.i % C.length], w = c.word;
+    const blanks = w.split('').map((ch, k) => k < s.revealed ? ch.toUpperCase() : '_').join(' ');
+    const lev = (a, b) => { const m = a.length, n = b.length, d = []; for (let x = 0; x <= m; x++) { d[x] = [x]; } for (let y = 0; y <= n; y++) d[0][y] = y;
+      for (let x = 1; x <= m; x++) for (let y = 1; y <= n; y++) d[x][y] = Math.min(d[x-1][y] + 1, d[x][y-1] + 1, d[x-1][y-1] + (a[x-1] === b[y-1] ? 0 : 1)); return d[m][n]; };
+    const R = {
+      right: { title: 'Nailed it! +15 XP', bg: '#E2FBEE', ink: '#0E6B3E', btn: '#7CF0B0' },
+      close: { title: 'So close! Check the spelling', bg: '#FFF3C4', ink: '#6B4F00', btn: '#15172B' },
+      wrong: { title: 'Not quite. The word is', bg: '#FFE1DD', ink: '#A3271A', btn: '#FF6B5B' },
+      time: { title: 'Time! The word is', bg: '#FFE1DD', ink: '#A3271A', btn: '#FF6B5B' }
+    };
+    const res = s.result || (s.t === 0 ? 'time' : null);
+    const has = s.answer.trim().length > 0;
+    return {
+      c, blanks, answer: s.answer, t: s.t, combo: s.combo, listening: s.listening,
+      progress: (60 + s.i * 10) + '%',
+      timerColor: s.t <= 5 ? '#FF6B5B' : '#C8F55A',
+      posLabel: s.pos ? c.pos : 'Part of speech · 3 XP',
+      idle: !res, done: !!res, r: res ? R[res] : R.right,
+      checkBg: has ? '#C8F55A' : '#DCE1EE', checkFg: has ? '#15172B' : '#545A72', checkShadow: has ? '#15172B' : '#C5CCDD',
+      micBg: s.listening ? '#FF6B5B' : '#5CE1E6', micClass: s.listening ? 'pulse' : '',
+      onType: (e) => this.setState({ answer: e.target.value }),
+      hintLetter: () => this.setState({ revealed: Math.min(s.revealed + 1, w.length - 1) }),
+      hintPos: () => this.setState({ pos: true }),
+      mic: () => { this.setState({ listening: true }); this.mt = setTimeout(() => this.setState({ listening: false, answer: w }), 1300); },
+      check: () => { if (!has) return; const a = s.answer.trim().toLowerCase(); const d = lev(a, w);
+        this.setState({ result: a === w ? 'right' : (d === 1 && w.length > 5 ? 'close' : 'wrong'), combo: a === w ? s.combo + 1 : 1 }); },
+      next: () => this.setState({ i: s.i + 1, answer: '', revealed: 1, pos: false, result: null, t: 20 })
+    };
+  }
+}
+</script>
+</body>
+</html>

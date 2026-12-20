@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ota · My Words</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>body{margin:0;background:#F3F5FA;font-variant-numeric:tabular-nums}input{font:inherit}</style>
+</helmet>
+<div style="width: 390px; height: 844px; background: #F3F5FA; font-family: 'Lexend', sans-serif; color: #15172B; display: flex; flex-direction: column; overflow: hidden">
+  <div style="flex: 1; padding: 18px 20px 0; display: flex; flex-direction: column; gap: 12px; overflow: hidden">
+    <div style="display: flex; justify-content: space-between; align-items: baseline">
+      <h1 style="margin: 0; font-family: 'Lexend', sans-serif; font-weight: 800; font-size: 32px; letter-spacing: -0.03em">My words</h1>
+      <span style="font-family: 'Lexend', sans-serif; font-size: 14px; font-weight: 700">184</span>
+    </div>
+    <a href="UseIt.dc.html" style="background: #C8F55A; color: #15172B; border-radius: 18px; padding: 14px 16px; box-shadow: 3px 3px 0 #15172B; text-decoration: none; display: flex; justify-content: space-between; align-items: center; font-weight: 700; border: 2.5px solid #15172B"><span>7 words due for review</span><span>Review</span></a>
+    <label style="display: flex; align-items: center; gap: 8px; height: 48px; border: 2px solid #15172B; border-radius: 16px; background: #FFFFFF; padding: 0 14px">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#545A72" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input type="search" placeholder="Search your words" aria-label="Search your words" style="border: 0; outline: none; background: transparent; font-size: 15px; flex: 1; min-width: 0">
+    </label>
+    <div style="display: flex; gap: 6px; overflow-x: auto">
+      <sc-for list="{{filters}}" as="f" hint-placeholder-count="5">
+        <button type="button" onClick="{{f.pick}}" style="height: 40px; padding: 0 14px; border-radius: 999px; border: 2px solid #15172B; background: {{f.bg}}; color: {{f.fg}}; font-weight: 700; font-size: 13px; white-space: nowrap; cursor: pointer">{{f.label}}</button>
+      </sc-for>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 8px">
+      <sc-for list="{{list}}" as="w" hint-placeholder-count="6">
+        <div style="background: #FFFFFF; border: 2px solid #15172B; border-radius: 18px; padding: 12px 14px; display: flex; align-items: center; gap: 12px">
+          <div style="flex: 1; min-width: 0; display: flex; flex-direction: column">
+            <span style="font-family: 'Lexend', sans-serif; font-weight: 800; font-size: 19px">{{w.word}}</span>
+            <span style="font-size: 13px; color: #545A72; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{{w.def}}</span>
+          </div>
+          <span style="font-size: 12px; font-weight: 700; padding: 4px 8px; border-radius: 8px; background: {{w.bg}}; color: {{w.fg}}">{{w.status}}</span>
+        </div>
+      </sc-for>
+    </div>
+  </div>
+  <dc-import name="BottomNav" active="words" hint-size="390px,96px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  constructor(p){ super(p); this.state = { f: 'All' }; }
+  renderVals() {
+    const S = { Spoken: ['#E2FBEE','#0E6B3E'], Used: ['#ECE6FF','#15172B'], Recalled: ['#D6F7F8','#0E5F66'], Due: ['#FFE1DD','#A3271A'] };
+    const W = [
+      ['clarify','Make something clear or easier to understand','Spoken'],
+      ['meticulous','Very careful about every small detail','Used'],
+      ['candid','Honest and direct','Recalled'],
+      ['eloquent','Speaking clearly, fluently and persuasively','Due'],
+      ['concise','Saying a lot in few words','Spoken'],
+      ['pragmatic','Dealing with things in a practical way','Due']
+    ];
+    const f = this.state.f;
+    const map = { 'All': null, 'Review due': 'Due', 'Spoken': 'Spoken', 'Used': 'Used', 'Recalled': 'Recalled' };
+    const list = W.filter((w) => !map[f] || w[2] === map[f]).map(([word, def, status]) => ({ word, def, status: status === 'Due' ? 'Review due' : status, bg: S[status][0], fg: S[status][1] }));
+    const filters = Object.keys(map).map((label) => ({ label, bg: label === f ? '#15172B' : '#FFFFFF', fg: label === f ? '#F3F5FA' : '#15172B', pick: () => this.setState({ f: label }) }));
+    return { list, filters };
+  }
+}
+</script>
+</body>
+</html>

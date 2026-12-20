@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ota · Set complete</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#C8F55A;font-variant-numeric:tabular-nums}
+.pop{animation:pop .6s cubic-bezier(.34,1.56,.64,1) both}
+@keyframes pop{from{transform:scale(.4);opacity:0}}
+@media (prefers-reduced-motion: reduce){.pop{animation:none}}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; background: #C8F55A; font-family: 'Lexend', sans-serif; color: #15172B; display: flex; flex-direction: column; align-items: center; padding: 56px 24px 32px; box-sizing: border-box; gap: 16px">
+  <div class="pop" style="width: 148px; height: 148px; border-radius: 44px; background: #15172B; display: flex; flex-direction: column; align-items: center; justify-content: center; box-shadow: 4px 4px 0 #15172B; border: 2.5px solid #15172B">
+    <svg width="54" height="54" viewBox="0 0 24 24" fill="#FF8FCB" aria-hidden="true"><path d="M12 2c1 4 5 5.5 5 11a5 5 0 0 1-10 0c0-2.5 1.2-4 2.5-5 0 2 1 3 2 3 0-3-1-5.5.5-9Z"/></svg>
+    <span style="font-family: 'Lexend', sans-serif; font-weight: 700; font-size: 30px; color: #F3F5FA">13</span>
+  </div>
+  <h1 style="margin: 8px 0 0; font-family: 'Lexend', sans-serif; font-weight: 800; font-size: 40px; letter-spacing: -0.03em; text-align: center; line-height: 1">Set complete!</h1>
+  <p style="margin: 0; font-size: 17px; text-align: center; font-weight: 500">13 days in a row. Keep the fire going.</p>
+
+  <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; width: 100%; margin-top: 8px">
+    <div style="background: #F3F5FA; border-radius: 18px; padding: 14px 8px; text-align: center"><div style="font-family: 'Lexend', sans-serif; font-weight: 700; font-size: 22px">+195</div><div style="font-size: 13px; font-weight: 700">XP</div></div>
+    <div style="background: #F3F5FA; border-radius: 18px; padding: 14px 8px; text-align: center"><div style="font-family: 'Lexend', sans-serif; font-weight: 700; font-size: 22px">90%</div><div style="font-size: 13px; font-weight: 700">Accuracy</div></div>
+    <div style="background: #F3F5FA; border-radius: 18px; padding: 14px 8px; text-align: center"><div style="font-family: 'Lexend', sans-serif; font-weight: 700; font-size: 22px">9:12</div><div style="font-size: 13px; font-weight: 700">Minutes</div></div>
+  </div>
+
+  <div style="width: 100%; background: #15172B; color: #F3F5FA; border-radius: 22px; padding: 16px; display: flex; flex-direction: column; gap: 10px">
+    <span style="font-family: 'Lexend', sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 0.1em; color: #A9B0C7">NEW IN YOUR WORDS</span>
+    <div style="display: flex; flex-wrap: wrap; gap: 8px">
+      <span style="padding: 6px 10px; border-radius: 10px; background: #B7A4FF; font-weight: 700; font-size: 14px">eloquent</span>
+      <span style="padding: 6px 10px; border-radius: 10px; background: #B7A4FF; font-weight: 700; font-size: 14px">meticulous</span>
+      <span style="padding: 6px 10px; border-radius: 10px; background: #B7A4FF; font-weight: 700; font-size: 14px">candid</span>
+      <span style="padding: 6px 10px; border-radius: 10px; background: #7CF0B0; font-weight: 700; font-size: 14px">clarify · spoken!</span>
+    </div>
+  </div>
+
+  <div style="flex: 1"></div>
+  <a href="Home.dc.html" style="width: 100%; height: 58px; border-radius: 18px; background: #15172B; color: #F3F5FA; font-weight: 700; font-size: 17px; text-decoration: none; display: flex; align-items: center; justify-content: center; box-shadow: 4px 4px 0 #15172B; border: 2.5px solid #15172B">Continue</a>
+  <a href="#" style="font-weight: 700; font-size: 15px; color: #15172B; min-height: 44px; display: flex; align-items: center">Share my streak</a>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic { renderVals() { return {}; } }
+</script>
+</body>
+</html>

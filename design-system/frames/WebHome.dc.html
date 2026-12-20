@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ota web · Home</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>body{margin:0;background:#F3F5FA;font-variant-numeric:tabular-nums}</style>
+</helmet>
+<div style="min-height: 100vh; display: flex; flex-wrap: wrap; background: #F3F5FA; font-family: 'Lexend', sans-serif; color: #15172B">
+  <dc-import name="WebNav" active="home" hint-size="248px,900px"></dc-import>
+  <main style="flex: 999 1 560px; min-width: 0; padding: 36px 40px 48px; box-sizing: border-box">
+    <div style="max-width: 1120px; margin: 0 auto; display: flex; flex-direction: column; gap: 24px">
+      <header style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px">
+        <div>
+          <h1 style="margin: 0; font-weight: 800; font-size: 44px; letter-spacing: -0.03em; line-height: 1.05">Morning, Goddy.</h1>
+          <p style="margin: 6px 0 0; font-size: 17px; color: #545A72">Talker tier · Level 14 · 340 XP to go</p>
+        </div>
+        <a href="WebPlay.dc.html" style="height: 56px; padding: 0 24px; border-radius: 16px; background: #C8F55A; border: 2.5px solid #15172B; box-shadow: 4px 4px 0 #15172B; color: #15172B; text-decoration: none; font-weight: 700; font-size: 17px; display: flex; align-items: center">Surprise me</a>
+      </header>
+
+      <div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start">
+        <section style="flex: 3 1 480px; min-width: 0; background: #15172B; color: #F3F5FA; border-radius: 28px; padding: 26px; display: flex; flex-direction: column; gap: 14px; border: 2.5px solid #15172B">
+          <div style="display: flex; justify-content: space-between; align-items: baseline">
+            <h2 style="margin: 0; font-weight: 800; font-size: 26px">Today's set</h2>
+            <span style="font-size: 15px; color: #A9B0C7">1 of 4 · about 9 min</span>
+          </div>
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px">
+            <a href="WebHunt.dc.html" style="background: #7CF0B0; color: #15172B; border-radius: 20px; padding: 18px; text-decoration: none; border: 2.5px solid #F3F5FA; display: flex; flex-direction: column; gap: 6px"><span style="font-weight: 800; font-size: 13px; letter-spacing: 0.08em">DONE ✓</span><span style="font-weight: 700; font-size: 19px">Word Hunt</span><span style="font-size: 14px">9 of 10 · +120 XP</span></a>
+            <a href="TalkAround.dc.html" style="background: #C8F55A; color: #15172B; border-radius: 20px; padding: 18px; text-decoration: none; border: 2.5px solid #F3F5FA; box-shadow: 4px 4px 0 #F3F5FA; display: flex; flex-direction: column; gap: 6px"><span style="font-weight: 800; font-size: 13px; letter-spacing: 0.08em">UP NEXT</span><span style="font-weight: 700; font-size: 19px">Talk Around It</span><span style="font-size: 14px">Make Ota guess 3 words</span></a>
+            <a href="QuickFire.dc.html" style="background: rgba(255,255,255,.08); color: #F3F5FA; border-radius: 20px; padding: 18px; text-decoration: none; border: 2.5px solid rgba(255,255,255,.2); display: flex; flex-direction: column; gap: 6px"><span style="font-weight: 800; font-size: 13px; letter-spacing: 0.08em; color: #A9B0C7">THEN</span><span style="font-weight: 700; font-size: 19px">Quick Fire</span><span style="font-size: 14px; color: #A9B0C7">6 questions, start in 3s</span></a>
+            <a href="Roulette.dc.html" style="background: rgba(255,255,255,.08); color: #F3F5FA; border-radius: 20px; padding: 18px; text-decoration: none; border: 2.5px solid rgba(255,255,255,.2); display: flex; flex-direction: column; gap: 6px"><span style="font-weight: 800; font-size: 13px; letter-spacing: 0.08em; color: #A9B0C7">THEN</span><span style="font-weight: 700; font-size: 19px">Topic Roulette</span><span style="font-size: 14px; color: #A9B0C7">Spin, read, explain it back</span></a>
+          </div>
+        </section>
+
+        <div style="flex: 2 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+          <section style="background: #B7A4FF; border: 2.5px solid #15172B; border-radius: 24px; padding: 20px; box-shadow: 4px 4px 0 #15172B">
+            <span style="font-weight: 800; font-size: 13px; letter-spacing: 0.1em">WORD OF THE DAY</span>
+            <div style="font-weight: 800; font-size: 34px; letter-spacing: -0.02em">candid</div>
+            <p style="margin: 4px 0 0; font-size: 16px; line-height: 1.5">Honest and direct, even when it's uncomfortable.</p>
+          </section>
+          <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px">
+            <a href="Words.dc.html" style="background: #FFFFFF; border: 2.5px solid #15172B; border-radius: 22px; padding: 16px; text-decoration: none; color: #15172B"><div style="font-weight: 800; font-size: 34px">7</div><div style="font-weight: 600; font-size: 15px">Words to review</div></a>
+            <div style="background: #FFFFFF; border: 2.5px solid #15172B; border-radius: 22px; padding: 16px"><div style="font-weight: 800; font-size: 34px">2.1</div><div style="font-weight: 600; font-size: 15px">Fillers / min</div><div style="font-size: 13px; color: #0E6B3E; font-weight: 700">Down from 4.6</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":900}}'>
+class Component extends DCLogic { renderVals() { return {}; } }
+</script>
+</body>
+</html>

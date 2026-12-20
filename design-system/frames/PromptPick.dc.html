@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ota · Pick a prompt</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>body{margin:0;background:#15172B;font-variant-numeric:tabular-nums}</style>
+</helmet>
+<div style="width: 390px; height: 844px; background: #15172B; color: #F3F5FA; font-family: 'Lexend', sans-serif; display: flex; flex-direction: column; padding: 16px 20px 28px; box-sizing: border-box; gap: 14px">
+  <div style="display: flex; align-items: center; gap: 10px">
+    <a href="Games.dc.html" aria-label="Back" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; color: #A9B0C7"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></a>
+    <span style="font-family: 'Lexend', sans-serif; font-size: 13px; font-weight: 700; letter-spacing: 0.1em; color: #A9B0C7">SPEAK · PICK ONE</span>
+  </div>
+  <h1 style="margin: 0; font-family: 'Lexend', sans-serif; font-weight: 800; font-size: 30px; letter-spacing: -0.02em; line-height: 1.05">What do you want to talk about?</h1>
+
+  <div style="display: flex; flex-direction: column; gap: 10px">
+    <sc-for list="{{cards}}" as="c" hint-placeholder-count="3">
+      <button type="button" onClick="{{c.pick}}" style="text-align: left; border-radius: 22px; border: 3px solid {{c.ring}}; background: {{c.bg}}; color: {{c.fg}}; padding: 14px 16px; cursor: pointer; font-family: 'Lexend', sans-serif; display: flex; flex-direction: column; gap: 8px; min-height: 120px">
+        <span style="display: flex; gap: 6px; flex-wrap: wrap"><span style="font-family: 'Lexend', sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; padding: 3px 8px; border-radius: 8px; background: rgba(26,20,16,.16)">{{c.type}}</span><span style="font-family: 'Lexend', sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; padding: 3px 8px; border-radius: 8px; background: rgba(26,20,16,.16)">{{c.topic}}</span></span>
+        <span style="font-family: 'Lexend', sans-serif; font-weight: 800; font-size: 19px; line-height: 1.2">{{c.text}}</span>
+      </button>
+    </sc-for>
+  </div>
+
+  <div style="display: flex; gap: 8px; align-items: center">
+    <span style="font-size: 13px; color: #A9B0C7">Length</span>
+    <sc-for list="{{lens}}" as="l" hint-placeholder-count="3">
+      <button type="button" onClick="{{l.pick}}" style="height: 40px; padding: 0 12px; border-radius: 12px; border: 2px solid #A9B0C7; background: {{l.bg}}; color: {{l.fg}}; font-family: 'Lexend', sans-serif; font-weight: 700; font-size: 13px; cursor: pointer">{{l.label}}</button>
+    </sc-for>
+  </div>
+
+  <div style="flex: 1"></div>
+  <div style="display: flex; gap: 10px">
+    <button type="button" onClick="{{shuffle}}" style="height: 58px; padding: 0 16px; border-radius: 18px; border: 2px solid #F3F5FA; background: transparent; color: {{shufColor}}; font-weight: 700; font-size: 15px; cursor: pointer">{{shufLabel}}</button>
+    <a href="Speak.dc.html" style="flex: 1; height: 58px; border-radius: 18px; background: #C8F55A; color: #15172B; box-shadow: 4px 4px 0 #15172B; font-weight: 700; font-size: 17px; text-decoration: none; display: flex; align-items: center; justify-content: center; border: 2.5px solid #15172B">Start</a>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  constructor(p){ super(p); this.state = { set: 0, sel: 0, len: '60s', left: 2 }; }
+  renderVals() {
+    const P = [
+      ['INTERVIEW','WORK','An interviewer asks: what’s your biggest weakness?','#C8F55A','#15172B'],
+      ['WHAT IF','ANIMALS','If animals could talk, which would be the rudest?','#FF8FCB','#15172B'],
+      ['NIGERIA','MONEY','Your transfer hasn’t arrived. Explain it to the bank officer in Lagos.','#A6F5C9','#15172B'],
+      ['DEBATE','TECH','Social media does more harm than good. Pick a side.','#9EEBF0','#15172B'],
+      ['EXPLAIN','PSYCHOLOGY','Why do people put off things they know are important?','#FFC9E6','#15172B'],
+      ['OPINION','ASTROLOGY','Why do so many people love reading their horoscope?','#EEFCD0','#15172B'],
+      ['EVERYDAY','FOOD','Your order is wrong. Tell the waiter, politely.','#FF8FCB','#15172B'],
+      ['DESCRIBE','HEALTH','Describe how you feel after a great night’s sleep.','#A6F5C9','#15172B'],
+      ['SOCIAL','NIGERIA','Describe the best owambe you’ve ever been to.','#C8F55A','#15172B']
+    ];
+    const s = this.state;
+    const cards = [0,1,2].map((k) => { const p = P[(s.set * 3 + k) % P.length]; const on = s.sel === k;
+      return { type: p[0], topic: p[1], text: p[2], bg: p[3], fg: p[4], ring: on ? '#F3F5FA' : 'transparent', pick: () => this.setState({ sel: k }) }; });
+    const lens = ['30s','60s','90s'].map((label) => ({ label, bg: label === s.len ? '#F3F5FA' : 'transparent', fg: label === s.len ? '#15172B' : '#F3F5FA', pick: () => this.setState({ len: label }) }));
+    return { cards, lens, shufLabel: s.left > 0 ? 'Shuffle (' + s.left + ')' : 'No shuffles', shufColor: s.left > 0 ? '#F3F5FA' : '#A9B0C7',
+      shuffle: () => { if (s.left > 0) this.setState({ set: s.set + 1, sel: 0, left: s.left - 1 }); } };
+  }
+}
+</script>
+</body>
+</html>
