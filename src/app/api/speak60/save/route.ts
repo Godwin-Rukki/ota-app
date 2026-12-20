@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { createClient } from "@/lib/supabase/server";
+import { markDailyTaskDone, computeLevel } from "@/lib/daily-set-helper";
 
 export async function POST(req: NextRequest) {
   const sb = await createClient();
@@ -49,10 +50,13 @@ export async function POST(req: NextRequest) {
     .eq("id", user.id)
     .single();
 
-  await sb
-    .from("profiles")
-    .update({ xp: (profile?.xp ?? 0) + xp_earned })
-    .eq("id", user.id);
+  const newXp = (profile?.xp ?? 0) + xp_earned;
+  await sb.from("profiles").update({
+    xp: newXp,
+    level: computeLevel(newXp),
+  }).eq("id", user.id);
+
+  await markDailyTaskDone(user.id, "speak_60", sb);
 
   return NextResponse.json({ ok: true, xp_earned });
 }

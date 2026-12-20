@@ -1,0 +1,1094 @@
+[
+  {
+    "lemma": "astute",
+    "part_of_speech": "adjective",
+    "level": 6,
+    "definition": "Shrewd and quick to notice or understand things with good judgment.",
+    "example": "Her astute observation of the market trends saved the company from a costly mistake.",
+    "age_bands": [
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Describes someone with sharp, practical intelligence and good business sense.",
+        "accepted_answers": [
+          "astute"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "cogent",
+    "part_of_speech": "adjective",
+    "level": 7,
+    "definition": "Clear, logical, and convincing in a way that is hard to argue against.",
+    "example": "The lawyer presented a cogent argument that swayed the entire jury.",
+    "age_bands": [
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "A type of reasoning that is hard to refute because it is so logical.",
+        "accepted_answers": [
+          "cogent"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "discern",
+    "part_of_speech": "verb",
+    "level": 7,
+    "definition": "To detect or recognize something that is not obvious or easy to see.",
+    "example": "It is difficult to discern the difference between the two nearly identical models.",
+    "age_bands": [
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "To notice subtle details that others might easily overlook in the dark.",
+        "accepted_answers": [
+          "discern"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "fervent",
+    "part_of_speech": "adjective",
+    "level": 6,
+    "definition": "Having an intense, passionate, and deeply felt belief or enthusiasm.",
+    "example": "She is a fervent advocate for renewable energy policies in the region.",
+    "age_bands": [
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Describes a supporter who is extremely passionate and dedicated to a cause.",
+        "accepted_answers": [
+          "fervent"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "forthright",
+    "part_of_speech": "adjective",
+    "level": 6,
+    "definition": "Direct and honest in speech or behavior, without being evasive or vague.",
+    "example": "His forthright approach to the problem helped us solve it quickly.",
+    "age_bands": [
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "A person who speaks their mind directly without hiding behind polite words.",
+        "accepted_answers": [
+          "forthright",
+          "frank"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "ubiquitous",
+    "part_of_speech": "adjective",
+    "level": 8,
+    "definition": "Present, appearing, or found everywhere at the same time.",
+    "example": "Smartphones have become ubiquitous in modern daily life and work environments.",
+    "age_bands": [
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Describes technology that seems to be everywhere you look today.",
+        "accepted_answers": [
+          "ubiquitous"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "incisive",
+    "part_of_speech": "adjective",
+    "level": 6,
+    "definition": "Sharp, clear, and penetrating in analysis or criticism.",
+    "example": "Her incisive questions exposed the flaws in the proposal immediately.",
+    "age_bands": [
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Describes a remark that cuts to the heart of the matter.",
+        "accepted_answers": [
+          "incisive"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "lucid",
+    "part_of_speech": "adjective",
+    "level": 5,
+    "definition": "Expressed clearly; easy to understand; bright and clear.",
+    "example": "The manager gave a lucid explanation of the new policy.",
+    "age_bands": [
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Meaning clear and bright, often used for speech or writing.",
+        "accepted_answers": [
+          "lucid"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "rapport",
+    "part_of_speech": "noun",
+    "level": 5,
+    "definition": "A close and harmonious relationship in which the parties understand each other's feelings.",
+    "example": "It took time to build rapport with the difficult client.",
+    "age_bands": [
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "A feeling of mutual trust and connection between people.",
+        "accepted_answers": [
+          "rapport"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "scrutinise",
+    "part_of_speech": "verb",
+    "level": 6,
+    "definition": "To examine or inspect closely and thoroughly.",
+    "example": "The committee will scrutinise every detail of the budget.",
+    "age_bands": [
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "To look at something very carefully and critically.",
+        "accepted_answers": [
+          "scrutinise",
+          "scrutinize"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "tenacious",
+    "part_of_speech": "adjective",
+    "level": 7,
+    "definition": "Holding firmly to something; not easily relinquished or upset.",
+    "example": "She is a tenacious negotiator who never gives up.",
+    "age_bands": [
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Describes someone who holds on tight and persists.",
+        "accepted_answers": [
+          "tenacious"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "ostensible",
+    "part_of_speech": "adjective",
+    "level": 8,
+    "definition": "Stated or pretended but not necessarily true.",
+    "example": "The ostensible reason for his resignation was health, but it was politics.",
+    "age_bands": [
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "The reason given publicly, which may be a cover.",
+        "accepted_answers": [
+          "ostensible"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "plausible",
+    "part_of_speech": "adjective",
+    "level": 5,
+    "definition": "Seeming reasonable or probable; acceptable as an explanation or reason.",
+    "example": "His excuse for being late seemed plausible given the traffic reports.",
+    "age_bands": [
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Credible and reasonable; likely to be true based on current evidence.",
+        "accepted_answers": [
+          "plausible"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "persuasive",
+    "part_of_speech": "adjective",
+    "level": 5,
+    "definition": "Good at convincing someone to do or believe something through speaking or writing.",
+    "example": "Her persuasive argument convinced the board to approve the new project.",
+    "age_bands": [
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Effective at convincing; able to influence opinion through logic or appeal.",
+        "accepted_answers": [
+          "persuasive"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "mitigate",
+    "part_of_speech": "verb",
+    "level": 7,
+    "definition": "To make something less severe, serious, or painful.",
+    "example": "The company implemented new safety protocols to mitigate the risk of data loss.",
+    "age_bands": [
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "To reduce the severity or intensity of a problem or negative effect.",
+        "accepted_answers": [
+          "mitigate"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "augment",
+    "part_of_speech": "verb",
+    "level": 7,
+    "definition": "To make something bigger or greater by adding to it.",
+    "example": "We plan to augment our marketing budget to reach a wider audience.",
+    "age_bands": [
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "To increase or enhance in size, amount, or degree by addition.",
+        "accepted_answers": [
+          "augment"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "dichotomy",
+    "part_of_speech": "noun",
+    "level": 8,
+    "definition": "A division or contrast between two things that are represented as being totally different.",
+    "example": "The dichotomy between theory and practice is often highlighted in engineering courses.",
+    "age_bands": [
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "A sharp division or contrast between two opposed concepts or groups.",
+        "accepted_answers": [
+          "dichotomy"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "ameliorate",
+    "part_of_speech": "verb",
+    "level": 7,
+    "definition": "To make a bad or unpleasant situation slightly better.",
+    "example": "The new policy is designed to ameliorate the financial strain on small businesses.",
+    "age_bands": [
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "To improve or make better, especially something difficult or bad.",
+        "accepted_answers": [
+          "ameliorate"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "equanimity",
+    "part_of_speech": "noun",
+    "level": 8,
+    "definition": "Calm, peaceful, and composed, especially in a difficult situation.",
+    "example": "She handled the crisis with remarkable equanimity, keeping the team calm.",
+    "age_bands": [
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Calmness and composure in a stressful or difficult situation.",
+        "accepted_answers": [
+          "equanimity"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "tenor",
+    "part_of_speech": "noun",
+    "level": 6,
+    "definition": "The general spirit, mood, or prevailing style of something.",
+    "example": "The tenor of the meeting shifted from optimistic to cautious halfway through.",
+    "age_bands": [
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "The general mood, spirit, or prevailing tone of a discussion.",
+        "accepted_answers": [
+          "tenor"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "parry",
+    "part_of_speech": "verb",
+    "level": 7,
+    "definition": "To avoid or defend against an attack, criticism, or argument.",
+    "example": "He managed to parry the journalist's tough questions with a polite smile.",
+    "age_bands": [
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "To defend against or avoid an attack, criticism, or difficult question.",
+        "accepted_answers": [
+          "parry"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "vexation",
+    "part_of_speech": "noun",
+    "level": 7,
+    "definition": "The state of being very annoyed, angry, or frustrated.",
+    "example": "The constant interruptions were a source of great vexation for the speaker.",
+    "age_bands": [
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "A state of being annoyed, frustrated, or worried.",
+        "accepted_answers": [
+          "vexation",
+          "vex"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "propensity",
+    "part_of_speech": "noun",
+    "level": 8,
+    "definition": "A natural tendency or inclination towards a particular behavior.",
+    "example": "His propensity for detail makes him an exceptional data analyst.",
+    "age_bands": [
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "A natural tendency or inclination, especially towards doing something.",
+        "accepted_answers": [
+          "propensity"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "ponder",
+    "part_of_speech": "verb",
+    "level": 6,
+    "definition": "To think about something carefully and for a long time.",
+    "example": "I need to ponder the implications of this decision before I commit to it.",
+    "age_bands": [
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "To meditate or deliberate on a subject.",
+        "accepted_answers": [
+          "ponder"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "expedient",
+    "part_of_speech": "adjective",
+    "level": 6,
+    "definition": "Convenient and practical for a specific situation, though not necessarily ideal.",
+    "example": "It was an expedient solution to delay the meeting until the data was ready.",
+    "age_bands": [
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "A quick, practical fix that may lack long-term quality.",
+        "accepted_answers": [
+          "expedient"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "tenable",
+    "part_of_speech": "adjective",
+    "level": 7,
+    "definition": "Able to be defended or justified logically and consistently.",
+    "example": "Given the new evidence, his previous argument is no longer tenable.",
+    "age_bands": [
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "A position or argument that can be held up under scrutiny.",
+        "accepted_answers": [
+          "tenable"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "cordial",
+    "part_of_speech": "adjective",
+    "level": 5,
+    "definition": "Warm, friendly, and sincere in manner or expression.",
+    "example": "The CEO’s cordial welcome made the new interns feel immediately at ease.",
+    "age_bands": [
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Describes a greeting that is genuinely warm and welcoming.",
+        "accepted_answers": [
+          "cordial"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "quandary",
+    "part_of_speech": "noun",
+    "level": 6,
+    "definition": "A state of uncertainty or perplexity about what to do.",
+    "example": "She found herself in a quandary between accepting the promotion and moving cities.",
+    "age_bands": [
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "A state of confusion or difficulty in making a decision.",
+        "accepted_answers": [
+          "quandary",
+          "dilemma"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "candor",
+    "part_of_speech": "noun",
+    "level": 6,
+    "definition": "The quality of being open and honest in expression.",
+    "example": "Her candor during the meeting surprised the senior executives.",
+    "age_bands": [
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Another word for frankness or sincerity.",
+        "accepted_answers": [
+          "candor",
+          "candour"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "veracity",
+    "part_of_speech": "noun",
+    "level": 7,
+    "definition": "The quality of being truthful or in line with facts.",
+    "example": "The journalist's veracity was questioned after the source retracted the statement.",
+    "age_bands": [
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "A synonym for truthfulness or accuracy in a statement.",
+        "accepted_answers": [
+          "veracity",
+          "truthfulness"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "clemency",
+    "part_of_speech": "noun",
+    "level": 8,
+    "definition": "Mercy or leniency, especially from a judge or authority.",
+    "example": "He pleaded for clemency, arguing that his actions were born of desperation.",
+    "age_bands": [
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "A judge showing this trait might reduce a harsh sentence.",
+        "accepted_answers": [
+          "clemency",
+          "leniency",
+          "mercy"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "garrulous",
+    "part_of_speech": "adjective",
+    "level": 7,
+    "definition": "Tending to talk excessively, especially on trivial matters.",
+    "example": "The garrulous manager dominated the meeting with irrelevant personal anecdotes.",
+    "age_bands": [
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Describes someone who cannot stop talking about unimportant details.",
+        "accepted_answers": [
+          "garrulous",
+          "talkative",
+          "chatty"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "sycophant",
+    "part_of_speech": "noun",
+    "level": 8,
+    "definition": "A person who acts obsequiously toward someone important for personal gain.",
+    "example": "The CEO was surrounded by sycophants who never offered honest feedback.",
+    "age_bands": [
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "A flatterer who seeks favor by praising a superior excessively.",
+        "accepted_answers": [
+          "sycophant",
+          "flatterer",
+          "bootlicker"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "intractable",
+    "part_of_speech": "adjective",
+    "level": 7,
+    "definition": "Difficult to control or deal with; stubborn and unyielding.",
+    "example": "The intractable nature of the dispute stalled negotiations for weeks.",
+    "age_bands": [
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Describes a problem or person that is hard to manage.",
+        "accepted_answers": [
+          "intractable",
+          "stubborn",
+          "unyielding"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "alacrity",
+    "part_of_speech": "noun",
+    "level": 7,
+    "definition": "Brisk and cheerful readiness to act or accept a challenge.",
+    "example": "She accepted the new project with great alacrity, showing her enthusiasm for the team.",
+    "age_bands": [
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Synonym for eagerness or brisk readiness to do something.",
+        "accepted_answers": [
+          "alacrity"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "encomium",
+    "part_of_speech": "noun",
+    "level": 8,
+    "definition": "A formal expression of praise or commendation, often in a speech.",
+    "example": "The CEO delivered an encomium to the retiring director during the annual gala.",
+    "age_bands": [
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "A formal speech or text praising someone’s achievements.",
+        "accepted_answers": [
+          "encomium",
+          "tribute"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "ameliorative",
+    "part_of_speech": "adjective",
+    "level": 8,
+    "definition": "Serving to make a situation or condition better or less severe.",
+    "example": "The company introduced ameliorative measures to reduce employee burnout and improve morale.",
+    "age_bands": [
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Adjective describing something that improves or lessens a bad situation.",
+        "accepted_answers": [
+          "ameliorative"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "exegesis",
+    "part_of_speech": "noun",
+    "level": 9,
+    "definition": "Critical explanation or interpretation of a text, especially a legal or religious one.",
+    "example": "The professor’s exegesis of the contract clause clarified the ambiguous legal obligations.",
+    "age_bands": [
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Detailed interpretation or commentary on a complex text or law.",
+        "accepted_answers": [
+          "exegesis"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "invective",
+    "part_of_speech": "noun",
+    "level": 7,
+    "definition": "Abusive or insultingly harsh language used to attack or criticize someone.",
+    "example": "His speech was filled with invective, leaving no doubt about his anger at the policy.",
+    "age_bands": [
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Harsh, abusive language used to attack or insult someone.",
+        "accepted_answers": [
+          "invective",
+          "vituperation"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "perspicacious",
+    "part_of_speech": "adjective",
+    "level": 8,
+    "definition": "Having a ready insight into and understanding of difficult things.",
+    "example": "The perspicacious analyst spotted the flaw in the financial model within minutes.",
+    "age_bands": [
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Adjective for someone with sharp mental insight and understanding.",
+        "accepted_answers": [
+          "perspicacious",
+          "perceptive"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "glib",
+    "part_of_speech": "adjective",
+    "level": 6,
+    "definition": "Smooth and confident but lacking in sincerity or depth.",
+    "example": "His glib promise to fix the bug soon was met with skepticism by the team.",
+    "age_bands": [
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Fluent but shallow; often used to dismiss a superficial answer.",
+        "accepted_answers": [
+          "glib"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "substantiate",
+    "part_of_speech": "verb",
+    "level": 7,
+    "definition": "To provide evidence to prove or support the truth of a claim.",
+    "example": "You need to substantiate your theory with hard data before presenting it.",
+    "age_bands": [
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "To back up a claim with proof or evidence.",
+        "accepted_answers": [
+          "substantiate"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "languid",
+    "part_of_speech": "adjective",
+    "level": 7,
+    "definition": "Moving slowly in a relaxed and unenergetic way; lazy.",
+    "example": "The interviewee gave a languid response, showing little interest in the role.",
+    "age_bands": [
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Slow, relaxed, and lacking energy; often applied to heat or movement.",
+        "accepted_answers": [
+          "languid"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "alleged",
+    "part_of_speech": "adjective",
+    "level": 5,
+    "definition": "Stated or claimed but not yet proven to be true.",
+    "example": "The company denied the alleged breach of contract mentioned in the memo.",
+    "age_bands": [
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Claimed but unproven; often used in news reports about legal matters.",
+        "accepted_answers": [
+          "alleged",
+          "allege"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "rebut",
+    "part_of_speech": "verb",
+    "level": 6,
+    "definition": "To argue against or prove a statement to be wrong.",
+    "example": "She was ready to rebut every point made by the opposing counsel.",
+    "age_bands": [
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "To argue back against a specific claim or argument.",
+        "accepted_answers": [
+          "rebut"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "inordinate",
+    "part_of_speech": "adjective",
+    "level": 8,
+    "definition": "Exceeding the normal or usual amount; excessive.",
+    "example": "The project suffered from inordinate delays due to supply chain issues.",
+    "age_bands": [
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Excessive or out of proportion; more than is normal.",
+        "accepted_answers": [
+          "inordinate"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "salient",
+    "part_of_speech": "adjective",
+    "level": 6,
+    "definition": "Most noticeable or important in a particular context.",
+    "example": "The meeting focused on the salient issues affecting our quarterly budget.",
+    "age_bands": [
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Pointing out or standing out prominently.",
+        "accepted_answers": [
+          "salient"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "impeccable",
+    "part_of_speech": "adjective",
+    "level": 7,
+    "definition": "Without fault, flaw, or mistake; perfect.",
+    "example": "Her presentation was impeccable, leaving no room for criticism.",
+    "age_bands": [
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Describes work that is completely free of errors.",
+        "accepted_answers": [
+          "impeccable"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "redress",
+    "part_of_speech": "noun",
+    "level": 7,
+    "definition": "The action of setting something right or correcting a wrong.",
+    "example": "The company offered a full refund as redress for the error.",
+    "age_bands": [
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "A remedy or compensation for an injury or loss.",
+        "accepted_answers": [
+          "redress"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "ostentatious",
+    "part_of_speech": "adjective",
+    "level": 8,
+    "definition": "Characterized by showy display intended to attract attention.",
+    "example": "His ostentatious jewelry drew uncomfortable stares at the formal dinner.",
+    "age_bands": [
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Showing off wealth or status in a flashy way.",
+        "accepted_answers": [
+          "ostentatious"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "venial",
+    "part_of_speech": "adjective",
+    "level": 6,
+    "definition": "A minor fault or sin that is easily forgiven or overlooked.",
+    "example": "His rudeness was just a venial error given the chaotic meeting.",
+    "age_bands": [
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Minor, forgivable, not serious enough to cause major trouble.",
+        "accepted_answers": [
+          "venial"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "cull",
+    "part_of_speech": "verb",
+    "level": 6,
+    "definition": "To select or gather items from a larger group for a specific purpose.",
+    "example": "We need to cull the best ideas from the brainstorming session.",
+    "age_bands": [
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "To pick out the best parts from a larger collection or group.",
+        "accepted_answers": [
+          "cull",
+          "select",
+          "choose"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "evasive",
+    "part_of_speech": "adjective",
+    "level": 6,
+    "definition": "Deliberately avoiding giving a direct answer or being vague about something.",
+    "example": "The spokesperson gave an evasive response to the tough question.",
+    "age_bands": [
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Vague, dodging direct questions, not giving a straight answer.",
+        "accepted_answers": [
+          "evasive",
+          "vague",
+          "dodgy"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "counsel",
+    "part_of_speech": "noun",
+    "level": 7,
+    "definition": "Advice or guidance given to someone, often by a professional or expert.",
+    "example": "I sought counsel from my mentor before accepting the offer.",
+    "age_bands": [
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Professional advice, guidance, or legal representation.",
+        "accepted_answers": [
+          "counsel",
+          "advice",
+          "guidance"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "falter",
+    "part_of_speech": "verb",
+    "level": 6,
+    "definition": "To lose confidence or endurance, or to speak hesitantly or unsteadily.",
+    "example": "His voice faltered slightly when he had to apologize publicly.",
+    "age_bands": [
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "To waver, hesitate, or lose strength or confidence.",
+        "accepted_answers": [
+          "falter",
+          "waver",
+          "hesitate"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "sagacious",
+    "part_of_speech": "adjective",
+    "level": 8,
+    "definition": "Having or showing keen mental discernment and good judgment.",
+    "example": "The judge's sagacious decision resolved the complex dispute quickly.",
+    "age_bands": [
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Wise, shrewd, having excellent judgment and understanding.",
+        "accepted_answers": [
+          "sagacious",
+          "wise",
+          "shrewd"
+        ]
+      }
+    ]
+  }
+]

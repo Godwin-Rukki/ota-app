@@ -1,0 +1,1337 @@
+[
+  {
+    "lemma": "ambiguous",
+    "part_of_speech": "adjective",
+    "level": 5,
+    "definition": "Open to more than one interpretation; not having one obvious meaning.",
+    "example": "The instructions were so ambiguous that half the class did it wrong.",
+    "age_bands": [
+      "teen",
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "When a message can be understood in multiple ways, it is this.",
+        "accepted_answers": [
+          "ambiguous",
+          "vague",
+          "unclear"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "anticipate",
+    "part_of_speech": "verb",
+    "level": 4,
+    "definition": "To expect something to happen and prepare for it in advance.",
+    "example": "I anticipate that the exam will be harder than the practice tests.",
+    "age_bands": [
+      "teen",
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "If you expect trouble and get ready, you are doing this.",
+        "accepted_answers": [
+          "anticipate",
+          "expect",
+          "foresee"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "consequently",
+    "part_of_speech": "adverb",
+    "level": 6,
+    "definition": "As a result or effect of something else that happened before.",
+    "example": "He missed the bus and consequently arrived late to the meeting.",
+    "age_bands": [
+      "teen",
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Use this word to show a direct result or outcome.",
+        "accepted_answers": [
+          "consequently",
+          "therefore",
+          "thus"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "integrity",
+    "part_of_speech": "noun",
+    "level": 5,
+    "definition": "The quality of being honest and having strong moral principles.",
+    "example": "She showed great integrity by admitting her mistake without being asked.",
+    "age_bands": [
+      "teen",
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "It means being honest and having strong moral principles.",
+        "accepted_answers": [
+          "integrity",
+          "honesty",
+          "uprightness"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "perspective",
+    "part_of_speech": "noun",
+    "level": 4,
+    "definition": "A particular way of considering or understanding a situation.",
+    "example": "Talking to my teacher gave me a new perspective on the assignment.",
+    "age_bands": [
+      "teen",
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "It refers to a particular way of looking at a situation.",
+        "accepted_answers": [
+          "perspective",
+          "viewpoint",
+          "angle"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "resilient",
+    "part_of_speech": "adjective",
+    "level": 5,
+    "definition": "Able to recover quickly from difficulties or adapt to change.",
+    "example": "The team was resilient and bounced back after losing the first game.",
+    "age_bands": [
+      "teen",
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "This describes someone who bounces back quickly from tough times.",
+        "accepted_answers": [
+          "resilient",
+          "tough",
+          "hardy"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "validate",
+    "part_of_speech": "verb",
+    "level": 5,
+    "definition": "To confirm that something is true, correct, or acceptable.",
+    "example": "The teacher asked us to validate our answers with evidence from the text.",
+    "age_bands": [
+      "teen",
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "A synonym for verifying or authenticating a claim.",
+        "accepted_answers": [
+          "validate",
+          "verify",
+          "authenticate"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "substantiate",
+    "part_of_speech": "verb",
+    "level": 6,
+    "definition": "To prove something is real or true with evidence.",
+    "example": "You need to substantiate your claim with data from the survey.",
+    "age_bands": [
+      "teen",
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Back up a statement with solid facts or proof.",
+        "accepted_answers": [
+          "substantiate"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "mitigate",
+    "part_of_speech": "verb",
+    "level": 6,
+    "definition": "To make something bad or difficult less severe.",
+    "example": "Wearing a helmet can mitigate the risk of head injuries.",
+    "age_bands": [
+      "teen",
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Reduce the intensity or negative impact of a problem.",
+        "accepted_answers": [
+          "mitigate"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "consequential",
+    "part_of_speech": "adjective",
+    "level": 6,
+    "definition": "Having important or serious effects or consequences.",
+    "example": "Missing the deadline had consequential impacts on our final grade.",
+    "age_bands": [
+      "teen",
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Serious or significant in its effects or results.",
+        "accepted_answers": [
+          "consequential"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "empathize",
+    "part_of_speech": "verb",
+    "level": 5,
+    "definition": "To understand and share the feelings of another person.",
+    "example": "I tried to empathize with my friend who was feeling stressed.",
+    "age_bands": [
+      "teen",
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Put yourself in someone else's shoes to feel their emotions.",
+        "accepted_answers": [
+          "empathize",
+          "empathise"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "perspicacious",
+    "part_of_speech": "adjective",
+    "level": 7,
+    "definition": "Having a ready insight into what is difficult to understand.",
+    "example": "Her perspicacious view of the historical event impressed the professor.",
+    "age_bands": [
+      "teen",
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Sharp, quick to understand complex or hidden meanings.",
+        "accepted_answers": [
+          "perspicacious"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "perceive",
+    "part_of_speech": "verb",
+    "level": 5,
+    "definition": "To notice, understand, or interpret something through your senses or mind.",
+    "example": "I didn't perceive the sarcasm until after he had already left the room.",
+    "age_bands": [
+      "teen",
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "To see, hear, or understand something as a specific thing.",
+        "accepted_answers": [
+          "perceive",
+          "recognize"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "compromise",
+    "part_of_speech": "noun",
+    "level": 4,
+    "definition": "An agreement where each side gives up something to reach a solution.",
+    "example": "We reached a compromise by splitting the difference on the project deadline.",
+    "age_bands": [
+      "teen",
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "A middle ground where both sides give up a little.",
+        "accepted_answers": [
+          "compromise",
+          "settlement"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "alleviate",
+    "part_of_speech": "verb",
+    "level": 6,
+    "definition": "To make a problem, pain, or difficult situation less severe or intense.",
+    "example": "Drinking water helped alleviate the headache I got from staring at screens.",
+    "age_bands": [
+      "teen",
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "To ease or relieve a burden, pain, or problem.",
+        "accepted_answers": [
+          "alleviate",
+          "ease"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "bias",
+    "part_of_speech": "noun",
+    "level": 4,
+    "definition": "A prejudice or inclination that prevents you from being fair and objective.",
+    "example": "He admitted his bias when he refused to consider the opposing team's arguments.",
+    "age_bands": [
+      "teen",
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "A hidden preference or prejudice that affects judgment.",
+        "accepted_answers": [
+          "bias",
+          "prejudice"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "speculate",
+    "part_of_speech": "verb",
+    "level": 5,
+    "definition": "To form a theory or guess without having solid facts to back it up.",
+    "example": "We can only speculate about why the server crashed during the exam.",
+    "age_bands": [
+      "teen",
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "To guess or theorize without having complete proof.",
+        "accepted_answers": [
+          "speculate",
+          "guess"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "stigma",
+    "part_of_speech": "noun",
+    "level": 6,
+    "definition": "A mark of disgrace or shame attached to a particular quality or idea.",
+    "example": "There is still a stigma attached to asking for help with mental health.",
+    "age_bands": [
+      "teen",
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "A mark of social disapproval or shame associated with something.",
+        "accepted_answers": [
+          "stigma",
+          "stain"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "profound",
+    "part_of_speech": "adjective",
+    "level": 4,
+    "definition": "Very deep, intense, or having a strong effect on feelings or thoughts.",
+    "example": "The documentary gave me a profound sense of responsibility towards the environment.",
+    "age_bands": [
+      "teen",
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Describes a feeling or impact that is very deep and serious.",
+        "accepted_answers": [
+          "profound",
+          "deep"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "scrutinize",
+    "part_of_speech": "verb",
+    "level": 6,
+    "definition": "To examine something in very great detail to find faults or errors.",
+    "example": "The teacher will scrutinize every paragraph of your essay for logical gaps.",
+    "age_bands": [
+      "teen",
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "To look at something closely to find mistakes or hidden details.",
+        "accepted_answers": [
+          "scrutinize",
+          "examine",
+          "inspect"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "intrinsic",
+    "part_of_speech": "adjective",
+    "level": 6,
+    "definition": "Belonging naturally to something; essential and not added or external.",
+    "example": "There is an intrinsic value in learning how to manage your own time.",
+    "age_bands": [
+      "teen",
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Describes a quality that is naturally part of something, not added later.",
+        "accepted_answers": [
+          "intrinsic",
+          "inherent",
+          "essential"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "ameliorate",
+    "part_of_speech": "verb",
+    "level": 7,
+    "definition": "To make a bad or unsatisfactory situation slightly better or less unpleasant.",
+    "example": "Volunteers worked hard to ameliorate the harsh conditions in the refugee camp.",
+    "age_bands": [
+      "teen",
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "To improve a difficult situation, making it a little better than before.",
+        "accepted_answers": [
+          "ameliorate",
+          "improve",
+          "better"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "empathy",
+    "part_of_speech": "noun",
+    "level": 4,
+    "definition": "The ability to understand and share the feelings of others.",
+    "example": "Her empathy made it easy to trust her with my secrets.",
+    "age_bands": [
+      "teen",
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Feeling what another person feels, deeply and personally.",
+        "accepted_answers": [
+          "empathy",
+          "compassion"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "resilience",
+    "part_of_speech": "noun",
+    "level": 5,
+    "definition": "The mental strength to recover quickly from difficulties or failure.",
+    "example": "His resilience helped him bounce back after failing the exam.",
+    "age_bands": [
+      "teen",
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "The capacity to bounce back strong after a hard hit.",
+        "accepted_answers": [
+          "resilience",
+          "tenacity"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "juxtaposition",
+    "part_of_speech": "noun",
+    "level": 6,
+    "definition": "Placing two things close together to highlight their differences or similarities.",
+    "example": "The film uses juxtaposition to show the gap between rich and poor.",
+    "age_bands": [
+      "teen",
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Putting two contrasting ideas side by side for effect.",
+        "accepted_answers": [
+          "juxtaposition",
+          "contrast"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "rebut",
+    "part_of_speech": "verb",
+    "level": 5,
+    "definition": "To argue against or prove something wrong with evidence.",
+    "example": "The lawyer tried to rebut the witness's testimony with new documents.",
+    "age_bands": [
+      "teen",
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "To argue against a claim using proof or logic.",
+        "accepted_answers": [
+          "rebut"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "coercion",
+    "part_of_speech": "noun",
+    "level": 6,
+    "definition": "The use of pressure or force to make someone do something.",
+    "example": "The company admitted that the contract was signed under coercion.",
+    "age_bands": [
+      "teen",
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Forcing someone to act through threats or pressure.",
+        "accepted_answers": [
+          "coercion",
+          "coerce"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "credibility",
+    "part_of_speech": "noun",
+    "level": 4,
+    "definition": "The quality of being trusted and believed by others.",
+    "example": "His credibility dropped after he was caught lying about his grades.",
+    "age_bands": [
+      "teen",
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "How believable or trustworthy a person or source is.",
+        "accepted_answers": [
+          "credibility",
+          "credible"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "juxtapose",
+    "part_of_speech": "verb",
+    "level": 6,
+    "definition": "To place two things side by side to show a contrast.",
+    "example": "The artist juxtaposed images of war with scenes of peace.",
+    "age_bands": [
+      "teen",
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Placing things together to highlight their differences or similarities.",
+        "accepted_answers": [
+          "juxtapose"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "subtle",
+    "part_of_speech": "adjective",
+    "level": 4,
+    "definition": "Very slight, delicate, or not immediately obvious to notice.",
+    "example": "There was a subtle change in her mood after the argument.",
+    "age_bands": [
+      "teen",
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Not obvious; requires careful attention to detect.",
+        "accepted_answers": [
+          "subtle"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "nuance",
+    "part_of_speech": "noun",
+    "level": 5,
+    "definition": "A slight difference in meaning, expression, or sound.",
+    "example": "The actor captured every nuance of the character's sadness.",
+    "age_bands": [
+      "teen",
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "A fine distinction or subtle difference in meaning.",
+        "accepted_answers": [
+          "nuance"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "procrastinate",
+    "part_of_speech": "verb",
+    "level": 5,
+    "definition": "To delay doing something important because you don't want to do it.",
+    "example": "I keep procrastinating on my history essay, even though it's due tomorrow.",
+    "age_bands": [
+      "teen",
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "The art of putting off your homework until the last minute.",
+        "accepted_answers": [
+          "procrastinate"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "rebuttal",
+    "part_of_speech": "noun",
+    "level": 6,
+    "definition": "An argument or statement that proves someone else's claim is wrong.",
+    "example": "Her rebuttal to the teacher's criticism was calm but very firm.",
+    "age_bands": [
+      "teen",
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "A counter-argument used to disprove a specific point in a debate.",
+        "accepted_answers": [
+          "rebuttal"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "gregarious",
+    "part_of_speech": "adjective",
+    "level": 6,
+    "definition": "Describes someone who is very sociable and friendly with lots of people.",
+    "example": "Even though he is gregarious, he still enjoys spending time alone reading.",
+    "age_bands": [
+      "teen",
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "The opposite of shy; someone who loves being around others.",
+        "accepted_answers": [
+          "gregarious"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "perfunctory",
+    "part_of_speech": "adjective",
+    "level": 7,
+    "definition": "Done without care or interest, just to complete the task quickly.",
+    "example": "He gave a perfunctory nod to the waiter instead of really listening.",
+    "age_bands": [
+      "teen",
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "A quick, lazy attempt that shows no real effort or thought.",
+        "accepted_answers": [
+          "perfunctory"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "tenacious",
+    "part_of_speech": "adjective",
+    "level": 5,
+    "definition": "Holding firmly to something; showing persistent determination to achieve a goal.",
+    "example": "Her tenacious effort to win the debate convinced the judges completely.",
+    "age_bands": [
+      "teen",
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Holding on tightly; refusing to give up despite difficulties.",
+        "accepted_answers": [
+          "tenacious"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "cynical",
+    "part_of_speech": "adjective",
+    "level": 4,
+    "definition": "Believing that people are only motivated by self-interest; skeptical of others' sincerity.",
+    "example": "He was too cynical to believe her apology was genuine.",
+    "age_bands": [
+      "teen",
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "A skeptical attitude that doubts the motives of others.",
+        "accepted_answers": [
+          "cynical"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "equivocate",
+    "part_of_speech": "verb",
+    "level": 6,
+    "definition": "To use vague language to hide the truth or avoid committing to a position.",
+    "example": "The politician equivocated when asked about the budget cuts.",
+    "age_bands": [
+      "teen",
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "To speak in a way that avoids giving a direct answer.",
+        "accepted_answers": [
+          "equivocate",
+          "equivocate"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "incur",
+    "part_of_speech": "verb",
+    "level": 5,
+    "definition": "To become subject to something unpleasant as a consequence of one's actions.",
+    "example": "You will incur a fine if you submit the assignment late.",
+    "age_bands": [
+      "teen",
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "To bring upon oneself a penalty or debt.",
+        "accepted_answers": [
+          "incur"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "quixotic",
+    "part_of_speech": "adjective",
+    "level": 7,
+    "definition": "Extremely idealistic and impractical in a way that ignores reality.",
+    "example": "His quixotic dream of fixing all world hunger in a day was inspiring but unrealistic.",
+    "age_bands": [
+      "teen",
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Related to a knight who fought windmills; impractical idealism.",
+        "accepted_answers": [
+          "quixotic"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "stagnant",
+    "part_of_speech": "adjective",
+    "level": 4,
+    "definition": "Not moving or changing; lacking activity or progress.",
+    "example": "The project became stagnant after the team leader left.",
+    "age_bands": [
+      "teen",
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Water that has not flowed for a long time; inactive.",
+        "accepted_answers": [
+          "stagnant"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "tacit",
+    "part_of_speech": "adjective",
+    "level": 5,
+    "definition": "Understood or agreed upon without being directly stated or written down.",
+    "example": "There was a tacit understanding that nobody would speak in the library.",
+    "age_bands": [
+      "teen",
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Implied or understood without being explicitly said.",
+        "accepted_answers": [
+          "tacit"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "detrimental",
+    "part_of_speech": "adjective",
+    "level": 4,
+    "definition": "Causing harm or damage to something or someone.",
+    "example": "Lack of sleep is detrimental to your memory and grades.",
+    "age_bands": [
+      "teen",
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "This adjective describes something that is harmful or damaging.",
+        "accepted_answers": [
+          "detrimental"
+        ]
+      }
+    ]
+  }
+]
+,
+          "aggravate"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "pernicious",
+    "part_of_speech": "adjective",
+    "level": 7,
+    "definition": "Having a gradual but harmful effect on something or someone.",
+    "example": "The pernicious influence of social media can slowly drain your self-esteem.",
+    "age_bands": [
+      "teen",
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "A slow, hidden, and damaging effect on health or character.",
+        "accepted_answers": [
+          "pernicious",
+          "detrimental",
+          "harmful"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "capricious",
+    "part_of_speech": "adjective",
+    "level": 6,
+    "definition": "Given to sudden and unaccountable changes of mood or behavior.",
+    "example": "The manager was so capricious that no one knew which rule applied today.",
+    "age_bands": [
+      "teen",
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Unpredictable, inconsistent, and changing without any clear reason.",
+        "accepted_answers": [
+          "capricious",
+          "fickle",
+          "whimsical"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "vindicate",
+    "part_of_speech": "verb",
+    "level": 5,
+    "definition": "To show that someone or something was right, justified, or innocent.",
+    "example": "The new facts finally vindicated her claims about the project's failure.",
+    "age_bands": [
+      "teen",
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Clear someone of blame or prove that they were right.",
+        "accepted_answers": [
+          "vindicate",
+          "exonerate",
+          "justify"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "reticent",
+    "part_of_speech": "adjective",
+    "level": 6,
+    "definition": "Not revealing one's thoughts or feelings readily; reserved.",
+    "example": "He was reticent about sharing his plans for the summer break.",
+    "age_bands": [
+      "teen",
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Quiet and unwilling to talk about personal details or feelings.",
+        "accepted_answers": [
+          "reticent",
+          "reserved",
+          "taciturn"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "bolster",
+    "part_of_speech": "verb",
+    "level": 5,
+    "definition": "To support, strengthen, or raise something, especially in confidence or value.",
+    "example": "The team’s recent wins helped bolster their morale before the finals.",
+    "age_bands": [
+      "teen",
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Support or strengthen something, like a belief or structure.",
+        "accepted_answers": [
+          "bolster",
+          "support",
+          "reinforce"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "gaffe",
+    "part_of_speech": "noun",
+    "level": 5,
+    "definition": "A socially awkward or tactless thing said or done by mistake.",
+    "example": "The host made a gaffe by reading the secret ending of the book aloud.",
+    "age_bands": [
+      "teen",
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "An embarrassing social mistake or slip of the tongue.",
+        "accepted_answers": [
+          "gaffe",
+          "blunder",
+          "slip"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "persuade",
+    "part_of_speech": "verb",
+    "level": 4,
+    "definition": "To convince someone to do or believe something through reasoning.",
+    "example": "I tried to persuade my parents to let me go on the trip by listing safety measures.",
+    "age_bands": [
+      "teen",
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "To win over someone by reasoning or argument.",
+        "accepted_answers": [
+          "persuade"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "resilience",
+    "part_of_speech": "noun",
+    "level": 5,
+    "definition": "The ability to recover quickly from difficulties or setbacks.",
+    "example": "Her resilience helped her keep studying even after failing the first exam.",
+    "age_bands": [
+      "teen",
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Bounce back strength; what helps you recover after a big fall.",
+        "accepted_answers": [
+          "resilience"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "persevere",
+    "part_of_speech": "verb",
+    "level": 5,
+    "definition": "To continue trying to do something despite difficulties or delays.",
+    "example": "We must persevere in our efforts to finish the project on time.",
+    "age_bands": [
+      "teen",
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Keep going no matter what; persist through hard times.",
+        "accepted_answers": [
+          "persevere"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "empathize",
+    "part_of_speech": "verb",
+    "level": 4,
+    "definition": "To understand and share the feelings of another person.",
+    "example": "I really empathize with how stressed you are before the finals.",
+    "age_bands": [
+      "teen",
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Feel what others feel; put yourself in their shoes.",
+        "accepted_answers": [
+          "empathize"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "intrinsic",
+    "part_of_speech": "adjective",
+    "level": 5,
+    "definition": "Belonging naturally; inherent in something's nature.",
+    "example": "I love reading because the joy is intrinsic to the act itself.",
+    "age_bands": [
+      "teen",
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "A quality that is natural and inherent, not added later.",
+        "accepted_answers": [
+          "intrinsic"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "ambivalent",
+    "part_of_speech": "adjective",
+    "level": 6,
+    "definition": "Having mixed feelings or contradictory ideas.",
+    "example": "I feel ambivalent about moving to a new city.",
+    "age_bands": [
+      "teen",
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Feeling two opposite things at the same time.",
+        "accepted_answers": [
+          "ambivalent",
+          "mixed"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "fabricate",
+    "part_of_speech": "verb",
+    "level": 6,
+    "definition": "To invent or make up a story, excuse, or evidence.",
+    "example": "He tried to fabricate an excuse for being late, but the teacher saw through it.",
+    "age_bands": [
+      "teen",
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "To make up a lie or false story intentionally.",
+        "accepted_answers": [
+          "fabricate"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "compunction",
+    "part_of_speech": "noun",
+    "level": 5,
+    "definition": "A feeling of guilt or unease about something you have done.",
+    "example": "He felt deep compunction for not telling the truth about the broken window.",
+    "age_bands": [
+      "teen",
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Moral unease after a mistake.",
+        "accepted_answers": [
+          "compunction"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "glib",
+    "part_of_speech": "adjective",
+    "level": 5,
+    "definition": "Speaking fluently but without being sincere, thoughtful, or honest.",
+    "example": "His glib answer to the question made us doubt if he actually cared.",
+    "age_bands": [
+      "teen",
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Fluent but insincere talking.",
+        "accepted_answers": [
+          "glib"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "perfunctory",
+    "part_of_speech": "adjective",
+    "level": 5,
+    "definition": "Carried out with a minimum of effort or thought; routine.",
+    "example": "She gave the report a perfunctory glance before moving on to her phone.",
+    "age_bands": [
+      "teen",
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Done without real interest or care.",
+        "accepted_answers": [
+          "perfunctory"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "sycophant",
+    "part_of_speech": "noun",
+    "level": 6,
+    "definition": "A person who acts obsequiously toward someone important to gain advantage.",
+    "example": "The boss surrounded himself with sycophants who only agreed with everything he said.",
+    "age_bands": [
+      "teen",
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Someone who flatters for personal gain.",
+        "accepted_answers": [
+          "sycophant",
+          "sycophancy"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "quibble",
+    "part_of_speech": "noun",
+    "level": 5,
+    "definition": "A complaint about a minor detail; to argue about small points.",
+    "example": "Stop quibbling over the price and just buy the tickets for the concert.",
+    "age_bands": [
+      "teen",
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "To argue about tiny, unimportant details.",
+        "accepted_answers": [
+          "quibble"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "censure",
+    "part_of_speech": "noun",
+    "level": 6,
+    "definition": "Strong disapproval from a formal organization or group of people.",
+    "example": "The teacher faced censure from the board for ignoring the safety rules.",
+    "age_bands": [
+      "teen",
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Formal public blame or criticism.",
+        "accepted_answers": [
+          "censure"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "obdurate",
+    "part_of_speech": "adjective",
+    "level": 6,
+    "definition": "Stubbornly refusing to change one's opinion or refuse to do something.",
+    "example": "Despite all our persuasion, he remained obdurate and refused to apologize.",
+    "age_bands": [
+      "teen",
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Stubbornly refusing to bend to pressure.",
+        "accepted_answers": [
+          "obdurate"
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "expedient",
+    "part_of_speech": "adjective",
+    "level": 5,
+    "definition": "Convenient and practical, even if it is not the most ethical way.",
+    "example": "Taking the shortcut was the most expedient way to get to the exam on time.",
+    "age_bands": [
+      "teen",
+      "adult"
+    ],
+    "reviewed": false,
+    "clues": [
+      {
+        "clue_text": "Practical and quick, maybe not ideal.",
+        "accepted_answers": [
+          "expedient"
+        ]
+      }
+    ]
+  }
+]

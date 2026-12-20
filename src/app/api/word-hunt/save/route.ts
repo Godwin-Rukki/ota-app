@@ -1,5 +1,11 @@
 import { NextRequest, NextResponse } from "next/server";
 import { createClient } from "@/lib/supabase/server";
+import {
+  markDailyTaskDone,
+  upgradeStatus,
+  nextReviewDate,
+  computeLevel,
+} from "@/lib/daily-set-helper";
 
 type AttemptData = {
   clue_id: string;
@@ -53,16 +59,56 @@ export async function POST(req: NextRequest) {
 
   if (attemptsError) return NextResponse.json({ error: attemptsError.message }, { status: 500 });
 
+  // Update user_words (Leitner boxes)
+  const wordIds = results.map(r => r.word_id);
+  const { data: existing } = await sb
+    .from("user_words")
+    .select("word_id, box, status, times_correct, times_wrong")
+    .eq("user_id", user.id)
+    .in("word_id", wordIds);
+
+  const existingMap = Object.fromEntries((existing ?? []).map(e => [e.word_id, e]));
+
+  const upserts = results.map(r => {
+    const curr = existingMap[r.word_id];
+    const isCorrect = r.outcome === "correct";
+    const isClose = r.outcome === "close";
+    const newBox = isCorrect
+      ? Math.min(5, (curr?.box ?? 1) + 1)
+      : isClose
+        ? (curr?.box ?? 1)
+        : Math.max(1, (curr?.box ?? 1) - 1);
+    const candidateStatus = isCorrect ? "recalled" : "seen";
+    const newStatus = upgradeStatus(curr?.status, candidateStatus);
+    return {
+      user_id: user.id,
+      word_id: r.word_id,
+      status: newStatus,
+      box: newBox,
+      next_review_at: nextReviewDate(newBox),
+      times_correct: (curr?.times_correct ?? 0) + (isCorrect || isClose ? 1 : 0),
+      times_wrong: (curr?.times_wrong ?? 0) + (!isCorrect && !isClose ? 1 : 0),
+      updated_at: new Date().toISOString(),
+    };
+  });
+
+  await sb.from("user_words").upsert(upserts, { onConflict: "user_id,word_id" });
+
+  // Update profile XP + level
   const { data: profile } = await sb
     .from("profiles")
     .select("xp")
     .eq("id", user.id)
     .single();
 
-  await sb
-    .from("profiles")
-    .update({ xp: (profile?.xp ?? 0) + totalXp })
-    .eq("id", user.id);
+  const newXp = (profile?.xp ?? 0) + totalXp;
+  await sb.from("profiles").update({
+    xp: newXp,
+    level: computeLevel(newXp),
+  }).eq("id", user.id);
+
+  // Mark daily task done
+  await markDailyTaskDone(user.id, "word_hunt", sb);
 
   return NextResponse.json({ ok: true, totalXp });
 }

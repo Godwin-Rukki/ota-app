@@ -14,6 +14,11 @@ const NAV = [
 
 export default function ShellLayout({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
+  const hideNav = pathname === "/onboarding";
+
+  if (hideNav) {
+    return <div style={{ background: "var(--bg)", minHeight: "100dvh" }}>{children}</div>;
+  }
 
   return (
     <div className="flex h-full min-h-dvh" style={{ background: "var(--bg)" }}>

@@ -1,37 +1,57 @@
-export default function HomePage() {
+import { redirect } from "next/navigation";
+import { createClient } from "@/lib/supabase/server";
+import { getOrCreateDailySet, computeLevel, xpProgress, getTier } from "@/lib/daily-set-helper";
+import HomeClient from "./home-client";
+
+function getGreeting(): string {
+  const hour = new Date().getUTCHours() + 1; // WAT offset
+  if (hour >= 5 && hour < 12) return "Good morning.";
+  if (hour >= 12 && hour < 17) return "Good afternoon.";
+  return "Good evening.";
+}
+
+export default async function HomePage() {
+  const sb = await createClient();
+  const { data: { user } } = await sb.auth.getUser();
+  if (!user) redirect("/login");
+
+  // New user check: 0 sessions = hasn't completed onboarding
+  const { count: sessionCount } = await sb
+    .from("sessions")
+    .select("*", { count: "exact", head: true })
+    .eq("user_id", user.id);
+
+  if (!sessionCount) redirect("/onboarding");
+
+  const [profileResult, dailySet, wordCountResult] = await Promise.all([
+    sb.from("profiles")
+      .select("xp, level, streak_current, streak_best, last_daily_date, daily_goal_min")
+      .eq("id", user.id)
+      .single(),
+    getOrCreateDailySet(user.id, sb),
+    sb.from("user_words")
+      .select("*", { count: "exact", head: true })
+      .eq("user_id", user.id),
+  ]);
+
+  const profile = profileResult.data;
+  const xp = profile?.xp ?? 0;
+  const level = computeLevel(xp);
+
   return (
-    <div className="p-5 md:p-10 max-w-2xl">
-      <h1 className="text-4xl font-extrabold mb-2" style={{ color: "var(--ink)" }}>
-        Good morning.
-      </h1>
-      <p className="text-base font-semibold mb-8" style={{ color: "var(--muted)" }}>
-        Your words are ready.
-      </p>
-
-      {/* daily set placeholder */}
-      <div className="card p-6 mb-4">
-        <div className="text-xs font-bold uppercase tracking-widest mb-1" style={{ color: "var(--muted)" }}>
-          Today&apos;s set
-        </div>
-        <div className="text-xl font-bold mb-4">3 games · ~5 min</div>
-        <button className="btn-primary px-6 py-3 w-full text-base">
-          Start daily set
-        </button>
-      </div>
-
-      {/* streak placeholder */}
-      <div
-        className="rounded-2xl border-[2.5px] p-5 flex items-center gap-4"
-        style={{ background: "var(--pink)", borderColor: "var(--ink)", boxShadow: "var(--shadow)" }}
-      >
-        <span className="text-4xl">🔥</span>
-        <div>
-          <div className="font-extrabold text-lg">0-day streak</div>
-          <div className="text-sm font-semibold" style={{ color: "var(--ink)" }}>
-            Play today to start one.
-          </div>
-        </div>
-      </div>
-    </div>
+    <HomeClient
+      profile={{
+        xp,
+        level,
+        xpProgress: xpProgress(xp),
+        tier: getTier(level),
+        streak_current: profile?.streak_current ?? 0,
+        streak_best: profile?.streak_best ?? 0,
+        last_daily_date: profile?.last_daily_date ?? null,
+      }}
+      dailySet={dailySet}
+      wordCount={wordCountResult.count ?? 0}
+      greeting={getGreeting()}
+    />
   );
 }
