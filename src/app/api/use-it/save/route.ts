@@ -1,0 +1,66 @@
+import { NextRequest, NextResponse } from "next/server";
+import { createClient } from "@/lib/supabase/server";
+
+type UseItResult = {
+  word_id: string;
+  sentence: string;
+  verdict: "correct" | "almost" | "wrong";
+  xpEarned: number;
+  timeTakenMs: number;
+};
+
+export async function POST(req: NextRequest) {
+  const sb = await createClient();
+  const { data: { user } } = await sb.auth.getUser();
+  if (!user) return NextResponse.json({ error: "Not signed in" }, { status: 401 });
+
+  const { results, totalXp }: { results: UseItResult[]; totalXp: number } = await req.json();
+  if (!Array.isArray(results)) return NextResponse.json({ error: "Bad payload" }, { status: 400 });
+
+  const totalMs = results.reduce((s, r) => s + r.timeTakenMs, 0);
+  const startedAt = new Date(Date.now() - totalMs).toISOString();
+
+  const { data: session, error: sessionError } = await sb
+    .from("sessions")
+    .insert({
+      user_id: user.id,
+      kind: "free",
+      started_at: startedAt,
+      completed_at: new Date().toISOString(),
+      xp_earned: totalXp,
+    })
+    .select("id")
+    .single();
+
+  if (sessionError) return NextResponse.json({ error: sessionError.message }, { status: 500 });
+
+  const { error: attemptsError } = await sb.from("attempts").insert(
+    results.map(r => ({
+      session_id: session.id,
+      user_id: user.id,
+      game: "use_it",
+      word_id: r.word_id,
+      input_mode: "text",
+      answer_text: r.sentence,
+      is_correct: r.verdict === "correct",
+      score: r.xpEarned,
+      time_ms: r.timeTakenMs,
+      hints_used: 0,
+    }))
+  );
+
+  if (attemptsError) return NextResponse.json({ error: attemptsError.message }, { status: 500 });
+
+  const { data: profile } = await sb
+    .from("profiles")
+    .select("xp")
+    .eq("id", user.id)
+    .single();
+
+  await sb
+    .from("profiles")
+    .update({ xp: (profile?.xp ?? 0) + totalXp })
+    .eq("id", user.id);
+
+  return NextResponse.json({ ok: true, totalXp });
+}

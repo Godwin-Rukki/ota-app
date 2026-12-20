@@ -244,3 +244,18 @@ create table if not exists user_achievements (
 alter table user_achievements enable row level security;
 create policy "own achievements read"   on user_achievements for select using (auth.uid() = user_id);
 create policy "own achievements insert" on user_achievements for insert with check (auth.uid() = user_id);
+
+-- ── PostgREST table-level grants ────────────────────────────
+-- RLS policies alone are not enough; the roles also need Postgres GRANT.
+grant select on words to anon, authenticated;
+grant select on clues to anon, authenticated;
+grant select on prompts to anon, authenticated;
+grant select, insert, update on profiles to authenticated;
+grant select, insert, update, delete on user_words to authenticated;
+grant select, insert, update, delete on attempts to authenticated;
+grant select, insert, update, delete on achievements to authenticated;
+grant select, insert, update, delete on user_topics to authenticated;
+grant select, insert, update, delete on daily_sets to authenticated;
+grant select, insert, update, delete on user_achievements to authenticated;
+grant select, insert, update, delete on sessions to authenticated;
+grant select on achievements to anon, authenticated;
