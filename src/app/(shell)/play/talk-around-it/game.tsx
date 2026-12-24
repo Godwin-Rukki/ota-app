@@ -153,7 +153,7 @@ export default function TalkAroundItGame() {
     // Web Speech
     type SRResult = { [j: number]: { transcript: string }; length: number };
     type SRList = { [i: number]: SRResult; length: number };
-    type AnySR = { continuous: boolean; interimResults: boolean; lang: string; onresult: ((e: { resultIndex: number; results: SRList }) => void) | null; start(): void; stop(): void };
+    type AnySR = { continuous: boolean; interimResults: boolean; lang: string; onresult: ((e: { resultIndex: number; results: SRList }) => void) | null; onerror: (() => void) | null; onend: (() => void) | null; start(): void; stop(): void };
     type WinSR = { SpeechRecognition?: new () => AnySR; webkitSpeechRecognition?: new () => AnySR };
     const w = window as unknown as WinSR;
     const SR = w.SpeechRecognition ?? w.webkitSpeechRecognition;
@@ -172,6 +172,12 @@ export default function TalkAroundItGame() {
         setBanned(isBanned);
         setMovesUsed(detectMoves(text));
       };
+      function restartSr() {
+        if (phaseRef.current !== "playing") return;
+        try { sr.start(); } catch {}
+      }
+      sr.onerror = restartSr;
+      sr.onend = restartSr;
       try { sr.start(); } catch {}
       srRef.current = sr as { stop(): void };
     }

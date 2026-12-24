@@ -29,9 +29,9 @@ const TOPICS = [
   { key: "space",       label: "Space",         emoji: "🚀" },
   { key: "animals",     label: "Animals",       emoji: "🐙" },
   { key: "food",        label: "Food",          emoji: "🍯" },
-  { key: "astrology",   label: "Astrology",     emoji: "⭐" },
   { key: "tech",        label: "Tech",          emoji: "💡" },
   { key: "nigeria",     label: "Nigeria",       emoji: "🇳🇬" },
+  { key: "astrology",   label: "Astrology",     emoji: "✨" },
   { key: "random",      label: "Surprise me",   emoji: "🎲" },
 ];
 

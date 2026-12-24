@@ -1,0 +1,1202 @@
+[
+  {
+    "kind": "quick_fire",
+    "topic": "everyday",
+    "region": "global",
+    "level": 3,
+    "text": "What’s the best part of your morning routine?",
+    "bridge_phrase": "Honestly, I think..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "tech",
+    "region": "global",
+    "level": 4,
+    "text": "How do you feel about AI assistants at work?",
+    "bridge_phrase": "To be frank..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "relationships",
+    "region": "global",
+    "level": 5,
+    "text": "What’s a small habit that strengthens friendships?",
+    "bridge_phrase": "If I’m being sincere..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "nigeria",
+    "region": "nigeria",
+    "level": 2,
+    "text": "Which Nigerian dish would you recommend to a first‑timer?",
+    "bridge_phrase": "Well, you know..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "space",
+    "region": "global",
+    "level": 6,
+    "text": "Do you think humans will live on Mars within our lifetime?",
+    "bridge_phrase": "The thing is..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "everyday",
+    "region": "global",
+    "level": 3,
+    "text": "What's your favorite way to start the day?",
+    "bridge_phrase": "Honestly, I usually..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "tech",
+    "region": "global",
+    "level": 4,
+    "text": "How do you think AI will change everyday jobs?",
+    "bridge_phrase": "The thing is..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "nigeria",
+    "region": "nigeria",
+    "level": 5,
+    "text": "Which Nigerian dish would you recommend to a first‑timer?",
+    "bridge_phrase": "If I had to choose..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "space",
+    "region": "global",
+    "level": 2,
+    "text": "Do you think humans will live on Mars soon?",
+    "bridge_phrase": "Honestly, I believe..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "relationships",
+    "region": "global",
+    "level": 3,
+    "text": "What's the best way to keep long‑distance friendships alive?",
+    "bridge_phrase": "From my experience..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "everyday",
+    "region": "global",
+    "level": 3,
+    "text": "What's your go-to breakfast when you're in a hurry?",
+    "bridge_phrase": "Honestly, I usually..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "tech",
+    "region": "global",
+    "level": 4,
+    "text": "How do you think AI will change everyday communication?",
+    "bridge_phrase": "If I had to guess..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "relationships",
+    "region": "global",
+    "level": 3,
+    "text": "What makes a friendship last despite busy schedules?",
+    "bridge_phrase": "The thing is..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "nigeria",
+    "region": "nigeria",
+    "level": 5,
+    "text": "Which Nigerian festival do you enjoy most and why?",
+    "bridge_phrase": "Honestly speaking..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "space",
+    "region": "global",
+    "level": 2,
+    "text": "Do you think humans will live on Mars within your lifetime?",
+    "bridge_phrase": "To be frank..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "everyday",
+    "region": "global",
+    "level": 3,
+    "text": "What's your favorite way to start the day?",
+    "bridge_phrase": "Honestly, I think..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "tech",
+    "region": "global",
+    "level": 4,
+    "text": "How do you think AI will change jobs soon?",
+    "bridge_phrase": "Well, to be frank..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "relationships",
+    "region": "global",
+    "level": 3,
+    "text": "What makes a friendship last over years?",
+    "bridge_phrase": "If I had to say..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "nigeria",
+    "region": "nigeria",
+    "level": 5,
+    "text": "Which Nigerian dish reminds you of home?",
+    "bridge_phrase": "You know, I always think..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "space",
+    "region": "global",
+    "level": 2,
+    "text": "Do you think humans will colonize Mars this century?",
+    "bridge_phrase": "The thing is..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "everyday",
+    "region": "global",
+    "level": 3,
+    "text": "What’s your favorite way to start the day?",
+    "bridge_phrase": "Honestly, I think..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "tech",
+    "region": "global",
+    "level": 4,
+    "text": "How do you feel about AI assistants in daily life?",
+    "bridge_phrase": "You know, the thing is..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "relationships",
+    "region": "global",
+    "level": 5,
+    "text": "What’s the best advice you’ve received about maintaining friendships?",
+    "bridge_phrase": "If I'm being honest..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "nigeria",
+    "region": "nigeria",
+    "level": 4,
+    "text": "Which Nigerian dish would you recommend to someone trying it first?",
+    "bridge_phrase": "Speaking from experience..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "space",
+    "region": "global",
+    "level": 3,
+    "text": "Do you think humans will colonize Mars within our lifetime?",
+    "bridge_phrase": "The short answer is..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "everyday",
+    "region": "global",
+    "level": 3,
+    "text": "What's your go-to breakfast on a busy weekday?",
+    "bridge_phrase": "Honestly, I usually..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "tech",
+    "region": "global",
+    "level": 4,
+    "text": "How do you feel about AI writing assistants?",
+    "bridge_phrase": "To be frank..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "relationships",
+    "region": "global",
+    "level": 3,
+    "text": "What small gesture shows you care most?",
+    "bridge_phrase": "The thing is..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "nigeria",
+    "region": "nigeria",
+    "level": 5,
+    "text": "Which Nigerian festival do you look forward to each year?",
+    "bridge_phrase": "If I'm being honest..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "space",
+    "region": "global",
+    "level": 4,
+    "text": "Would you travel to the Moon if tickets were cheap?",
+    "bridge_phrase": "Honestly speaking..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "everyday",
+    "region": "global",
+    "level": 3,
+    "text": "What’s your favorite way to start the day?",
+    "bridge_phrase": "Honestly, I usually..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "tech",
+    "region": "global",
+    "level": 4,
+    "text": "How do you think AI will change jobs soon?",
+    "bridge_phrase": "The thing is..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "relationships",
+    "region": "global",
+    "level": 5,
+    "text": "What’s the most important quality in a friend?",
+    "bridge_phrase": "If I’m being truthful..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "nigeria",
+    "region": "nigeria",
+    "level": 4,
+    "text": "Which Nigerian dish reminds you of home?",
+    "bridge_phrase": "You know, I always think of..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "space",
+    "region": "global",
+    "level": 3,
+    "text": "Do you believe humans will live on Mars?",
+    "bridge_phrase": "Personally, I reckon..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "everyday",
+    "region": "global",
+    "level": 3,
+    "text": "What’s your favorite way to start the day?",
+    "bridge_phrase": "Honestly, I always..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "tech",
+    "region": "global",
+    "level": 4,
+    "text": "How do you think AI will change jobs soon?",
+    "bridge_phrase": "The thing is..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "relationships",
+    "region": "global",
+    "level": 5,
+    "text": "When do you know it’s time to compromise?",
+    "bridge_phrase": "If I'm being truthful..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "nigeria",
+    "region": "nigeria",
+    "level": 3,
+    "text": "Which Nigerian street food would you recommend to tourists?",
+    "bridge_phrase": "Well, you have to try..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "space",
+    "region": "global",
+    "level": 2,
+    "text": "Do you think humans will live on Mars within your lifetime?",
+    "bridge_phrase": "Honestly, I believe..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "everyday",
+    "region": "global",
+    "level": 3,
+    "text": "What’s your go‑to routine to start the day?",
+    "bridge_phrase": "Honestly, I usually..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "tech",
+    "region": "global",
+    "level": 4,
+    "text": "How do you think AI will change daily work soon?",
+    "bridge_phrase": "If I think about it..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "relationships",
+    "region": "global",
+    "level": 3,
+    "text": "What’s the best way to keep long‑distance friendships alive?",
+    "bridge_phrase": "The thing is..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "nigeria",
+    "region": "nigeria",
+    "level": 5,
+    "text": "Which Nigerian street food would you recommend to tourists?",
+    "bridge_phrase": "Speaking of flavors..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "space",
+    "region": "global",
+    "level": 2,
+    "text": "Do you believe humans will live on Mars within our lifetime?",
+    "bridge_phrase": "Personally, I feel..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "everyday",
+    "region": "global",
+    "level": 3,
+    "text": "What's your favorite way to start the morning?",
+    "bridge_phrase": "Honestly, I think..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "tech",
+    "region": "global",
+    "level": 4,
+    "text": "How do you feel about AI assistants at home?",
+    "bridge_phrase": "You know, the thing is..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "nigeria",
+    "region": "nigeria",
+    "level": 3,
+    "text": "Which Nigerian dish reminds you of childhood?",
+    "bridge_phrase": "If I'm honest..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "space",
+    "region": "global",
+    "level": 5,
+    "text": "Do you think humans will live on Mars within 50 years?",
+    "bridge_phrase": "Actually, I believe..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "health",
+    "region": "global",
+    "level": 2,
+    "text": "What quick habit improves your daily energy levels?",
+    "bridge_phrase": "The truth is..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "everyday",
+    "region": "global",
+    "level": 3,
+    "text": "What's your go-to breakfast on busy mornings?",
+    "bridge_phrase": "Honestly, I always start my day with..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "tech",
+    "region": "global",
+    "level": 4,
+    "text": "How do you think AI will change daily life soon?",
+    "bridge_phrase": "If I think about it..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "relationships",
+    "region": "global",
+    "level": 3,
+    "text": "What habit makes a friendship last longer?",
+    "bridge_phrase": "The thing is..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "nigeria",
+    "region": "nigeria",
+    "level": 5,
+    "text": "Which Nigerian festival do you look forward to each year?",
+    "bridge_phrase": "Speaking of celebrations..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "space",
+    "region": "global",
+    "level": 4,
+    "text": "Do you think humans will colonize Mars within our lifetime?",
+    "bridge_phrase": "Honestly, I doubt..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "everyday",
+    "region": "global",
+    "level": 3,
+    "text": "What’s your favorite way to start the morning?",
+    "bridge_phrase": "Honestly, I always begin my day by..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "tech",
+    "region": "global",
+    "level": 4,
+    "text": "How do you think AI will change daily life soon?",
+    "bridge_phrase": "If I think about it..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "relationships",
+    "region": "global",
+    "level": 3,
+    "text": "What’s the best advice you’ve received about friendships?",
+    "bridge_phrase": "You know, the thing that sticks with me is..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "nigeria",
+    "region": "nigeria",
+    "level": 5,
+    "text": "Which Nigerian dish would you recommend to a first‑time visitor?",
+    "bridge_phrase": "Honestly, the first thing I'd suggest is..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "space",
+    "region": "global",
+    "level": 2,
+    "text": "Do you believe humans will live on Mars within our lifetime?",
+    "bridge_phrase": "The truth is..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "everyday",
+    "region": "global",
+    "level": 3,
+    "text": "What's your favorite way to start the day?",
+    "bridge_phrase": "Honestly, I always..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "tech",
+    "region": "global",
+    "level": 4,
+    "text": "How do you think AI will change jobs soon?",
+    "bridge_phrase": "The thing is..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "relationships",
+    "region": "global",
+    "level": 2,
+    "text": "What makes you feel appreciated in a friendship?",
+    "bridge_phrase": "If I'm honest..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "nigeria",
+    "region": "nigeria",
+    "level": 5,
+    "text": "Which Nigerian dish reminds you of home?",
+    "bridge_phrase": "You know, I often think..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "space",
+    "region": "global",
+    "level": 6,
+    "text": "Do you believe we’ll colonize Mars within our lifetime?",
+    "bridge_phrase": "Honestly, I wonder..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "everyday",
+    "region": "global",
+    "level": 3,
+    "text": "What's your favorite way to start the day?",
+    "bridge_phrase": "If I'm being honest..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "tech",
+    "region": "global",
+    "level": 4,
+    "text": "How do you think AI will change jobs soon?",
+    "bridge_phrase": "The thing is..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "relationships",
+    "region": "global",
+    "level": 5,
+    "text": "Do you think long-distance friendships can last forever?",
+    "bridge_phrase": "Well, from my experience..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "nigeria",
+    "region": "nigeria",
+    "level": 3,
+    "text": "What Lagos dish would you recommend to visitors?",
+    "bridge_phrase": "Honestly, I'd say..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "space",
+    "region": "global",
+    "level": 2,
+    "text": "Do you think humans will live on Mars within our lifetime?",
+    "bridge_phrase": "Honestly, I imagine..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "everyday",
+    "region": "global",
+    "level": 3,
+    "text": "What's your go-to breakfast when you have a busy morning?",
+    "bridge_phrase": "Honestly,"
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "tech",
+    "region": "global",
+    "level": 4,
+    "text": "How do you think AI will change everyday communication?",
+    "bridge_phrase": "To be frank,"
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "nigeria",
+    "region": "nigeria",
+    "level": 5,
+    "text": "What traditional dish from Nigeria would you recommend to foreigners?",
+    "bridge_phrase": "If you ask me,"
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "space",
+    "region": "global",
+    "level": 2,
+    "text": "Do you believe humans will live on Mars within our lifetime?",
+    "bridge_phrase": "The thing is..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "health",
+    "region": "global",
+    "level": 6,
+    "text": "How important is sleep for maintaining mental clarity?",
+    "bridge_phrase": "Well,"
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "everyday",
+    "region": "global",
+    "level": 3,
+    "text": "What's your go-to breakfast when you have a busy morning?",
+    "bridge_phrase": "Honestly, I usually..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "tech",
+    "region": "global",
+    "level": 4,
+    "text": "How do you think AI will change daily communication?",
+    "bridge_phrase": "The thing is..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "relationships",
+    "region": "global",
+    "level": 3,
+    "text": "What’s the most important quality you look for in a friend?",
+    "bridge_phrase": "To be honest..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "nigeria",
+    "region": "nigeria",
+    "level": 5,
+    "text": "Which Nigerian festival do you enjoy most and why?",
+    "bridge_phrase": "Speaking from experience..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "space",
+    "region": "global",
+    "level": 2,
+    "text": "If you could visit any planet, which would you choose?",
+    "bridge_phrase": "Honestly speaking..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "everyday",
+    "region": "global",
+    "level": 3,
+    "text": "What's the best way to start your morning routine?",
+    "bridge_phrase": "Honestly, I think"
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "tech",
+    "region": "global",
+    "level": 4,
+    "text": "How do you feel about AI writing assistants?",
+    "bridge_phrase": "To be frank"
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "relationships",
+    "region": "global",
+    "level": 5,
+    "text": "What makes a friendship last over many years?",
+    "bridge_phrase": "You know, in my experience"
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "nigeria",
+    "region": "nigeria",
+    "level": 3,
+    "text": "Which Nigerian dish reminds you of home?",
+    "bridge_phrase": "If I had to choose"
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "space",
+    "region": "global",
+    "level": 4,
+    "text": "Do you think humans will colonize Mars soon?",
+    "bridge_phrase": "The thing is"
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "everyday",
+    "region": "global",
+    "level": 3,
+    "text": "What’s your favorite way to start the day?",
+    "bridge_phrase": "Honestly, I think..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "tech",
+    "region": "global",
+    "level": 4,
+    "text": "How do you feel about AI assistants at home?",
+    "bridge_phrase": "If I’m being truthful..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "nigeria",
+    "region": "nigeria",
+    "level": 5,
+    "text": "What’s a popular street food in Lagos you love?",
+    "bridge_phrase": "Well, to be frank..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "space",
+    "region": "global",
+    "level": 2,
+    "text": "Do you think humans will live on Mars soon?",
+    "bridge_phrase": "The thing is..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "health",
+    "region": "global",
+    "level": 3,
+    "text": "How often do you take short breaks during work?",
+    "bridge_phrase": "Actually, I’d say..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "everyday",
+    "region": "global",
+    "level": 3,
+    "text": "What’s your favorite way to start the morning?",
+    "bridge_phrase": "Honestly, I usually..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "tech",
+    "region": "global",
+    "level": 4,
+    "text": "How do you think AI will change everyday jobs?",
+    "bridge_phrase": "The thing is..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "relationships",
+    "region": "global",
+    "level": 2,
+    "text": "When do you know it’s time to apologize?",
+    "bridge_phrase": "If I’m being truthful..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "nigeria",
+    "region": "nigeria",
+    "level": 5,
+    "text": "What’s a popular street food you love in Lagos?",
+    "bridge_phrase": "You know, I always think about..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "space",
+    "region": "global",
+    "level": 3,
+    "text": "Do you think humans will live on Mars within our lifetime?",
+    "bridge_phrase": "Honestly, I believe..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "everyday",
+    "region": "global",
+    "level": 3,
+    "text": "What’s the first thing you do when you wake up?",
+    "bridge_phrase": "Honestly, I usually..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "tech",
+    "region": "global",
+    "level": 4,
+    "text": "How do you think AI will change daily life soon?",
+    "bridge_phrase": "If I’m being realistic..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "nigeria",
+    "region": "nigeria",
+    "level": 5,
+    "text": "Which Nigerian dish reminds you of home the most?",
+    "bridge_phrase": "To be honest..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "space",
+    "region": "global",
+    "level": 3,
+    "text": "Do you believe humans will live on Mars within our lifetime?",
+    "bridge_phrase": "The thing is..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "health",
+    "region": "global",
+    "level": 2,
+    "text": "What’s your go‑to snack for a quick energy boost?",
+    "bridge_phrase": "Honestly speaking..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "everyday",
+    "region": "global",
+    "level": 3,
+    "text": "What's the best way to start your morning routine?",
+    "bridge_phrase": "Honestly, I think"
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "tech",
+    "region": "global",
+    "level": 4,
+    "text": "How do you feel about AI writing assistants?",
+    "bridge_phrase": "The thing is"
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "relationships",
+    "region": "global",
+    "level": 3,
+    "text": "What makes a friendship last over the years?",
+    "bridge_phrase": "If I'm being sincere"
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "nigeria",
+    "region": "nigeria",
+    "level": 5,
+    "text": "Which Nigerian dish would you recommend to a first‑timer?",
+    "bridge_phrase": "Speaking from experience"
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "space",
+    "region": "global",
+    "level": 4,
+    "text": "Do you think humans will live on Mars soon?",
+    "bridge_phrase": "Honestly, I believe"
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "everyday",
+    "region": "global",
+    "level": 3,
+    "text": "What's your favorite way to start the morning?",
+    "bridge_phrase": "Honestly, I always..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "tech",
+    "region": "global",
+    "level": 4,
+    "text": "How do you think AI will change daily life?",
+    "bridge_phrase": "If I think about it..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "relationships",
+    "region": "global",
+    "level": 5,
+    "text": "What quality matters most when choosing a close friend?",
+    "bridge_phrase": "The thing is..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "nigeria",
+    "region": "nigeria",
+    "level": 3,
+    "text": "Which Nigerian dish would you recommend to a first‑timer?",
+    "bridge_phrase": "To be frank..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "space",
+    "region": "global",
+    "level": 2,
+    "text": "Do you believe humans will live on Mars soon?",
+    "bridge_phrase": "In my view..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "everyday",
+    "region": "global",
+    "level": 3,
+    "text": "What's your favorite way to start the day?",
+    "bridge_phrase": "Honestly, I usually..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "tech",
+    "region": "global",
+    "level": 4,
+    "text": "How often do you update your phone's apps?",
+    "bridge_phrase": "The thing is..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "relationships",
+    "region": "global",
+    "level": 5,
+    "text": "What habit makes a friendship last longer?",
+    "bridge_phrase": "If I'm being sincere..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "space",
+    "region": "global",
+    "level": 2,
+    "text": "Do you think humans will live on Mars soon?",
+    "bridge_phrase": "In my opinion..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "nigeria",
+    "region": "nigeria",
+    "level": 6,
+    "text": "Which Nigerian dish would you recommend to visitors?",
+    "bridge_phrase": "Honestly speaking..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "everyday",
+    "region": "global",
+    "level": 3,
+    "text": "What's your favorite way to start the day?",
+    "bridge_phrase": "Honestly speaking..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "tech",
+    "region": "global",
+    "level": 4,
+    "text": "How do you feel about AI taking over jobs?",
+    "bridge_phrase": "The thing is..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "relationships",
+    "region": "global",
+    "level": 5,
+    "text": "Do you think honesty is the best policy in relationships?",
+    "bridge_phrase": "If I'm being truthful..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "nigeria",
+    "region": "nigeria",
+    "level": 2,
+    "text": "What change would you like to see in Nigeria's education system?",
+    "bridge_phrase": "From my perspective..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "space",
+    "region": "global",
+    "level": 6,
+    "text": "If you could visit any planet, which one would you choose?",
+    "bridge_phrase": "Just imagine..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "everyday",
+    "region": "global",
+    "level": 3,
+    "text": "What’s your favorite way to start the day?",
+    "bridge_phrase": "Honestly, I think..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "tech",
+    "region": "global",
+    "level": 4,
+    "text": "How do you feel about AI writing assistants?",
+    "bridge_phrase": "Well, to be frank..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "relationships",
+    "region": "global",
+    "level": 3,
+    "text": "What’s the most important quality in a friend?",
+    "bridge_phrase": "If I had to choose..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "nigeria",
+    "region": "nigeria",
+    "level": 5,
+    "text": "Which Nigerian dish would you recommend to a first‑timer?",
+    "bridge_phrase": "Speaking from experience..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "space",
+    "region": "global",
+    "level": 4,
+    "text": "Do you think humans will live on Mars soon?",
+    "bridge_phrase": "The thing is..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "everyday",
+    "region": "global",
+    "level": 3,
+    "text": "What’s your favorite way to start the day?",
+    "bridge_phrase": "If I'm honest..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "tech",
+    "region": "global",
+    "level": 4,
+    "text": "How do you think AI will change jobs soon?",
+    "bridge_phrase": "Well, looking at it..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "relationships",
+    "region": "global",
+    "level": 2,
+    "text": "What’s the best advice you’ve received about friendships?",
+    "bridge_phrase": "To be frank..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "nigeria",
+    "region": "nigeria",
+    "level": 5,
+    "text": "Which Nigerian dish reminds you of home?",
+    "bridge_phrase": "The thing is..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "space",
+    "region": "global",
+    "level": 3,
+    "text": "Do you think humans will live on Mars within your lifetime?",
+    "bridge_phrase": "If I had to guess..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "everyday",
+    "region": "global",
+    "level": 3,
+    "text": "What’s your go-to habit to start the day right?",
+    "bridge_phrase": "Honestly, I always..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "tech",
+    "region": "global",
+    "level": 4,
+    "text": "How do you think AI will change your job in five years?",
+    "bridge_phrase": "If I look ahead..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "relationships",
+    "region": "global",
+    "level": 2,
+    "text": "When was the last time you surprised someone you love?",
+    "bridge_phrase": "The thing is..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "nigeria",
+    "region": "nigeria",
+    "level": 5,
+    "text": "What’s a traditional Nigerian dish you’d recommend to tourists?",
+    "bridge_phrase": "Speaking of food..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "space",
+    "region": "global",
+    "level": 6,
+    "text": "Do you believe humans will live on Mars within our lifetime?",
+    "bridge_phrase": "Honestly, I think..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "everyday",
+    "region": "global",
+    "level": 3,
+    "text": "What’s your favorite way to start the day?",
+    "bridge_phrase": "Honestly,"
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "tech",
+    "region": "global",
+    "level": 4,
+    "text": "How often do you upgrade your smartphone?",
+    "bridge_phrase": "You know what I mean,"
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "relationships",
+    "region": "global",
+    "level": 5,
+    "text": "Do you think friends should always be honest with each other?",
+    "bridge_phrase": "The thing is,"
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "nigeria",
+    "region": "nigeria",
+    "level": 2,
+    "text": "What’s a popular street food you love in Lagos?",
+    "bridge_phrase": "If I think about it,"
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "space",
+    "region": "global",
+    "level": 6,
+    "text": "If you could visit any planet, which one would you choose?",
+    "bridge_phrase": "To be frank,"
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "everyday",
+    "region": "global",
+    "level": 3,
+    "text": "What's the best part of your morning routine?",
+    "bridge_phrase": "Honestly,"
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "tech",
+    "region": "global",
+    "level": 5,
+    "text": "Do you think AI will change how we shop soon?",
+    "bridge_phrase": "To be frank,"
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "relationships",
+    "region": "global",
+    "level": 2,
+    "text": "How do you show appreciation to a close friend?",
+    "bridge_phrase": "The thing is"
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "nigeria",
+    "region": "nigeria",
+    "level": 4,
+    "text": "What traditional dish from Nigeria would you recommend to newcomers?",
+    "bridge_phrase": "Let me think"
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "space",
+    "region": "global",
+    "level": 6,
+    "text": "If you could visit any planet, which would you choose and why?",
+    "bridge_phrase": "Picture this"
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "everyday",
+    "region": "global",
+    "level": 3,
+    "text": "What's your favorite way to start the day?",
+    "bridge_phrase": "Honestly, I always..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "tech",
+    "region": "global",
+    "level": 4,
+    "text": "How do you think AI will change daily life soon?",
+    "bridge_phrase": "The thing is..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "relationships",
+    "region": "global",
+    "level": 5,
+    "text": "What habit makes a friendship last longer?",
+    "bridge_phrase": "If I'm being truthful..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "nigeria",
+    "region": "nigeria",
+    "level": 2,
+    "text": "Which Nigerian dish reminds you of home?",
+    "bridge_phrase": "You know, I often think about..."
+  },
+  {
+    "kind": "quick_fire",
+    "topic": "space",
+    "region": "global",
+    "level": 6,
+    "text": "Do you believe humans will live on Mars within our lifetime?",
+    "bridge_phrase": "Honestly, I wonder..."
+  }
+]

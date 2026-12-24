@@ -93,7 +93,7 @@ function TimerRing({ timeLeft }: { timeLeft: number }) {
 
 export default function WordHuntGame() {
   const router = useRouter();
-  const [phase, setPhase] = useState<"loading" | "error" | "playing" | "feedback" | "result">("loading");
+  const [phase, setPhase] = useState<"intro" | "loading" | "error" | "playing" | "feedback" | "result">("intro");
   const [errorMsg, setErrorMsg] = useState("");
   const [clues, setClues] = useState<ClueItem[]>([]);
   const [index, setIndex] = useState(0);
@@ -110,7 +110,8 @@ export default function WordHuntGame() {
   const submittedRef = useRef(false);
   const inputRef = useRef<HTMLInputElement>(null);
 
-  useEffect(() => {
+  function startGame() {
+    setPhase("loading");
     fetch("/api/word-hunt/round")
       .then(r => r.json())
       .then(data => {
@@ -119,7 +120,7 @@ export default function WordHuntGame() {
         setPhase("playing");
       })
       .catch(e => { setErrorMsg(String(e)); setPhase("error"); });
-  }, []);
+  }
 
   useEffect(() => {
     if (phase === "playing") {
@@ -192,6 +193,44 @@ export default function WordHuntGame() {
   const total = clues.length || 10;
   const correctCount = results.filter(r => r.outcome === "correct").length;
   const closeCount = results.filter(r => r.outcome === "close").length;
+
+  if (phase === "intro") {
+    return (
+      <div className="fixed inset-0 z-50 flex flex-col items-center justify-center px-6" style={{ background: "var(--bg)" }}>
+        <div className="w-full max-w-sm flex flex-col gap-6">
+          <div className="text-center">
+            <div className="text-5xl mb-3">🔍</div>
+            <h1 className="text-2xl font-extrabold mb-2" style={{ color: "var(--ink)" }}>Word Hunt</h1>
+            <p className="text-sm font-semibold" style={{ color: "var(--muted)" }}>
+              You get a clue. Guess the word.
+            </p>
+          </div>
+          <div className="space-y-3">
+            {[
+              { icon: "⏱", text: "20 seconds per word" },
+              { icon: "🎯", text: "Type or speak your answer" },
+              { icon: "🔥", text: "Chain correct answers for a combo bonus" },
+            ].map(({ icon, text }) => (
+              <div key={text} className="card p-3 flex items-center gap-3">
+                <span className="text-xl">{icon}</span>
+                <span className="text-sm font-semibold" style={{ color: "var(--ink)" }}>{text}</span>
+              </div>
+            ))}
+          </div>
+          <button
+            onClick={startGame}
+            className="w-full py-5 rounded-2xl font-extrabold text-lg border-[2.5px] transition-transform active:translate-x-[3px] active:translate-y-[3px]"
+            style={{ background: "var(--lime)", borderColor: "var(--ink)", color: "var(--ink)", boxShadow: "4px 4px 0 var(--ink)" }}
+          >
+            Start hunting
+          </button>
+          <button onClick={() => router.push("/play")} className="text-sm font-semibold text-center" style={{ color: "var(--muted)" }}>
+            Back
+          </button>
+        </div>
+      </div>
+    );
+  }
 
   return (
     <div className="fixed inset-0 z-50 flex flex-col" style={{ background: "var(--bg)" }}>

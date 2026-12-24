@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { createClient } from "@/lib/supabase/server";
 import { z } from "zod";
+import { checkRateLimit } from "@/lib/rate-limit";
 
 const FeedbackSchema = z.object({
   main_idea_right: z.boolean(),
@@ -68,6 +69,7 @@ export async function POST(req: NextRequest) {
   const sb = await createClient();
   const { data: { user } } = await sb.auth.getUser();
   if (!user) return NextResponse.json({ error: "Not signed in" }, { status: 401 });
+  if (!checkRateLimit(user.id + ":ai", 10)) return NextResponse.json(FALLBACK);
 
   const { card_body, new_words, transcript } = await req.json() as {
     card_body: string;

@@ -30,8 +30,6 @@ type Result = {
   timeTakenMs: number;
 };
 
-type Phase = "loading" | "playing" | "evaluating" | "feedback" | "done" | "error";
-
 const XP: Record<Verdict, number> = { correct: 20, almost: 10, wrong: 2 };
 
 const VERDICT_STYLE: Record<Verdict, { bg: string; label: string }> = {
@@ -40,9 +38,11 @@ const VERDICT_STYLE: Record<Verdict, { bg: string; label: string }> = {
   wrong:   { bg: "var(--coral)", label: "Not quite" },
 };
 
+type Phase = "intro" | "loading" | "playing" | "evaluating" | "feedback" | "done" | "error";
+
 export default function UseItGame() {
   const router = useRouter();
-  const [phase, setPhase] = useState<Phase>("loading");
+  const [phase, setPhase] = useState<Phase>("intro");
   const [words, setWords] = useState<Word[]>([]);
   const [index, setIndex] = useState(0);
   const [inputMode, setInputMode] = useState<"text" | "voice">("text");
@@ -53,7 +53,8 @@ export default function UseItGame() {
   const [errorMsg, setErrorMsg] = useState("");
   const startMsRef = useRef(Date.now());
 
-  useEffect(() => {
+  function startGame() {
+    setPhase("loading");
     fetch("/api/use-it/round")
       .then(r => r.json())
       .then(d => {
@@ -63,7 +64,7 @@ export default function UseItGame() {
         startMsRef.current = Date.now();
       })
       .catch(() => { setErrorMsg("Could not load words"); setPhase("error"); });
-  }, []);
+  }
 
   useEffect(() => {
     if (phase === "playing") {
@@ -123,6 +124,44 @@ export default function UseItGame() {
         body: JSON.stringify({ results: all, totalXp: total }),
       });
     } catch {}
+  }
+
+  if (phase === "intro") {
+    return (
+      <div className="flex flex-col items-center justify-center min-h-screen px-6" style={{ background: "var(--bg)" }}>
+        <div className="w-full max-w-sm flex flex-col gap-6">
+          <div className="text-center">
+            <div className="text-5xl mb-3">✍️</div>
+            <h1 className="text-2xl font-extrabold mb-2" style={{ color: "var(--ink)" }}>Use It</h1>
+            <p className="text-sm font-semibold" style={{ color: "var(--muted)" }}>
+              Learn a word. Use it in a sentence.
+            </p>
+          </div>
+          <div className="space-y-3">
+            {[
+              { icon: "📖", text: "Read the word and its definition" },
+              { icon: "💬", text: "Write or speak a sentence using it" },
+              { icon: "🤖", text: "AI scores whether you used it correctly" },
+            ].map(({ icon, text }) => (
+              <div key={text} className="card p-3 flex items-center gap-3">
+                <span className="text-xl">{icon}</span>
+                <span className="text-sm font-semibold" style={{ color: "var(--ink)" }}>{text}</span>
+              </div>
+            ))}
+          </div>
+          <button
+            onClick={startGame}
+            className="w-full py-5 rounded-2xl font-extrabold text-lg border-[2.5px]"
+            style={{ background: "var(--lilac)", borderColor: "var(--ink)", color: "var(--ink)", boxShadow: "var(--shadow)" }}
+          >
+            Start
+          </button>
+          <button onClick={() => router.back()} className="text-sm font-semibold text-center" style={{ color: "var(--muted)" }}>
+            Back
+          </button>
+        </div>
+      </div>
+    );
   }
 
   if (phase === "loading") {

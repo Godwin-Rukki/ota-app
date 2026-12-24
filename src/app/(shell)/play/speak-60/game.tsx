@@ -235,7 +235,8 @@ export default function Speak60Game() {
     // MediaRecorder for Whisper
     try {
       const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
-      const mr = new MediaRecorder(stream, { mimeType: "audio/webm" });
+      const preferredMime = typeof MediaRecorder !== "undefined" && MediaRecorder.isTypeSupported("audio/webm") ? "audio/webm" : "";
+      const mr = preferredMime ? new MediaRecorder(stream, { mimeType: preferredMime }) : new MediaRecorder(stream);
       mr.ondataavailable = e => { if (e.data.size > 0) chunksRef.current.push(e.data); };
       mr.onstop = async () => {
         stream.getTracks().forEach(t => t.stop());
@@ -368,7 +369,10 @@ export default function Speak60Game() {
           <h1 className="text-lg font-extrabold flex-1" style={{ color: "var(--ink)" }}>Speak 60</h1>
         </div>
         <div className="flex-1 p-4 max-w-md mx-auto w-full">
-          <p className="text-sm mb-4 font-semibold" style={{ color: "var(--ink)", opacity: 0.6 }}>Pick a prompt to speak on</p>
+          <p className="text-sm mb-1 font-semibold" style={{ color: "var(--ink)", opacity: 0.6 }}>Pick a prompt to speak on</p>
+          <p className="text-xs mb-4" style={{ color: "var(--ink)", opacity: 0.45 }}>
+            10 seconds to think, then speak for up to 90 seconds. You will get a score, filler count, pace, and tips.
+          </p>
           <div className="flex flex-col gap-3 mb-6">
             {prompts.map(p => (
               <button key={p.id} onClick={() => pickPrompt(p)}
